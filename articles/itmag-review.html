@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Itmag: як купувати техніку й добавки в одному каталозі | Sundial Reviews</title>
+    <meta name="description" content="Як не помилитися в змішаному каталозі Itmag: навіщо звіряти артикул техніки, коли добавки варто брати і що перевіряти до оплати.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bungee&family=Baloo+2:wght@500;600;700;800&family=Karla:ital,wght@0,400;0,500;0,700;1,400&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        :root {
+            --cream: #F7E9CB;
+            --paper: #FCF5E4;
+            --rust: #C1552E;
+            --mustard: #E2A61C;
+            --teal: #2E7B78;
+            --brown: #432F1F;
+            --brown-soft: #6E5439;
+            --t: all .25s ease;
+        }
+        body {
+            font-family: 'Karla', sans-serif;
+            background: var(--paper);
+            color: var(--brown);
+            line-height: 1.75;
+        }
+        h1, h2 {
+            font-family: 'Bungee', cursive;
+            font-weight: 400;
+            line-height: 1.08;
+            letter-spacing: .5px;
+        }
+        h3, h4 {
+            font-family: 'Baloo 2', sans-serif;
+            font-weight: 700;
+            line-height: 1.2;
+        }
+        .container {
+            max-width: 1060px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+        .stripe {
+            background: repeating-linear-gradient(90deg, var(--rust) 0 22px, var(--mustard) 22px 44px, var(--teal) 44px 66px, var(--brown) 66px 88px);
+            height: 8px;
+        }
+        header {
+            background: var(--cream);
+            border-bottom: 3px solid var(--brown);
+            position: sticky;
+            top: 0;
+            z-index: 99;
+        }
+        .nav-wrap {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            height: 78px;
+        }
+        .logo {
+            font-family: 'Bungee', cursive;
+            font-size: 24px;
+            color: var(--rust);
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        .logo .sun {
+            width: 24px;
+            height: 24px;
+            border-radius: 50%;
+            background: repeating-conic-gradient(var(--mustard) 0deg 20deg, var(--rust) 20deg 40deg);
+            box-shadow: 0 0 0 3px var(--brown);
+        }
+        .nav-links a {
+            font-family: 'Baloo 2', sans-serif;
+            font-weight: 700;
+            font-size: 15px;
+            text-decoration: none;
+            margin-left: 22px;
+            color: var(--brown);
+            padding: 6px 14px;
+            border-radius: 999px;
+            transition: var(--t);
+        }
+        .nav-links a:hover { background: var(--mustard); }
+        article {
+            max-width: 780px;
+            margin: 48px auto 0;
+        }
+        .chip {
+            display: inline-block;
+            background: var(--brown);
+            color: var(--cream);
+            font-family: 'Baloo 2', sans-serif;
+            font-weight: 700;
+            font-size: 12.5px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            padding: 7px 16px;
+            border-radius: 999px;
+            margin-bottom: 20px;
+        }
+        article h1 {
+            font-size: 42px;
+            margin-bottom: 16px;
+        }
+        .byline {
+            font-family: 'Baloo 2', sans-serif;
+            font-weight: 700;
+            font-size: 13px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            color: var(--rust);
+            margin-bottom: 24px;
+        }
+        article p {
+            font-size: 17px;
+            color: var(--brown-soft);
+            margin-bottom: 20px;
+        }
+        article h2 {
+            font-size: 28px;
+            margin: 40px 0 14px;
+            color: var(--brown);
+        }
+        article strong {
+            color: var(--brown);
+        }
+        article a {
+            color: var(--rust-deep);
+            text-decoration: underline;
+            text-decoration-thickness: 2px;
+            text-underline-offset: 3px;
+        }
+        article a:hover {
+            color: var(--rust);
+        }
+        article ul {
+            margin: 0 0 20px 22px;
+        }
+        article li {
+            margin-bottom: 9px;
+            font-size: 16px;
+        }
+        .note {
+            background: var(--cream);
+            border: 3px solid var(--brown);
+            border-radius: 20px;
+            padding: 22px 26px;
+            margin: 28px 0;
+            box-shadow: 5px 5px 0 var(--mustard);
+        }
+        .note h4 {
+            font-size: 17px;
+            margin-bottom: 8px;
+            color: var(--rust);
+        }
+        .note p {
+            margin: 0;
+            font-size: 15.5px;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 26px 0;
+            background: #fff;
+            border: 3px solid var(--brown);
+            border-radius: 16px;
+            overflow: hidden;
+            box-shadow: 6px 6px 0 var(--brown);
+        }
+        th, td {
+            padding: 13px 16px;
+            text-align: left;
+            font-size: 15px;
+        }
+        th {
+            background: var(--mustard);
+            font-family: 'Baloo 2', sans-serif;
+            font-weight: 700;
+            color: var(--brown);
+        }
+        td {
+            border-top: 2px solid var(--cream);
+        }
+        .verdict {
+            background: var(--teal);
+            border: 3px solid var(--brown);
+            border-radius: 26px;
+            padding: 34px;
+            margin: 36px 0;
+            text-align: center;
+            box-shadow: 7px 7px 0 var(--brown);
+        }
+        .verdict h4 {
+            font-family: 'Baloo 2', sans-serif;
+            font-size: 14px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            color: var(--mustard);
+            margin-bottom: 6px;
+        }
+        .verdict .n {
+            font-family: 'Bungee', cursive;
+            font-size: 40px;
+            color: var(--cream);
+        }
+        .verdict p {
+            color: #D7E9E7;
+            margin: 14px 0 0;
+            font-size: 16px;
+        }
+        .pros-cons {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 22px;
+            margin: 36px 0;
+        }
+        .pros, .cons {
+            border: 3px solid var(--brown);
+            border-radius: 22px;
+            padding: 26px;
+            box-shadow: 5px 5px 0 var(--brown);
+        }
+        .pros { background: #E7F0DD; }
+        .cons { background: #FBE6D3; }
+        .pros h3, .cons h3 {
+            font-size: 19px;
+            margin-bottom: 14px;
+        }
+        .pros h3 { color: #3f6b28; }
+        .cons h3 { color: #a04e22; }
+        .pros li, .cons li {
+            margin-left: 18px;
+            font-size: 15px;
+            margin-bottom: 8px;
+        }
+        .cta {
+            background: var(--cream);
+            border: 3px solid var(--brown);
+            border-radius: 26px;
+            padding: 42px 32px;
+            margin: 46px 0;
+            text-align: center;
+            box-shadow: 8px 8px 0 var(--rust);
+        }
+        .cta h3 {
+            font-size: 27px;
+            margin-bottom: 10px;
+        }
+        .cta p {
+            color: var(--brown-soft);
+            font-size: 15px;
+            margin-bottom: 24px;
+        }
+        .btn {
+            display: inline-block;
+            font-family: 'Baloo 2', sans-serif;
+            font-weight: 700;
+            font-size: 17px;
+            text-decoration: none;
+            padding: 16px 38px;
+            border-radius: 999px;
+            background: var(--rust);
+            color: var(--cream);
+            border: 3px solid var(--brown);
+            box-shadow: 5px 5px 0 var(--brown);
+            transition: var(--t);
+        }
+        .btn:hover {
+            transform: translate(-2px, -2px);
+            box-shadow: 8px 8px 0 var(--brown);
+        }
+        .related {
+            margin-top: 54px;
+        }
+        .related h2 {
+            font-size: 23px;
+            margin-bottom: 18px;
+        }
+        .related a {
+            display: block;
+            background: #fff;
+            border: 3px solid var(--brown);
+            border-radius: 16px;
+            padding: 16px 22px;
+            margin-bottom: 14px;
+            text-decoration: none;
+            font-family: 'Baloo 2', sans-serif;
+            font-weight: 700;
+            font-size: 16px;
+            color: var(--brown);
+            box-shadow: 5px 5px 0 var(--mustard);
+            transition: var(--t);
+        }
+        .related a:hover { transform: translate(-2px, -2px); box-shadow: 7px 7px 0 var(--rust); color: var(--rust); }
+        footer {
+            background: var(--brown);
+            color: var(--cream);
+            margin-top: 56px;
+            padding: 52px 0 28px;
+        }
+        .foot-grid {
+            display: grid;
+            grid-template-columns: 2fr 1fr 1fr 1fr;
+            gap: 34px;
+            margin-bottom: 34px;
+        }
+        .foot-col h4 {
+            font-family: 'Baloo 2', sans-serif;
+            font-size: 17px;
+            color: var(--mustard);
+            margin-bottom: 16px;
+        }
+        .foot-col p, .foot-col a {
+            color: #E4D3B4;
+            font-size: 14.5px;
+        }
+        .foot-col a {
+            display: block;
+            text-decoration: none;
+            margin-bottom: 9px;
+            transition: var(--t);
+        }
+        .foot-col a:hover { color: var(--mustard); }
+        .copyright {
+            text-align: center;
+            color: #C9B491;
+            font-size: 13px;
+            padding-top: 22px;
+            border-top: 1px solid rgba(247, 233, 203, .18);
+        }
+        @media(max-width:768px) {
+            article h1 {
+                font-size: 31px;
+            }
+            article h2 {
+                font-size: 24px;
+            }
+            .pros-cons {
+                grid-template-columns: 1fr;
+            }
+            .foot-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+            .nav-links {
+                display: none;
+            }
+        }
+        @media(max-width:560px) {
+            .foot-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+<div class="stripe"></div>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo"><span class="sun"></span>Sundial</a>
+        <nav class="nav-links">
+            <a href="../index.html#home">Home</a>
+            <a href="../index.html#reads">Reviews</a>
+            <a href="../index.html#about">About</a>
+            <a href="../index.html#privacy">Privacy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container">
+<article>
+    <span class="chip">Lifestyle</span>
+    <h1>Itmag: як купувати техніку й добавки в одному каталозі</h1>
+    <p class="byline"><time datetime="2026-09-28">Published September 28, 2026</time></p>
+
+
+        <p>Кошик, у якому лежать ноутбук ASUS ROG Strix G16 і сироп від кашлю, — це не помилка покупця, а особливість каталогу Itmag. Магазин зібрав в одному місці техніку, вітаміни та ліки, і саме тому звичні правила покупки тут не працюють: для ноутбука ви перевіряєте артикул і гарантію, для сиропу — склад і термін придатності, і це дві різні перевірки, які не можна зробити «за одним підходом».</p>
+        <h2>Один кошик, дві логіки</h2>
+        <p>Техніка і добавки поводяться в покупці по-різному. Техніку вибирають за характеристиками: модель, конфігурація, регіон, гарантія. Добавки вибирають за потребою: чи є показання, чи не дублюєте ви те, що вже приймаєте, і чи вистачить однієї упаковки. Перший підхід — порівняння, другий — самоперевірка.</p>
+        <p>Найпоширеніша помилка в таких каталогах — купувати все за однією логікою. Людина, яка звикла порівнювати техніку за ціною й відгуками, так само починає порівнювати добавки й купує три різні пробіотики, бо вони схожі за описом. І навпаки: той, хто прийшов за вітамінами, годинами читає про ноутбук, який усе одно купує за конфігурацією.</p>
+        <h2>Техніка: артикул важливіший за назву</h2>
+        <p>У картках техніки на Itmag поруч із назвою стоїть код у дужках — MPNY3 для Apple AirPods 3-го покоління з Lightning Charging Case, G614JI-SS74 для ASUS ROG Strix G16 G614JI. Це не службова інформація, а саме те, за чим можна порівнювати пропозицію: один і той самий пристрій у різних постачальників відрізняється комплектацією, регіоном і умовами гарантії навіть тоді, коли назва збігається символ у символ.</p>
+        <p>Тому код варто скопіювати й перевірити за ним конфігурацію в описі: обсяг пам'яті, тип накопичувача, комплект аксесуарів. Якщо в картці немає коду або він неповний, це привід поставити питання продавцю до оплати, а не після отримання.</p>
+        <h2>Що перевірити в картці товару</h2>
+        <table>
+            <thead><tr><th>Товар</th><th>Що визначає код</th><th>Що перевірити до оплати</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Apple AirPods 3 з Lightning Charging Case (MPNY3)</td><td>Конкретна комплектація з кабелем Lightning</td><td>Чи йдеться саме про третє покоління, а не про сумісну модель</td></tr>
+            <tr>
+            <td>ASUS ROG Strix G16 G614JI (G614JI-SS74)</td><td>Конфігурація конкретної серії G614JI</td><td>Обсяг пам'яті, накопичувач, регіон і умови гарантії</td></tr>
+            <tr>
+            <td>Metagenics B-Dyn, 90 таблеток</td><td>Комплекс вітамінів групи B</td><td>Дозування на добу й кількість таблеток в упаковці</td></tr>
+            <tr>
+            <td>Phytoxil Toux, 100 мл</td><td>Сироп від сухого та вологого кашлю</td><td>Вік, з якого застосовують, і термін придатності</td></tr>
+            <tr>
+            <td>Stada Fructosin, 90 капсул</td><td>Ферменти при непереносимості фруктози</td><td>Чи є у вас підтверджена непереносимість, а не припущення</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=079dXyyRKhBGUt9R_aICxWP8UOcwpGDHc8Fpywu8hj6Ef7YhXLXWm20rk9Y6a6OqqCdOWROVMOklAIlLjPpxUD8ZeajfaR18v7v4HOA_c_c&new=http%3A%2F%2Fitmag.ua%2F" target="_blank" rel="sponsored nofollow noopener">Shop Itmag</a>.</p>
+        <h2>Добавки: коли кошик варто закрити</h2>
+        <p>Вітаміни, сиропи й пробіотики — це не та категорія, де «більше» означає «краще». У каталозі Itmag поруч стоять комплекс вітамінів групи B, сироп від кашлю, пробіотик і ферменти для тих, хто не переносить фруктозу. Кожна з цих позицій має конкретне призначення, і покупка «про всяк випадок» тут гірша, ніж в техніці: техніку можна перепродати, а відкриту упаковку добавок — ні.</p>
+        <p>Практичне правило просте: якщо ви не можете назвати, від чого саме ви це приймаєте, позицію варто відкласти. Друге правило — не дублювати. Два комплекси вітамінів групи B в одному кошику не дають подвійного ефекту, а от дозування вони підсумовують. І третє: термін придатності має значення, тому велика упаковка на 90 таблеток вигідна лише тоді, коли ви справді будете приймати їх три місяці.</p>
+        <p>Окремо варто сказати про фото. У змішаному каталозі картка часто показує упаковку, а не вміст, і для техніки це нормально, а для добавок — ні: на зображенні може бути одна коробка, а в описі — інша кількість таблеток або інший об'єм. Звіряйте кількість, об'єм і дозування з назвою та описом, а не із зображенням, і не соромтеся відкрити повний опис перед тим, як додати позицію в кошик.</p>
+        <h2>Ціна: чому одна цифра нічого не каже</h2>
+        <p>У каталозі, де поруч лежать ноутбук і сироп, орієнтуватися на «середню ціну магазину» безглуздо. Ціна, яку ви бачите, стосується конкретної позиції в конкретній комплектації, і порівнювати її треба з такою ж позицією, а не з сусідньою карткою. Для техніки додайте вартість доставки й перевірте, чи входить вона в суму; для добавок порахуйте ціну за добову дозу, а не за упаковку.</p>
+        <p>Другий момент — наявність. Позиція за привабливою ціною, якої немає на складі, — це не пропозиція, а запрошення чекати. Перед оплатою переконайтеся, що товар є, і подивіться, чи не змінилася ціна в кошику порівняно з карткою.</p>
+        <h2>Повернення, гарантія й підписка</h2>
+        <ul>
+            <li>Техніку звіряйте за артикулом з картки, а не за фото: фото часто ілюстративне.</li>
+            <li>Уточніть, хто надає гарантію — магазин чи виробник, і на який строк.</li>
+            <li>Для добавок і ліків перевірте, чи можна повернути відкриту упаковку: це головне обмеження категорії.</li>
+            <li>Зберігайте підтвердження замовлення до кінця гарантійного строку, а не до моменту розпакування.</li>
+            <li>Підписка на знижки та рекомендації доречна, коли ви чекаєте конкретну позицію, і зайва, коли ви просто гортаєте каталог.</li>
+        </ul>
+        <h2>Доставка й оплата: що уточнити до кошика</h2>
+        <p>Змішаний каталог означає, що доставка рідко буває однаковою для всього кошика. Ноутбук і упаковка таблеток відрізняються за вагою, габаритами й умовами перевезення, тому вартість доставки дивіться на етапі оформлення, а не за загальним банером на головній. Якщо ви берете техніку й добавки разом, перевірте, чи не змінився спосіб доставки для важчої позиції, і чи приїдуть вони однією посилкою.</p>
+        <p>Другий момент — оплата. Перевірте, які способи оплати доступні саме для вашої позиції: для дорогої техніки й для недорогих добавок набір варіантів може відрізнятися, а змінити спосіб після оформлення зазвичай уже не можна. І збережіть підтвердження замовлення з переліком позицій — це єдиний документ, за яким потім звіряють комплектацію.</p>
+        <h2>Коли підписка справді допомагає</h2>
+        <p>На сторінці є блок «Підписуйтесь на знижки та рекомендації», і це найкорисніший інструмент саме для тих, хто вже визначився з позицією. Логіка проста: ви вибрали модель ноутбука або комплекс вітамінів, перевірили артикул і склад, і тепер чекаєте на знижку — підписка економить вам час на повторних пошуках.</p>
+        <p>Для тих, хто ще не визначився, вона працює навпаки: розсилка показує знижки на те, що ви не планували купувати, і кошик росте швидше за потребу. Тому підписуйтеся після того, як обрали позицію, а не до того.</p>
+        <blockquote><p>У змішаному каталозі виграє не той, хто швидше додає в кошик, а той, хто встигає перевірити артикул.</p></blockquote>
+        <h2>Коротко</h2>
+        <p>Для техніки першим ділом звіряйте код моделі й конфігурацію, для добавок — показання, дозування й термін придатності. Не переносьте логіку однієї категорії на іншу, рахуйте ціну за добову дозу або за конкретну комплектацію і перевіряйте наявність перед оплатою. Актуальні ціни й умови вказані в картці товару, тому фінальну суму звіряйте там.</p>
+        <div class="cta">
+            <p><a class="btn" href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=079dXyyRKhBGUt9R_aICxWP8UOcwpGDHc8Fpywu8hj6Ef7YhXLXWm20rk9Y6a6OqqCdOWROVMOklAIlLjPpxUD8ZeajfaR18v7v4HOA_c_c&new=http%3A%2F%2Fitmag.ua%2F" target="_blank" rel="sponsored nofollow noopener">Перейти до Itmag</a></p>
+        </div>
+        <p>Назви товарів, артикули й категорії, згадані вище, взяті зі сторінок магазину. Асортимент, ціни та умови гарантії змінюються, тому перевіряйте актуальні дані в картці товару перед замовленням.</p>
+        <p style="font-size:13px;color:#888;">Itmag 的內容與價格以官網即時顯示為準（<a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=079dXyyRKhBGUt9R_aICxWP8UOcwpGDHc8Fpywu8hj6Ef7YhXLXWm20rk9Y6a6OqqCdOWROVMOklAIlLjPpxUD8ZeajfaR18v7v4HOA_c_c&new=http%3A%2F%2Fitmag.ua%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+</article>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="foot-grid">
+            <div class="foot-col">
+                <h4>Sundial Reviews</h4>
+                <p>Warm, honest reviews for home, kitchen, style and beauty, written for readers in Europe and North America.</p>
+            </div>
+            <div class="foot-col">
+                <h4>Categories</h4>
+                <a href="../index.html#cats-sec">Kitchen &amp; Table</a>
+                <a href="../index.html#cats-sec">Home &amp; Living</a>
+                <a href="../index.html#cats-sec">Style</a>
+                <a href="../index.html#cats-sec">Beauty &amp; Tools</a>
+            </div>
+            <div class="foot-col">
+                <h4>Pages</h4>
+                <a href="../index.html#home">Home</a>
+                <a href="../index.html#reads">All Reviews</a>
+                <a href="../index.html#about">About Us</a>
+            </div>
+            <div class="foot-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="copyright">&copy; 2026 Sundial Reviews. All Rights Reserved.</div>
+    </div>
+</footer>
+</body>
+</html>

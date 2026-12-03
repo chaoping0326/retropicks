@@ -1,0 +1,469 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Klook Hong Kong: Booking a Compact City Without Collisions | Sundial Reviews</title>
+    <meta name="description" content="In a city where everything is twenty minutes apart, the risk is not distance but overlap. How to sequence Hong Kong tickets, passes and timed entries properly.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bungee&family=Baloo+2:wght@500;600;700;800&family=Karla:ital,wght@0,400;0,500;0,700;1,400&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        :root {
+            --cream: #F7E9CB;
+            --paper: #FCF5E4;
+            --rust: #C1552E;
+            --mustard: #E2A61C;
+            --teal: #2E7B78;
+            --brown: #432F1F;
+            --brown-soft: #6E5439;
+            --t: all .25s ease;
+        }
+        body {
+            font-family: 'Karla', sans-serif;
+            background: var(--paper);
+            color: var(--brown);
+            line-height: 1.75;
+        }
+        h1, h2 {
+            font-family: 'Bungee', cursive;
+            font-weight: 400;
+            line-height: 1.08;
+            letter-spacing: .5px;
+        }
+        h3, h4 {
+            font-family: 'Baloo 2', sans-serif;
+            font-weight: 700;
+            line-height: 1.2;
+        }
+        .container {
+            max-width: 1060px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+        .stripe {
+            background: repeating-linear-gradient(90deg, var(--rust) 0 22px, var(--mustard) 22px 44px, var(--teal) 44px 66px, var(--brown) 66px 88px);
+            height: 8px;
+        }
+        header {
+            background: var(--cream);
+            border-bottom: 3px solid var(--brown);
+            position: sticky;
+            top: 0;
+            z-index: 99;
+        }
+        .nav-wrap {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            height: 78px;
+        }
+        .logo {
+            font-family: 'Bungee', cursive;
+            font-size: 24px;
+            color: var(--rust);
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        .logo .sun {
+            width: 24px;
+            height: 24px;
+            border-radius: 50%;
+            background: repeating-conic-gradient(var(--mustard) 0deg 20deg, var(--rust) 20deg 40deg);
+            box-shadow: 0 0 0 3px var(--brown);
+        }
+        .nav-links a {
+            font-family: 'Baloo 2', sans-serif;
+            font-weight: 700;
+            font-size: 15px;
+            text-decoration: none;
+            margin-left: 22px;
+            color: var(--brown);
+            padding: 6px 14px;
+            border-radius: 999px;
+            transition: var(--t);
+        }
+        .nav-links a:hover { background: var(--mustard); }
+        article {
+            max-width: 780px;
+            margin: 48px auto 0;
+        }
+        .chip {
+            display: inline-block;
+            background: var(--brown);
+            color: var(--cream);
+            font-family: 'Baloo 2', sans-serif;
+            font-weight: 700;
+            font-size: 12.5px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            padding: 7px 16px;
+            border-radius: 999px;
+            margin-bottom: 20px;
+        }
+        article h1 {
+            font-size: 42px;
+            margin-bottom: 16px;
+        }
+        .byline {
+            font-family: 'Baloo 2', sans-serif;
+            font-weight: 700;
+            font-size: 13px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            color: var(--rust);
+            margin-bottom: 24px;
+        }
+        article p {
+            font-size: 17px;
+            color: var(--brown-soft);
+            margin-bottom: 20px;
+        }
+        article h2 {
+            font-size: 28px;
+            margin: 40px 0 14px;
+            color: var(--brown);
+        }
+        article strong {
+            color: var(--brown);
+        }
+        article a {
+            color: var(--rust-deep);
+            text-decoration: underline;
+            text-decoration-thickness: 2px;
+            text-underline-offset: 3px;
+        }
+        article a:hover {
+            color: var(--rust);
+        }
+        article ul {
+            margin: 0 0 20px 22px;
+        }
+        article li {
+            margin-bottom: 9px;
+            font-size: 16px;
+        }
+        .note {
+            background: var(--cream);
+            border: 3px solid var(--brown);
+            border-radius: 20px;
+            padding: 22px 26px;
+            margin: 28px 0;
+            box-shadow: 5px 5px 0 var(--mustard);
+        }
+        .note h4 {
+            font-size: 17px;
+            margin-bottom: 8px;
+            color: var(--rust);
+        }
+        .note p {
+            margin: 0;
+            font-size: 15.5px;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 26px 0;
+            background: #fff;
+            border: 3px solid var(--brown);
+            border-radius: 16px;
+            overflow: hidden;
+            box-shadow: 6px 6px 0 var(--brown);
+        }
+        th, td {
+            padding: 13px 16px;
+            text-align: left;
+            font-size: 15px;
+        }
+        th {
+            background: var(--mustard);
+            font-family: 'Baloo 2', sans-serif;
+            font-weight: 700;
+            color: var(--brown);
+        }
+        td {
+            border-top: 2px solid var(--cream);
+        }
+        .verdict {
+            background: var(--teal);
+            border: 3px solid var(--brown);
+            border-radius: 26px;
+            padding: 34px;
+            margin: 36px 0;
+            text-align: center;
+            box-shadow: 7px 7px 0 var(--brown);
+        }
+        .verdict h4 {
+            font-family: 'Baloo 2', sans-serif;
+            font-size: 14px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            color: var(--mustard);
+            margin-bottom: 6px;
+        }
+        .verdict .n {
+            font-family: 'Bungee', cursive;
+            font-size: 40px;
+            color: var(--cream);
+        }
+        .verdict p {
+            color: #D7E9E7;
+            margin: 14px 0 0;
+            font-size: 16px;
+        }
+        .pros-cons {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 22px;
+            margin: 36px 0;
+        }
+        .pros, .cons {
+            border: 3px solid var(--brown);
+            border-radius: 22px;
+            padding: 26px;
+            box-shadow: 5px 5px 0 var(--brown);
+        }
+        .pros { background: #E7F0DD; }
+        .cons { background: #FBE6D3; }
+        .pros h3, .cons h3 {
+            font-size: 19px;
+            margin-bottom: 14px;
+        }
+        .pros h3 { color: #3f6b28; }
+        .cons h3 { color: #a04e22; }
+        .pros li, .cons li {
+            margin-left: 18px;
+            font-size: 15px;
+            margin-bottom: 8px;
+        }
+        .cta {
+            background: var(--cream);
+            border: 3px solid var(--brown);
+            border-radius: 26px;
+            padding: 42px 32px;
+            margin: 46px 0;
+            text-align: center;
+            box-shadow: 8px 8px 0 var(--rust);
+        }
+        .cta h3 {
+            font-size: 27px;
+            margin-bottom: 10px;
+        }
+        .cta p {
+            color: var(--brown-soft);
+            font-size: 15px;
+            margin-bottom: 24px;
+        }
+        .btn {
+            display: inline-block;
+            font-family: 'Baloo 2', sans-serif;
+            font-weight: 700;
+            font-size: 17px;
+            text-decoration: none;
+            padding: 16px 38px;
+            border-radius: 999px;
+            background: var(--rust);
+            color: var(--cream);
+            border: 3px solid var(--brown);
+            box-shadow: 5px 5px 0 var(--brown);
+            transition: var(--t);
+        }
+        .btn:hover {
+            transform: translate(-2px, -2px);
+            box-shadow: 8px 8px 0 var(--brown);
+        }
+        .related {
+            margin-top: 54px;
+        }
+        .related h2 {
+            font-size: 23px;
+            margin-bottom: 18px;
+        }
+        .related a {
+            display: block;
+            background: #fff;
+            border: 3px solid var(--brown);
+            border-radius: 16px;
+            padding: 16px 22px;
+            margin-bottom: 14px;
+            text-decoration: none;
+            font-family: 'Baloo 2', sans-serif;
+            font-weight: 700;
+            font-size: 16px;
+            color: var(--brown);
+            box-shadow: 5px 5px 0 var(--mustard);
+            transition: var(--t);
+        }
+        .related a:hover { transform: translate(-2px, -2px); box-shadow: 7px 7px 0 var(--rust); color: var(--rust); }
+        footer {
+            background: var(--brown);
+            color: var(--cream);
+            margin-top: 56px;
+            padding: 52px 0 28px;
+        }
+        .foot-grid {
+            display: grid;
+            grid-template-columns: 2fr 1fr 1fr 1fr;
+            gap: 34px;
+            margin-bottom: 34px;
+        }
+        .foot-col h4 {
+            font-family: 'Baloo 2', sans-serif;
+            font-size: 17px;
+            color: var(--mustard);
+            margin-bottom: 16px;
+        }
+        .foot-col p, .foot-col a {
+            color: #E4D3B4;
+            font-size: 14.5px;
+        }
+        .foot-col a {
+            display: block;
+            text-decoration: none;
+            margin-bottom: 9px;
+            transition: var(--t);
+        }
+        .foot-col a:hover { color: var(--mustard); }
+        .copyright {
+            text-align: center;
+            color: #C9B491;
+            font-size: 13px;
+            padding-top: 22px;
+            border-top: 1px solid rgba(247, 233, 203, .18);
+        }
+        @media(max-width:768px) {
+            article h1 {
+                font-size: 31px;
+            }
+            article h2 {
+                font-size: 24px;
+            }
+            .pros-cons {
+                grid-template-columns: 1fr;
+            }
+            .foot-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+            .nav-links {
+                display: none;
+            }
+        }
+        @media(max-width:560px) {
+            .foot-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+<div class="stripe"></div>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo"><span class="sun"></span>Sundial</a>
+        <nav class="nav-links">
+            <a href="../index.html#home">Home</a>
+            <a href="../index.html#reads">Reviews</a>
+            <a href="../index.html#about">About</a>
+            <a href="../index.html#privacy">Privacy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container">
+<article>
+    <span class="chip">Travel</span>
+    <h1>Klook Hong Kong: Booking a Compact City Without Collisions</h1>
+    <p class="byline"><time datetime="2026-09-28">Published September 28, 2026</time></p>
+
+
+        <p>Hong Kong punishes the habit of booking the whole day in advance. Not because the city is large, but because it is small: the harbour, the peak, the markets and the museums sit close enough that a badly chosen pair of tickets can put you on the wrong side of the water twice in one afternoon. Klook's Hong Kong catalogue is laid out like every other edition — "Your world of joy", then "Things to do", "Nearby Hotels & Places to Stay" and "Explore more on Klook" — so the work is less about finding options and more about ordering them.</p>
+        <h2>Same-day is often too much</h2>
+        <p>Two timed products on one day is the classic Hong Kong mistake. A morning entry and an afternoon departure are fine on paper, and then the queue at the first one runs long, the ferry fills, and the second voucher expires unused. If a product has a fixed time, treat half a day as its real cost. If a product is open-dated, keep it as the flex item and let it absorb the slippage. One fixed product per day, everything else open, is a schedule that survives contact with a queue.</p>
+        <p>The arithmetic is worth doing before you pay. A timed entry at ten in the morning ends around noon once you have queued, walked the route and found the exit. That leaves an afternoon that is shorter than it feels when you book it from a sofa at home. Two such products in one day means no lunch, no wandering and no margin for a train that runs late. Buy one, leave the other day open, and decide the rest on the ground when you can see the queues for yourself.</p>
+        <h2>Weather decides the order, not the calendar</h2>
+        <p>The city's own weather writes and rewrites itineraries. A view from a high floor is worth nothing in cloud, and an outdoor walk is worth nothing in heavy rain, so the products that depend on visibility should be bought with the most flexible terms you can find and used on the first clear morning. Indoor entries — museums, galleries, a themed attraction — are the shock absorbers. Before paying for anything with a view, read whether the date can be moved; a rigid ticket on a fixed day is a bet on weather.</p>
+        <h2>Passes against single tickets</h2>
+        <table>
+            <thead><tr><th>Product shape</th><th>Best for</th><th>Watch for</th><th>Decide with</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Single timed ticket</td><td>One must-do attraction</td><td>Slot times, entry gate</td><td>Your arrival day</td></tr>
+            <tr>
+            <td>Open-dated ticket</td><td>Slippage and weather</td><td>Validity window</td><td>How long you stay</td></tr>
+            <tr>
+            <td>Multi-attraction pass</td><td>Three or more similar sights</td><td>Which venues are included</td><td>A written shortlist</td></tr>
+            <tr>
+            <td>Transport pass</td><td>Repeated cross-harbour trips</td><td>Activation rule, zones</td><td>Your route on a map</td></tr>
+            <tr>
+            <td>Day tour</td><td>Places outside the city</td><td>Meeting point, return time</td><td>Whether you sleep early</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=1036_aGNJ6KCbVlid1JgrryYjLV39AV_a2mUf_b7NJlp0ejBcAqIlLk_bjAXf8jcJ4vlYYzpgJHHSyIbRaFWjMMHU_aeIUz4doWCo5srNrA_c_c&new=https%3A%2F%2Fwww.klook.com" target="_blank" rel="sponsored nofollow noopener">Shop Klook</a>.</p>
+        <h2>The cross-harbour test</h2>
+        <p>Before buying, draw the day on a map and count the crossings. Two hotels, two districts and two timed entries can look reasonable until you notice the day involves four trips through a tunnel. Group by side of the water: one day on the island, one on the mainland side, and a third for anything outside the urban core. A pass is only worth its price if it matches the trips you were going to make anyway, not the trips you invented to justify it.</p>
+        <h2>Vouchers, queues and the exchange counter</h2>
+        <p>Many Hong Kong attractions expect a voucher to be turned into a physical ticket, and the place where that happens is not always the entrance. Check whether the confirmation has to be shown at a desk, whether it is scanned straight from a phone, and whether there is a separate line for prepaid guests — often the shorter one. Screenshot the code and the terms before leaving the hotel, because a queue in a basement with no signal is exactly where a live link fails.</p>
+        <h2>Rooms, luggage and the hour before check-in</h2>
+        <p>The practical details of a Hong Kong stay are luggage and timing. Land early and the room is not ready; land late and the desk is fine but the neighbourhood kitchens are closing. When booking through "Nearby Hotels & Places to Stay", check the check-in window, whether luggage can be held before check-in and after check-out, and what is paid at the property rather than online. The guest name is checked against a passport, so type it exactly as printed.</p>
+        <h2>Reading the price honestly</h2>
+        <p>Discount banners such as "At least 10% off" describe the catalogue, and small figures such as a $5 listing describe one add-on, not a day out. The number that matters is the total on the option you selected, for your dates, in the currency you will be billed. Compare that against the gate price and against the price of a flexible version of the same ticket, because flexibility in this city has a real cash value when the weather turns.</p>
+        <h2>A booking order for a short stay</h2>
+        <ul>
+            <li>Fix the bed first, with a check-in window you can actually reach.</li>
+            <li>Put one timed entry on each day, never two.</li>
+            <li>Keep one open-dated product as the weather buffer.</li>
+            <li>Draw the route and count cross-harbour trips before buying a pass.</li>
+            <li>Check whether the voucher needs exchanging at a desk.</li>
+            <li>Save codes and terms offline before leaving the room.</li>
+            <li>Compare the selected option's total, not the banner.</li>
+        </ul>
+        <h2>What to leave unbooked</h2>
+        <p>Leave the wandering unbooked. Markets, side streets, the ferry taken for no reason at all: those are the hours that make a short stay feel longer than it was. Use "Explore more on Klook" to build a shortlist of three or four maybes, then spend your money on the two things that genuinely sell out. A city this dense rewards a loose plan with two fixed points more than it rewards a full one.</p>
+        <blockquote><p>In a compact city, the collision is never distance. It is two clocks set for the same afternoon.</p></blockquote>
+        <div class="cta">
+            <p><a class="btn" href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=1036_aGNJ6KCbVlid1JgrryYjLV39AV_a2mUf_b7NJlp0ejBcAqIlLk_bjAXf8jcJ4vlYYzpgJHHSyIbRaFWjMMHU_aeIUz4doWCo5srNrA_c_c&new=https%3A%2F%2Fwww.klook.com" target="_blank" rel="sponsored nofollow noopener">See Hong Kong experiences on Klook</a></p>
+        </div>
+        <p>Opening times, slot availability and terms change often, and the listing is the only place where today's version is written. <strong>One fixed booking a day, one flexible one, and the city does the rest.</strong></p>
+        <p style="font-size:13px;color:#888;">Klook 的內容與價格以官網即時顯示為準（<a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=1036_aGNJ6KCbVlid1JgrryYjLV39AV_a2mUf_b7NJlp0ejBcAqIlLk_bjAXf8jcJ4vlYYzpgJHHSyIbRaFWjMMHU_aeIUz4doWCo5srNrA_c_c&new=https%3A%2F%2Fwww.klook.com" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+</article>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="foot-grid">
+            <div class="foot-col">
+                <h4>Sundial Reviews</h4>
+                <p>Warm, honest reviews for home, kitchen, style and beauty, written for readers in Europe and North America.</p>
+            </div>
+            <div class="foot-col">
+                <h4>Categories</h4>
+                <a href="../index.html#cats-sec">Kitchen &amp; Table</a>
+                <a href="../index.html#cats-sec">Home &amp; Living</a>
+                <a href="../index.html#cats-sec">Style</a>
+                <a href="../index.html#cats-sec">Beauty &amp; Tools</a>
+            </div>
+            <div class="foot-col">
+                <h4>Pages</h4>
+                <a href="../index.html#home">Home</a>
+                <a href="../index.html#reads">All Reviews</a>
+                <a href="../index.html#about">About Us</a>
+            </div>
+            <div class="foot-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="copyright">&copy; 2026 Sundial Reviews. All Rights Reserved.</div>
+    </div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OLAPLEX UK: Pick the Steps by How Damaged Your Hair Is | Sundial Reviews</title>
+    <meta name="description" content="Five numbered steps, not one routine. A level-by-level guide: which bottles dry hair needs, which heat-damaged hair does, and when a litre pays off.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bungee&family=Baloo+2:wght@500;600;700;800&family=Karla:ital,wght@0,400;0,500;0,700;1,400&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        :root {
+            --cream: #F7E9CB;
+            --paper: #FCF5E4;
+            --rust: #C1552E;
+            --mustard: #E2A61C;
+            --teal: #2E7B78;
+            --brown: #432F1F;
+            --brown-soft: #6E5439;
+            --t: all .25s ease;
+        }
+        body {
+            font-family: 'Karla', sans-serif;
+            background: var(--paper);
+            color: var(--brown);
+            line-height: 1.75;
+        }
+        h1, h2 {
+            font-family: 'Bungee', cursive;
+            font-weight: 400;
+            line-height: 1.08;
+            letter-spacing: .5px;
+        }
+        h3, h4 {
+            font-family: 'Baloo 2', sans-serif;
+            font-weight: 700;
+            line-height: 1.2;
+        }
+        .container {
+            max-width: 1060px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+        .stripe {
+            background: repeating-linear-gradient(90deg, var(--rust) 0 22px, var(--mustard) 22px 44px, var(--teal) 44px 66px, var(--brown) 66px 88px);
+            height: 8px;
+        }
+        header {
+            background: var(--cream);
+            border-bottom: 3px solid var(--brown);
+            position: sticky;
+            top: 0;
+            z-index: 99;
+        }
+        .nav-wrap {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            height: 78px;
+        }
+        .logo {
+            font-family: 'Bungee', cursive;
+            font-size: 24px;
+            color: var(--rust);
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        .logo .sun {
+            width: 24px;
+            height: 24px;
+            border-radius: 50%;
+            background: repeating-conic-gradient(var(--mustard) 0deg 20deg, var(--rust) 20deg 40deg);
+            box-shadow: 0 0 0 3px var(--brown);
+        }
+        .nav-links a {
+            font-family: 'Baloo 2', sans-serif;
+            font-weight: 700;
+            font-size: 15px;
+            text-decoration: none;
+            margin-left: 22px;
+            color: var(--brown);
+            padding: 6px 14px;
+            border-radius: 999px;
+            transition: var(--t);
+        }
+        .nav-links a:hover { background: var(--mustard); }
+        article {
+            max-width: 780px;
+            margin: 48px auto 0;
+        }
+        .chip {
+            display: inline-block;
+            background: var(--brown);
+            color: var(--cream);
+            font-family: 'Baloo 2', sans-serif;
+            font-weight: 700;
+            font-size: 12.5px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            padding: 7px 16px;
+            border-radius: 999px;
+            margin-bottom: 20px;
+        }
+        article h1 {
+            font-size: 42px;
+            margin-bottom: 16px;
+        }
+        .byline {
+            font-family: 'Baloo 2', sans-serif;
+            font-weight: 700;
+            font-size: 13px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            color: var(--rust);
+            margin-bottom: 24px;
+        }
+        article p {
+            font-size: 17px;
+            color: var(--brown-soft);
+            margin-bottom: 20px;
+        }
+        article h2 {
+            font-size: 28px;
+            margin: 40px 0 14px;
+            color: var(--brown);
+        }
+        article strong {
+            color: var(--brown);
+        }
+        article a {
+            color: var(--rust-deep);
+            text-decoration: underline;
+            text-decoration-thickness: 2px;
+            text-underline-offset: 3px;
+        }
+        article a:hover {
+            color: var(--rust);
+        }
+        article ul {
+            margin: 0 0 20px 22px;
+        }
+        article li {
+            margin-bottom: 9px;
+            font-size: 16px;
+        }
+        .note {
+            background: var(--cream);
+            border: 3px solid var(--brown);
+            border-radius: 20px;
+            padding: 22px 26px;
+            margin: 28px 0;
+            box-shadow: 5px 5px 0 var(--mustard);
+        }
+        .note h4 {
+            font-size: 17px;
+            margin-bottom: 8px;
+            color: var(--rust);
+        }
+        .note p {
+            margin: 0;
+            font-size: 15.5px;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 26px 0;
+            background: #fff;
+            border: 3px solid var(--brown);
+            border-radius: 16px;
+            overflow: hidden;
+            box-shadow: 6px 6px 0 var(--brown);
+        }
+        th, td {
+            padding: 13px 16px;
+            text-align: left;
+            font-size: 15px;
+        }
+        th {
+            background: var(--mustard);
+            font-family: 'Baloo 2', sans-serif;
+            font-weight: 700;
+            color: var(--brown);
+        }
+        td {
+            border-top: 2px solid var(--cream);
+        }
+        .verdict {
+            background: var(--teal);
+            border: 3px solid var(--brown);
+            border-radius: 26px;
+            padding: 34px;
+            margin: 36px 0;
+            text-align: center;
+            box-shadow: 7px 7px 0 var(--brown);
+        }
+        .verdict h4 {
+            font-family: 'Baloo 2', sans-serif;
+            font-size: 14px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            color: var(--mustard);
+            margin-bottom: 6px;
+        }
+        .verdict .n {
+            font-family: 'Bungee', cursive;
+            font-size: 40px;
+            color: var(--cream);
+        }
+        .verdict p {
+            color: #D7E9E7;
+            margin: 14px 0 0;
+            font-size: 16px;
+        }
+        .pros-cons {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 22px;
+            margin: 36px 0;
+        }
+        .pros, .cons {
+            border: 3px solid var(--brown);
+            border-radius: 22px;
+            padding: 26px;
+            box-shadow: 5px 5px 0 var(--brown);
+        }
+        .pros { background: #E7F0DD; }
+        .cons { background: #FBE6D3; }
+        .pros h3, .cons h3 {
+            font-size: 19px;
+            margin-bottom: 14px;
+        }
+        .pros h3 { color: #3f6b28; }
+        .cons h3 { color: #a04e22; }
+        .pros li, .cons li {
+            margin-left: 18px;
+            font-size: 15px;
+            margin-bottom: 8px;
+        }
+        .cta {
+            background: var(--cream);
+            border: 3px solid var(--brown);
+            border-radius: 26px;
+            padding: 42px 32px;
+            margin: 46px 0;
+            text-align: center;
+            box-shadow: 8px 8px 0 var(--rust);
+        }
+        .cta h3 {
+            font-size: 27px;
+            margin-bottom: 10px;
+        }
+        .cta p {
+            color: var(--brown-soft);
+            font-size: 15px;
+            margin-bottom: 24px;
+        }
+        .btn {
+            display: inline-block;
+            font-family: 'Baloo 2', sans-serif;
+            font-weight: 700;
+            font-size: 17px;
+            text-decoration: none;
+            padding: 16px 38px;
+            border-radius: 999px;
+            background: var(--rust);
+            color: var(--cream);
+            border: 3px solid var(--brown);
+            box-shadow: 5px 5px 0 var(--brown);
+            transition: var(--t);
+        }
+        .btn:hover {
+            transform: translate(-2px, -2px);
+            box-shadow: 8px 8px 0 var(--brown);
+        }
+        .related {
+            margin-top: 54px;
+        }
+        .related h2 {
+            font-size: 23px;
+            margin-bottom: 18px;
+        }
+        .related a {
+            display: block;
+            background: #fff;
+            border: 3px solid var(--brown);
+            border-radius: 16px;
+            padding: 16px 22px;
+            margin-bottom: 14px;
+            text-decoration: none;
+            font-family: 'Baloo 2', sans-serif;
+            font-weight: 700;
+            font-size: 16px;
+            color: var(--brown);
+            box-shadow: 5px 5px 0 var(--mustard);
+            transition: var(--t);
+        }
+        .related a:hover { transform: translate(-2px, -2px); box-shadow: 7px 7px 0 var(--rust); color: var(--rust); }
+        footer {
+            background: var(--brown);
+            color: var(--cream);
+            margin-top: 56px;
+            padding: 52px 0 28px;
+        }
+        .foot-grid {
+            display: grid;
+            grid-template-columns: 2fr 1fr 1fr 1fr;
+            gap: 34px;
+            margin-bottom: 34px;
+        }
+        .foot-col h4 {
+            font-family: 'Baloo 2', sans-serif;
+            font-size: 17px;
+            color: var(--mustard);
+            margin-bottom: 16px;
+        }
+        .foot-col p, .foot-col a {
+            color: #E4D3B4;
+            font-size: 14.5px;
+        }
+        .foot-col a {
+            display: block;
+            text-decoration: none;
+            margin-bottom: 9px;
+            transition: var(--t);
+        }
+        .foot-col a:hover { color: var(--mustard); }
+        .copyright {
+            text-align: center;
+            color: #C9B491;
+            font-size: 13px;
+            padding-top: 22px;
+            border-top: 1px solid rgba(247, 233, 203, .18);
+        }
+        @media(max-width:768px) {
+            article h1 {
+                font-size: 31px;
+            }
+            article h2 {
+                font-size: 24px;
+            }
+            .pros-cons {
+                grid-template-columns: 1fr;
+            }
+            .foot-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+            .nav-links {
+                display: none;
+            }
+        }
+        @media(max-width:560px) {
+            .foot-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+<div class="stripe"></div>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo"><span class="sun"></span>Sundial</a>
+        <nav class="nav-links">
+            <a href="../index.html#home">Home</a>
+            <a href="../index.html#reads">Reviews</a>
+            <a href="../index.html#about">About</a>
+            <a href="../index.html#privacy">Privacy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container">
+<article>
+    <span class="chip">Hair Care</span>
+    <h1>OLAPLEX UK: Pick the Steps by How Damaged Your Hair Is</h1>
+    <p class="byline"><time datetime="2026-11-10">Published November 10, 2026</time></p>
+
+
+        <p>Almost every disappointing OLAPLEX routine fails in the same place: the bottles are bought as a numbered set and applied to hair that needed two of them. The range is short — Nº.3PLUS treatment, Nº.4 shampoo, Nº.5 conditioner, Nº.6 smoother, Nº.7 oil — and the numbers are the order to use them in, not a reason to use them all. What decides how many steps you need is the state of the hair: how much it snaps, how rough the mid-lengths feel, how much heat and colour it has taken. Read the level first, then buy the steps that answer it.</p>
+        <h2>Damage Has Levels, Not Categories</h2>
+        <p>Hair does not arrive damaged or healthy. It arrives somewhere on a scale, and the scale shows in three places: how the ends feel under a thumb, how the hair behaves when wet, and how long a colour keeps its shine. Matching the routine to the level is what stops a shelf of half-used bottles.</p>
+        <table>
+            <thead><tr><th>Level</th><th>What you notice</th><th>Steps that matter</th><th>Bottles from the range</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>1 — surface dryness</td><td>Rough ends, no snapping</td><td>Wash and condition</td><td>Nº.4 and Nº.5</td></tr>
+            <tr>
+            <td>2 — mechanical</td><td>Snaps when wet, split ends return</td><td>Wash pair plus a weekly treatment</td><td>Nº.4, Nº.5, Nº.3PLUS</td></tr>
+            <tr>
+            <td>3 — heat and colour</td><td>Stretchy, dull, colour fades fast</td><td>Add one leave-in and one oil</td><td>Nº.3PLUS, Nº.6, Nº.7</td></tr>
+            <tr>
+            <td>Curl and coil</td><td>Shrinkage, frizz, a dry crown</td><td>The curl pair instead of Nº.4 and Nº.5</td><td>Nº.4CURL and Nº.5CURL</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=52c9QD8aDs2Pgy2bUR802XLGgD67Ayuof0Od_a7eJPz3piV2KyDDr0u74MejPa_bR6W8wAdngaETI60_byTNX1qDAMv_bLb2U6d7cqYAEQ_c_c&new=https%3A%2F%2Fuk.olaplex.com" target="_blank" rel="sponsored nofollow noopener">Shop OLAPLEX</a>.</p>
+        <p>The rows are shorthand. Real hair sits between them, and the same head can be at level two through the ends and level one at the root. Treat the table as a starting point: add one bottle, give it three or four washes, and only then decide whether it earned its place.</p>
+        <h2>Level One: The Wash Pair, and Nothing Else</h2>
+        <p>At level one the only steps that pay for themselves are shampoo and conditioner, and they should come from the same family. The UK site's default pair is <strong>Nº.4 BOND MAINTENANCE STRENGTHENING SHAMPOO</strong> and <strong>Nº.5 BOND MAINTENANCE STRENGTHENING CONDITIONER</strong>, both listed as litres at <strong>£14</strong> in the current promotion, with that family priced from <strong>£14 to £90</strong> depending on size and format. The page also labels a <strong>For All Hair Types</strong> line at <strong>£14</strong>, which is the sensible entry point when there is no specific complaint to solve. Buy the two together and skip everything else for a month. The litre is the right buy only if you have already finished the small size once.</p>
+        <h2>Level Two: No.3 Is a Weekly Step, Not a Cure</h2>
+        <p>At level two the wash pair stops being enough, and the pre-wash treatment starts doing the work. <strong>Nº.3PLUS COMPLETE REPAIR TREATMENT</strong> in the full size is listed at <strong>£32</strong>, with the family running from <strong>£32 to £64</strong>. The numbering puts it before the shampoo, and the label is the authority on how long to leave it on and how often. Two habits make it count. Apply it to hair that is damp rather than soaking, so it is not diluted before it starts. And do not use it as a substitute for conditioner in the same wash: it is an extra step on one day of the week, not a replacement for the other six.</p>
+        <h2>Level Three: Two Leave-Ins, Used Sparingly</h2>
+        <p>Level three is where the two styling-adjacent bottles come in, and where most routines become too heavy. <strong>Nº.6 BOND SMOOTHER</strong> is listed at <strong>£30</strong>, range <strong>£30 to £54</strong>, and belongs on damp mid-lengths before drying. <strong>Nº.7 BONDING OIL</strong> is also <strong>£30</strong>, also range <strong>£30 to £54</strong>, and belongs on the ends — on damp hair before styling, or as the last thing on dry hair. Use one, not both, on the same day at first. The page sorts the range by texture as well: <strong>For All Hair Types</strong>, <strong>For All Coils, Curls, and Waves</strong>, and <strong>For Medium, Thick, Coarse Hair</strong>. That third filter is the honest test for No.6: fine hair that goes limp by lunchtime is telling you the cream is the wrong step, not that it needs more of it.</p>
+        <h2>Curls Take the Other Pair</h2>
+        <p>If the hair is curly or coily, the wash step is a different pair rather than a different routine. <strong>Nº.4CURL BOND SHAPER HYDRATING CURL SHAMPOO</strong> and <strong>Nº.5CURL BOND SHAPER HYDRATING CURL CONDITIONER</strong> are both listed as litres at <strong>£14</strong>, under the <strong>For All Coils, Curls, and Waves</strong> label. Keep the rest of the ladder the same: the pre-wash treatment weekly at level two, and a leave-in only if the hair still feels dry after conditioning. The common mistake with curls is stacking a cream, a gel and an oil on a conditioner that was already rich enough, then blaming the products when the hair feels coated.</p>
+        <h2>Litres, Sets and the 25% Question</h2>
+        <p>The current promotion is <strong>25% off sitewide</strong>, applied in the cart, with exclusions listed on the offers page, plus separate <strong>25% off litres</strong> and <strong>25% off value sets</strong>. There is also a free gift on orders over <strong>£75</strong> with the code <strong>TREAT</strong>, while stock lasts. Two rules keep this from becoming a stockpile. Buy a set only if you would have bought every bottle in it at full price; the <strong>Smooth &amp; Shine Set</strong> is built around one routine rather than a random assortment. And buy the litre of the step you use fastest — usually the shampoo — not of the step you are still trialling.</p>
+        <h2>The Order, in One List</h2>
+        <ul>
+            <li>Level one: shampoo, then conditioner, both from the same family.</li>
+            <li>Level two: the pre-wash treatment once a week, applied before shampooing.</li>
+            <li>Level three: one leave-in on damp hair, one oil on the ends, not both at once.</li>
+            <li>Curls: the curl shampoo and conditioner pair, with the same weekly treatment above it.</li>
+            <li>Finish: oil on dry ends only, and nothing on the roots.</li>
+        </ul>
+        <blockquote><p>The numbers on the bottles are an order, not a prescription. Buy the step that answers the damage you can actually see.</p></blockquote>
+        <h2>If You Only Buy Three Things</h2>
+        <p>A shampoo, its matching conditioner and the pre-wash treatment cover levels one and two completely, and they are the three bottles that do the most for hair that is genuinely compromised. Add No.6 or No.7 only when you can name the problem it solves — frizz through the mid-lengths, or ends that look dry ten minutes after styling. The quiz on the site will assemble a routine for you; answer it as your hair is today.</p>
+        <div class="cta">
+            <p><a class="btn" href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=52c9QD8aDs2Pgy2bUR802XLGgD67Ayuof0Od_a7eJPz3piV2KyDDr0u74MejPa_bR6W8wAdngaETI60_byTNX1qDAMv_bLb2U6d7cqYAEQ_c_c&new=https%3A%2F%2Fuk.olaplex.com" target="_blank" rel="sponsored nofollow noopener">Shop OLAPLEX</a></p>
+        </div>
+        <p>Prices and promotion terms were checked against the UK store; exclusions and gift stock change, so confirm the current offer on the offers page before you check out.</p>
+        <p style="font-size:13px;color:#888;">OLAPLEX UK 的內容與價格以官網即時顯示為準（<a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=52c9QD8aDs2Pgy2bUR802XLGgD67Ayuof0Od_a7eJPz3piV2KyDDr0u74MejPa_bR6W8wAdngaETI60_byTNX1qDAMv_bLb2U6d7cqYAEQ_c_c&new=https%3A%2F%2Fuk.olaplex.com" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+</article>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="foot-grid">
+            <div class="foot-col">
+                <h4>Sundial Reviews</h4>
+                <p>Warm, honest reviews for home, kitchen, style and beauty, written for readers in Europe and North America.</p>
+            </div>
+            <div class="foot-col">
+                <h4>Categories</h4>
+                <a href="../index.html#cats-sec">Kitchen &amp; Table</a>
+                <a href="../index.html#cats-sec">Home &amp; Living</a>
+                <a href="../index.html#cats-sec">Style</a>
+                <a href="../index.html#cats-sec">Beauty &amp; Tools</a>
+            </div>
+            <div class="foot-col">
+                <h4>Pages</h4>
+                <a href="../index.html#home">Home</a>
+                <a href="../index.html#reads">All Reviews</a>
+                <a href="../index.html#about">About Us</a>
+            </div>
+            <div class="foot-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="copyright">&copy; 2026 Sundial Reviews. All Rights Reserved.</div>
+    </div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,469 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Champion Direct : acheter l'outillage pro au bon moment | Sundial Reviews</title>
+    <meta name="description" content="Prix HT, stock, compte pro et opérations datées : comment comparer les offres atelier, EPI et énergie avant d'équiper un chantier ou un atelier.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bungee&family=Baloo+2:wght@500;600;700;800&family=Karla:ital,wght@0,400;0,500;0,700;1,400&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        :root {
+            --cream: #F7E9CB;
+            --paper: #FCF5E4;
+            --rust: #C1552E;
+            --mustard: #E2A61C;
+            --teal: #2E7B78;
+            --brown: #432F1F;
+            --brown-soft: #6E5439;
+            --t: all .25s ease;
+        }
+        body {
+            font-family: 'Karla', sans-serif;
+            background: var(--paper);
+            color: var(--brown);
+            line-height: 1.75;
+        }
+        h1, h2 {
+            font-family: 'Bungee', cursive;
+            font-weight: 400;
+            line-height: 1.08;
+            letter-spacing: .5px;
+        }
+        h3, h4 {
+            font-family: 'Baloo 2', sans-serif;
+            font-weight: 700;
+            line-height: 1.2;
+        }
+        .container {
+            max-width: 1060px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+        .stripe {
+            background: repeating-linear-gradient(90deg, var(--rust) 0 22px, var(--mustard) 22px 44px, var(--teal) 44px 66px, var(--brown) 66px 88px);
+            height: 8px;
+        }
+        header {
+            background: var(--cream);
+            border-bottom: 3px solid var(--brown);
+            position: sticky;
+            top: 0;
+            z-index: 99;
+        }
+        .nav-wrap {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            height: 78px;
+        }
+        .logo {
+            font-family: 'Bungee', cursive;
+            font-size: 24px;
+            color: var(--rust);
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        .logo .sun {
+            width: 24px;
+            height: 24px;
+            border-radius: 50%;
+            background: repeating-conic-gradient(var(--mustard) 0deg 20deg, var(--rust) 20deg 40deg);
+            box-shadow: 0 0 0 3px var(--brown);
+        }
+        .nav-links a {
+            font-family: 'Baloo 2', sans-serif;
+            font-weight: 700;
+            font-size: 15px;
+            text-decoration: none;
+            margin-left: 22px;
+            color: var(--brown);
+            padding: 6px 14px;
+            border-radius: 999px;
+            transition: var(--t);
+        }
+        .nav-links a:hover { background: var(--mustard); }
+        article {
+            max-width: 780px;
+            margin: 48px auto 0;
+        }
+        .chip {
+            display: inline-block;
+            background: var(--brown);
+            color: var(--cream);
+            font-family: 'Baloo 2', sans-serif;
+            font-weight: 700;
+            font-size: 12.5px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            padding: 7px 16px;
+            border-radius: 999px;
+            margin-bottom: 20px;
+        }
+        article h1 {
+            font-size: 42px;
+            margin-bottom: 16px;
+        }
+        .byline {
+            font-family: 'Baloo 2', sans-serif;
+            font-weight: 700;
+            font-size: 13px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            color: var(--rust);
+            margin-bottom: 24px;
+        }
+        article p {
+            font-size: 17px;
+            color: var(--brown-soft);
+            margin-bottom: 20px;
+        }
+        article h2 {
+            font-size: 28px;
+            margin: 40px 0 14px;
+            color: var(--brown);
+        }
+        article strong {
+            color: var(--brown);
+        }
+        article a {
+            color: var(--rust-deep);
+            text-decoration: underline;
+            text-decoration-thickness: 2px;
+            text-underline-offset: 3px;
+        }
+        article a:hover {
+            color: var(--rust);
+        }
+        article ul {
+            margin: 0 0 20px 22px;
+        }
+        article li {
+            margin-bottom: 9px;
+            font-size: 16px;
+        }
+        .note {
+            background: var(--cream);
+            border: 3px solid var(--brown);
+            border-radius: 20px;
+            padding: 22px 26px;
+            margin: 28px 0;
+            box-shadow: 5px 5px 0 var(--mustard);
+        }
+        .note h4 {
+            font-size: 17px;
+            margin-bottom: 8px;
+            color: var(--rust);
+        }
+        .note p {
+            margin: 0;
+            font-size: 15.5px;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 26px 0;
+            background: #fff;
+            border: 3px solid var(--brown);
+            border-radius: 16px;
+            overflow: hidden;
+            box-shadow: 6px 6px 0 var(--brown);
+        }
+        th, td {
+            padding: 13px 16px;
+            text-align: left;
+            font-size: 15px;
+        }
+        th {
+            background: var(--mustard);
+            font-family: 'Baloo 2', sans-serif;
+            font-weight: 700;
+            color: var(--brown);
+        }
+        td {
+            border-top: 2px solid var(--cream);
+        }
+        .verdict {
+            background: var(--teal);
+            border: 3px solid var(--brown);
+            border-radius: 26px;
+            padding: 34px;
+            margin: 36px 0;
+            text-align: center;
+            box-shadow: 7px 7px 0 var(--brown);
+        }
+        .verdict h4 {
+            font-family: 'Baloo 2', sans-serif;
+            font-size: 14px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            color: var(--mustard);
+            margin-bottom: 6px;
+        }
+        .verdict .n {
+            font-family: 'Bungee', cursive;
+            font-size: 40px;
+            color: var(--cream);
+        }
+        .verdict p {
+            color: #D7E9E7;
+            margin: 14px 0 0;
+            font-size: 16px;
+        }
+        .pros-cons {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 22px;
+            margin: 36px 0;
+        }
+        .pros, .cons {
+            border: 3px solid var(--brown);
+            border-radius: 22px;
+            padding: 26px;
+            box-shadow: 5px 5px 0 var(--brown);
+        }
+        .pros { background: #E7F0DD; }
+        .cons { background: #FBE6D3; }
+        .pros h3, .cons h3 {
+            font-size: 19px;
+            margin-bottom: 14px;
+        }
+        .pros h3 { color: #3f6b28; }
+        .cons h3 { color: #a04e22; }
+        .pros li, .cons li {
+            margin-left: 18px;
+            font-size: 15px;
+            margin-bottom: 8px;
+        }
+        .cta {
+            background: var(--cream);
+            border: 3px solid var(--brown);
+            border-radius: 26px;
+            padding: 42px 32px;
+            margin: 46px 0;
+            text-align: center;
+            box-shadow: 8px 8px 0 var(--rust);
+        }
+        .cta h3 {
+            font-size: 27px;
+            margin-bottom: 10px;
+        }
+        .cta p {
+            color: var(--brown-soft);
+            font-size: 15px;
+            margin-bottom: 24px;
+        }
+        .btn {
+            display: inline-block;
+            font-family: 'Baloo 2', sans-serif;
+            font-weight: 700;
+            font-size: 17px;
+            text-decoration: none;
+            padding: 16px 38px;
+            border-radius: 999px;
+            background: var(--rust);
+            color: var(--cream);
+            border: 3px solid var(--brown);
+            box-shadow: 5px 5px 0 var(--brown);
+            transition: var(--t);
+        }
+        .btn:hover {
+            transform: translate(-2px, -2px);
+            box-shadow: 8px 8px 0 var(--brown);
+        }
+        .related {
+            margin-top: 54px;
+        }
+        .related h2 {
+            font-size: 23px;
+            margin-bottom: 18px;
+        }
+        .related a {
+            display: block;
+            background: #fff;
+            border: 3px solid var(--brown);
+            border-radius: 16px;
+            padding: 16px 22px;
+            margin-bottom: 14px;
+            text-decoration: none;
+            font-family: 'Baloo 2', sans-serif;
+            font-weight: 700;
+            font-size: 16px;
+            color: var(--brown);
+            box-shadow: 5px 5px 0 var(--mustard);
+            transition: var(--t);
+        }
+        .related a:hover { transform: translate(-2px, -2px); box-shadow: 7px 7px 0 var(--rust); color: var(--rust); }
+        footer {
+            background: var(--brown);
+            color: var(--cream);
+            margin-top: 56px;
+            padding: 52px 0 28px;
+        }
+        .foot-grid {
+            display: grid;
+            grid-template-columns: 2fr 1fr 1fr 1fr;
+            gap: 34px;
+            margin-bottom: 34px;
+        }
+        .foot-col h4 {
+            font-family: 'Baloo 2', sans-serif;
+            font-size: 17px;
+            color: var(--mustard);
+            margin-bottom: 16px;
+        }
+        .foot-col p, .foot-col a {
+            color: #E4D3B4;
+            font-size: 14.5px;
+        }
+        .foot-col a {
+            display: block;
+            text-decoration: none;
+            margin-bottom: 9px;
+            transition: var(--t);
+        }
+        .foot-col a:hover { color: var(--mustard); }
+        .copyright {
+            text-align: center;
+            color: #C9B491;
+            font-size: 13px;
+            padding-top: 22px;
+            border-top: 1px solid rgba(247, 233, 203, .18);
+        }
+        @media(max-width:768px) {
+            article h1 {
+                font-size: 31px;
+            }
+            article h2 {
+                font-size: 24px;
+            }
+            .pros-cons {
+                grid-template-columns: 1fr;
+            }
+            .foot-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+            .nav-links {
+                display: none;
+            }
+        }
+        @media(max-width:560px) {
+            .foot-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+<div class="stripe"></div>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo"><span class="sun"></span>Sundial</a>
+        <nav class="nav-links">
+            <a href="../index.html#home">Home</a>
+            <a href="../index.html#reads">Reviews</a>
+            <a href="../index.html#about">About</a>
+            <a href="../index.html#privacy">Privacy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container">
+<article>
+    <span class="chip">Tools</span>
+    <h1>Champion Direct : acheter l'outillage pro au bon moment</h1>
+    <p class="byline"><time datetime="2026-10-20">Published October 20, 2026</time></p>
+
+
+        <p>Sur un devis d'outillage, la ligne qui fait la différence n'est pas le prix affiché mais le prix hors taxes comparé d'une enseigne à l'autre. Champion Direct affiche systématiquement ses tarifs en HT, avec le prix barré et la remise en pourcentage à côté – 1 501,21 € HT ramenés à 1 149,00 € HT sur une unité de perçage, 5 217,30 € HT à 3 099,00 € HT sur un générateur. C'est pratique pour un professionnel, à condition de refaire le calcul en TTC quand on compare avec un site grand public, qui affiche l'inverse.</p>
+        <h2>Lire une fiche produit en trois lignes</h2>
+        <p>Chaque référence se lit dans le même ordre : le prix d'origine, le prix remisé, le pourcentage, puis la mention de stock. Sur les pages consultées, les six références mises en avant étaient toutes indiquées en stock, ce qui n'est pas anodin : une remise de 44 % sur un coffret disponible tout de suite ne vaut pas une remise de 50 % sur une référence à six semaines. Vérifiez également la référence fabricant, du type CH000798062, qui permet de retrouver la pièce chez un autre revendeur et de comparer à référence égale.</p>
+        <h2>Les opérations du moment, sans se laisser guider</h2>
+        <p>La page d'accueil met en avant quatre entrées : une opération spéciale atelier et équipements, une sélection pluie et intempéries, la marque KS TOOLS et les services. Ces entrées changent au fil de l'année et ne recouvrent pas les mêmes besoins. L'opération atelier concerne l'électroportatif, la soudure, l'air comprimé et l'énergie ; la sélection pluie rassemble surtout des EPI – vêtements DELTA PLUS, BEKINA, COVERGUARD – et sert à équiper une équipe avant l'hiver plutôt qu'à renouveler un parc machines.</p>
+        <table>
+            <thead><tr><th>Besoin</th><th>Référence repérée</th><th>Prix HT avant / après</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Percer de l'acier sur chantier</td><td>Unité de perçage magnétique AKBC 36 MAGFORCE 18V Solo (FEIN)</td><td>1 501,21 € / 1 149,00 € (-23 %)</td></tr>
+            <tr>
+            <td>Souder en espace confiné</td><td>Cagoule de soudage ventilée RADIKAL AIRKOS (WELTEK)</td><td>817,71 € / 675,00 € (-17 %)</td></tr>
+            <tr>
+            <td>Dépannage outillage courant</td><td>Coffret de dépannage TFCO-136P (PROMAC)</td><td>321,30 € / 179,00 € (-44 %)</td></tr>
+            <tr>
+            <td>Alimenter un poste en air comprimé</td><td>Compresseur SILENT CLASSIC 10/12 SH 12L (LACME)</td><td>223,35 € / 149,00 € (-33 %)</td></tr>
+            <tr>
+            <td>Travailler hors réseau</td><td>Générateur 3.6KM BATTPAK 3621 (GOLZ)</td><td>5 217,30 € / 3 099,00 € (-41 %)</td></tr>
+            <tr>
+            <td>Deux machines, deux batteries</td><td>Pack MAKITA DDF484RGJ + DGA504Z + 2 batteries</td><td>485,59 € / 389,00 € (-20 %)</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=9656Eju01C0rrwvpO1lYBbrAo3Z1udu8bYS9XgbKmJwm5efwPF7HmqV1GSHIMU19RdkMryFnT79CDZgW2PXOHS8lJaJ8MKdMA_bIsNQ_c_c&new=https%3A%2F%2Fwww.champion-direct.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop Champion Direct</a>.</p>
+        <h2>Le compte pro change le prix, pas le catalogue</h2>
+        <p>La bannière « Connectez-vous pour accéder à vos tarifs » indique l'essentiel : une partie des prix n'est visible qu'après connexion, et le compte pro plus ouvre des conditions supplémentaires. Concrètement, cela veut dire que le prix affiché publiquement n'est pas votre prix. Avant de comparer, ouvrez un compte, rattachez-le à un magasin – l'accueil propose de choisir un magasin – puis refaites votre panier connecté. Sans cette étape, vous comparez un tarif vitrine avec des tarifs négociés, et la conclusion est fausse.</p>
+        <h2>Services : magasin, en ligne, chez vous</h2>
+        <p>Les services sont organisés en trois blocs : en magasin, en ligne, chez vous. Cette organisation compte pour l'outillage lourd : un générateur de 3 099 € HT ou un compresseur ne s'achètent pas comme une paire de gants, il faut savoir qui livre, comment, et qui reprend en cas de panne. Posez la question avant la commande, pas après : délai de mise à disposition, conditions de reprise et interlocuteur en cas de SAV. Un revendeur qui répond à ces trois points vaut une remise supplémentaire.</p>
+        <h2>EPI : ce qu'il ne faut pas acheter en promotion</h2>
+        <p>Une remise sur un casque, des lunettes ou des gants est agréable, mais l'EPI se choisit d'abord sur la norme et le niveau de protection, ensuite sur le prix. La cagoule de soudage ventilée mise en avant est un bon exemple : c'est un équipement de confort et de sécurité, pas un consommable, et une remise de 17 % sur 817,71 € HT représente un vrai budget – à condition que le modèle corresponde au poste de travail. Achetez l'EPI qui protège l'usage réel, pas celui qui est en promotion cette semaine.</p>
+        <h2>Marques partenaires : à quoi elles servent vraiment</h2>
+        <p>Le catalogue cite une liste dense de marques – FEIN, WELTEK, PROMAC, LACME, GOLZ, MAKITA, KS TOOLS, DELTA PLUS, BEKINA, COVERGUARD, KARCHER – et cette liste est un outil de travail, pas un argument. Elle sert à vérifier qu'une référence précise existe chez le fabricant, à trouver la notice et les consommables, et à comparer le prix de la même machine ailleurs. Un revendeur qui porte beaucoup de marques est utile surtout parce qu'il vous laisse choisir la marque du poste de travail, pas parce qu'il en a beaucoup.</p>
+        <h2>Le calcul qui évite les mauvaises surprises</h2>
+        <p>Trois chiffres suffisent : le prix HT, la TVA et le coût d'usage. Le coût d'usage, c'est-à-dire les consommables, les batteries, l'entretien et l'immobilisation en cas de panne, pèse souvent plus lourd que la remise. Sur un pack machine + deux batteries, la question n'est pas de savoir si 389 € HT est un bon prix, mais si les deux batteries correspondent à votre usage quotidien. Sur un générateur, la question est la puissance réelle nécessaire, pas la puissance maximale annoncée.</p>
+        <ul>
+            <li>Comparer en HT entre professionnels, en TTC avec le grand public.</li>
+            <li>Vérifier la référence fabricant avant de comparer deux offres.</li>
+            <li>Regarder le stock avant la remise : une rupture annule l'économie.</li>
+            <li>Se connecter au compte pro et rattacher un magasin avant de conclure.</li>
+            <li>Choisir l'EPI sur la norme et l'usage, jamais sur le pourcentage.</li>
+            <li>Demander les conditions de livraison et de reprise pour le matériel lourd.</li>
+        </ul>
+        <blockquote><p>Une remise se mesure au prix hors taxes, une économie se mesure au coût d'usage.</p></blockquote>
+        <h2>Dans quel ordre acheter</h2>
+        <p>Commencez par l'outillage qui bloque le chantier – perçage, découpe, vissage – puis l'énergie, puis l'EPI, puis le confort. Les opérations « atelier et équipements » sont justement construites autour de cet ordre : électroportatif, soudage, air comprimé, groupes électrogènes. Si vous équipez une équipe entière, traitez l'EPI en une seule commande pour homogénéiser les tailles et les normes, et gardez les remises importantes pour les machines qui resteront dix ans dans l'atelier.</p>
+        <div class="cta">
+            <p><a class="btn" href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=9656Eju01C0rrwvpO1lYBbrAo3Z1udu8bYS9XgbKmJwm5efwPF7HmqV1GSHIMU19RdkMryFnT79CDZgW2PXOHS8lJaJ8MKdMA_bIsNQ_c_c&new=https%3A%2F%2Fwww.champion-direct.com%2F" target="_blank" rel="sponsored nofollow noopener">Voir la boutique Champion Direct</a></p>
+        </div>
+        <p>Les prix cités sont ceux affichés en HT sur le site au moment de la consultation, hors connexion au compte pro ; ils évoluent avec les opérations commerciales et le stock. Vérifiez le tarif applicable une fois connecté, ainsi que la disponibilité et les conditions de livraison, avant de valider une commande.</p>
+        <p style="font-size:13px;color:#888;">Champion Direct 的內容與價格以官網即時顯示為準（<a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=9656Eju01C0rrwvpO1lYBbrAo3Z1udu8bYS9XgbKmJwm5efwPF7HmqV1GSHIMU19RdkMryFnT79CDZgW2PXOHS8lJaJ8MKdMA_bIsNQ_c_c&new=https%3A%2F%2Fwww.champion-direct.com%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+</article>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="foot-grid">
+            <div class="foot-col">
+                <h4>Sundial Reviews</h4>
+                <p>Warm, honest reviews for home, kitchen, style and beauty, written for readers in Europe and North America.</p>
+            </div>
+            <div class="foot-col">
+                <h4>Categories</h4>
+                <a href="../index.html#cats-sec">Kitchen &amp; Table</a>
+                <a href="../index.html#cats-sec">Home &amp; Living</a>
+                <a href="../index.html#cats-sec">Style</a>
+                <a href="../index.html#cats-sec">Beauty &amp; Tools</a>
+            </div>
+            <div class="foot-col">
+                <h4>Pages</h4>
+                <a href="../index.html#home">Home</a>
+                <a href="../index.html#reads">All Reviews</a>
+                <a href="../index.html#about">About Us</a>
+            </div>
+            <div class="foot-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="copyright">&copy; 2026 Sundial Reviews. All Rights Reserved.</div>
+    </div>
+</footer>
+</body>
+</html>

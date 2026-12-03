@@ -1,0 +1,472 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Route ou trail : composer son quiver chez Endurance Store | Sundial Reviews</title>
+    <meta name="description" content="Chaussures de route et de trail, de 150 € à 250 € : comment lire le catalogue d'Endurance Store, quels modèles pour quel usage et où placer son budget.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bungee&family=Baloo+2:wght@500;600;700;800&family=Karla:ital,wght@0,400;0,500;0,700;1,400&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        :root {
+            --cream: #F7E9CB;
+            --paper: #FCF5E4;
+            --rust: #C1552E;
+            --mustard: #E2A61C;
+            --teal: #2E7B78;
+            --brown: #432F1F;
+            --brown-soft: #6E5439;
+            --t: all .25s ease;
+        }
+        body {
+            font-family: 'Karla', sans-serif;
+            background: var(--paper);
+            color: var(--brown);
+            line-height: 1.75;
+        }
+        h1, h2 {
+            font-family: 'Bungee', cursive;
+            font-weight: 400;
+            line-height: 1.08;
+            letter-spacing: .5px;
+        }
+        h3, h4 {
+            font-family: 'Baloo 2', sans-serif;
+            font-weight: 700;
+            line-height: 1.2;
+        }
+        .container {
+            max-width: 1060px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+        .stripe {
+            background: repeating-linear-gradient(90deg, var(--rust) 0 22px, var(--mustard) 22px 44px, var(--teal) 44px 66px, var(--brown) 66px 88px);
+            height: 8px;
+        }
+        header {
+            background: var(--cream);
+            border-bottom: 3px solid var(--brown);
+            position: sticky;
+            top: 0;
+            z-index: 99;
+        }
+        .nav-wrap {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            height: 78px;
+        }
+        .logo {
+            font-family: 'Bungee', cursive;
+            font-size: 24px;
+            color: var(--rust);
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        .logo .sun {
+            width: 24px;
+            height: 24px;
+            border-radius: 50%;
+            background: repeating-conic-gradient(var(--mustard) 0deg 20deg, var(--rust) 20deg 40deg);
+            box-shadow: 0 0 0 3px var(--brown);
+        }
+        .nav-links a {
+            font-family: 'Baloo 2', sans-serif;
+            font-weight: 700;
+            font-size: 15px;
+            text-decoration: none;
+            margin-left: 22px;
+            color: var(--brown);
+            padding: 6px 14px;
+            border-radius: 999px;
+            transition: var(--t);
+        }
+        .nav-links a:hover { background: var(--mustard); }
+        article {
+            max-width: 780px;
+            margin: 48px auto 0;
+        }
+        .chip {
+            display: inline-block;
+            background: var(--brown);
+            color: var(--cream);
+            font-family: 'Baloo 2', sans-serif;
+            font-weight: 700;
+            font-size: 12.5px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            padding: 7px 16px;
+            border-radius: 999px;
+            margin-bottom: 20px;
+        }
+        article h1 {
+            font-size: 42px;
+            margin-bottom: 16px;
+        }
+        .byline {
+            font-family: 'Baloo 2', sans-serif;
+            font-weight: 700;
+            font-size: 13px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            color: var(--rust);
+            margin-bottom: 24px;
+        }
+        article p {
+            font-size: 17px;
+            color: var(--brown-soft);
+            margin-bottom: 20px;
+        }
+        article h2 {
+            font-size: 28px;
+            margin: 40px 0 14px;
+            color: var(--brown);
+        }
+        article strong {
+            color: var(--brown);
+        }
+        article a {
+            color: var(--rust-deep);
+            text-decoration: underline;
+            text-decoration-thickness: 2px;
+            text-underline-offset: 3px;
+        }
+        article a:hover {
+            color: var(--rust);
+        }
+        article ul {
+            margin: 0 0 20px 22px;
+        }
+        article li {
+            margin-bottom: 9px;
+            font-size: 16px;
+        }
+        .note {
+            background: var(--cream);
+            border: 3px solid var(--brown);
+            border-radius: 20px;
+            padding: 22px 26px;
+            margin: 28px 0;
+            box-shadow: 5px 5px 0 var(--mustard);
+        }
+        .note h4 {
+            font-size: 17px;
+            margin-bottom: 8px;
+            color: var(--rust);
+        }
+        .note p {
+            margin: 0;
+            font-size: 15.5px;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 26px 0;
+            background: #fff;
+            border: 3px solid var(--brown);
+            border-radius: 16px;
+            overflow: hidden;
+            box-shadow: 6px 6px 0 var(--brown);
+        }
+        th, td {
+            padding: 13px 16px;
+            text-align: left;
+            font-size: 15px;
+        }
+        th {
+            background: var(--mustard);
+            font-family: 'Baloo 2', sans-serif;
+            font-weight: 700;
+            color: var(--brown);
+        }
+        td {
+            border-top: 2px solid var(--cream);
+        }
+        .verdict {
+            background: var(--teal);
+            border: 3px solid var(--brown);
+            border-radius: 26px;
+            padding: 34px;
+            margin: 36px 0;
+            text-align: center;
+            box-shadow: 7px 7px 0 var(--brown);
+        }
+        .verdict h4 {
+            font-family: 'Baloo 2', sans-serif;
+            font-size: 14px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            color: var(--mustard);
+            margin-bottom: 6px;
+        }
+        .verdict .n {
+            font-family: 'Bungee', cursive;
+            font-size: 40px;
+            color: var(--cream);
+        }
+        .verdict p {
+            color: #D7E9E7;
+            margin: 14px 0 0;
+            font-size: 16px;
+        }
+        .pros-cons {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 22px;
+            margin: 36px 0;
+        }
+        .pros, .cons {
+            border: 3px solid var(--brown);
+            border-radius: 22px;
+            padding: 26px;
+            box-shadow: 5px 5px 0 var(--brown);
+        }
+        .pros { background: #E7F0DD; }
+        .cons { background: #FBE6D3; }
+        .pros h3, .cons h3 {
+            font-size: 19px;
+            margin-bottom: 14px;
+        }
+        .pros h3 { color: #3f6b28; }
+        .cons h3 { color: #a04e22; }
+        .pros li, .cons li {
+            margin-left: 18px;
+            font-size: 15px;
+            margin-bottom: 8px;
+        }
+        .cta {
+            background: var(--cream);
+            border: 3px solid var(--brown);
+            border-radius: 26px;
+            padding: 42px 32px;
+            margin: 46px 0;
+            text-align: center;
+            box-shadow: 8px 8px 0 var(--rust);
+        }
+        .cta h3 {
+            font-size: 27px;
+            margin-bottom: 10px;
+        }
+        .cta p {
+            color: var(--brown-soft);
+            font-size: 15px;
+            margin-bottom: 24px;
+        }
+        .btn {
+            display: inline-block;
+            font-family: 'Baloo 2', sans-serif;
+            font-weight: 700;
+            font-size: 17px;
+            text-decoration: none;
+            padding: 16px 38px;
+            border-radius: 999px;
+            background: var(--rust);
+            color: var(--cream);
+            border: 3px solid var(--brown);
+            box-shadow: 5px 5px 0 var(--brown);
+            transition: var(--t);
+        }
+        .btn:hover {
+            transform: translate(-2px, -2px);
+            box-shadow: 8px 8px 0 var(--brown);
+        }
+        .related {
+            margin-top: 54px;
+        }
+        .related h2 {
+            font-size: 23px;
+            margin-bottom: 18px;
+        }
+        .related a {
+            display: block;
+            background: #fff;
+            border: 3px solid var(--brown);
+            border-radius: 16px;
+            padding: 16px 22px;
+            margin-bottom: 14px;
+            text-decoration: none;
+            font-family: 'Baloo 2', sans-serif;
+            font-weight: 700;
+            font-size: 16px;
+            color: var(--brown);
+            box-shadow: 5px 5px 0 var(--mustard);
+            transition: var(--t);
+        }
+        .related a:hover { transform: translate(-2px, -2px); box-shadow: 7px 7px 0 var(--rust); color: var(--rust); }
+        footer {
+            background: var(--brown);
+            color: var(--cream);
+            margin-top: 56px;
+            padding: 52px 0 28px;
+        }
+        .foot-grid {
+            display: grid;
+            grid-template-columns: 2fr 1fr 1fr 1fr;
+            gap: 34px;
+            margin-bottom: 34px;
+        }
+        .foot-col h4 {
+            font-family: 'Baloo 2', sans-serif;
+            font-size: 17px;
+            color: var(--mustard);
+            margin-bottom: 16px;
+        }
+        .foot-col p, .foot-col a {
+            color: #E4D3B4;
+            font-size: 14.5px;
+        }
+        .foot-col a {
+            display: block;
+            text-decoration: none;
+            margin-bottom: 9px;
+            transition: var(--t);
+        }
+        .foot-col a:hover { color: var(--mustard); }
+        .copyright {
+            text-align: center;
+            color: #C9B491;
+            font-size: 13px;
+            padding-top: 22px;
+            border-top: 1px solid rgba(247, 233, 203, .18);
+        }
+        @media(max-width:768px) {
+            article h1 {
+                font-size: 31px;
+            }
+            article h2 {
+                font-size: 24px;
+            }
+            .pros-cons {
+                grid-template-columns: 1fr;
+            }
+            .foot-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+            .nav-links {
+                display: none;
+            }
+        }
+        @media(max-width:560px) {
+            .foot-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+<div class="stripe"></div>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo"><span class="sun"></span>Sundial</a>
+        <nav class="nav-links">
+            <a href="../index.html#home">Home</a>
+            <a href="../index.html#reads">Reviews</a>
+            <a href="../index.html#about">About</a>
+            <a href="../index.html#privacy">Privacy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container">
+<article>
+    <span class="chip">Sportswear</span>
+    <h1>Route ou trail : composer son quiver chez Endurance Store</h1>
+    <p class="byline"><time datetime="2026-10-14">Published October 14, 2026</time></p>
+
+
+        <p>Le catalogue d'Endurance Store se lit comme une grille de prix plutôt que comme un mur de marques. Les chaussures de running y commencent à 150 € et montent à 250 €, les modèles de trail se tiennent entre 150 € et 190 €, et l'écart de 100 € entre l'entrée et le haut de la fourchette ne correspond pas à une différence de qualité mais à une différence d'usage. C'est ce que la page des best-sellers ne dit pas, et c'est là que se joue le choix.</p>
+        <h2>Ce que la fourchette de prix raconte</h2>
+        <p>Trois blocs se dessinent. Autour de 150 €, on trouve les Clifton Pro et les Trabuco Max 5 : des modèles polyvalents, pensés pour absorber des kilomètres réguliers sans exiger un geste technique particulier. Entre 160 € et 190 €, la zone la plus dense du site, arrivent les Brooks Ghost 18, les New Balance 1080v15 Breathe, les Puma Deviate Nitro Elite 4 et les Hoka Mafate 5 : c'est là que se trouvent les chaussures que l'on garde une saison entière, route et trail confondus. Au-dessus de 200 €, avec les Novablast 6 et surtout les Saucony Triumph 24 à 250 €, on paie un amorti plus généreux et une durée de vie annoncée plus longue.</p>
+        <table>
+            <thead><tr><th>Modèle</th><th>Prix affiché</th><th>Pour qui</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Hoka Clifton Pro</td><td>150,00 €</td><td>Usage route régulier, sorties souples, première paire sérieuse.</td></tr>
+            <tr>
+            <td>Asics Trabuco Max 5</td><td>150,00 €</td><td>Trail accessible, chemins roulants, premier terrain gras.</td></tr>
+            <tr>
+            <td>Brooks Ghost 18</td><td>160,00 €</td><td>Route polyvalente, l'entrée de gamme qui tient la saison.</td></tr>
+            <tr>
+            <td>New Balance 1080v15 Breathe (femme)</td><td>170,00 €</td><td>Pied large, volume, longues sorties d'été.</td></tr>
+            <tr>
+            <td>Brooks Ghost Trail (femme)</td><td>170,00 €</td><td>Trail souple pour coureuses légères.</td></tr>
+            <tr>
+            <td>Puma Deviate Nitro Elite 4</td><td>180,00 €</td><td>Allure rapide, course sur route.</td></tr>
+            <tr>
+            <td>Hoka Mafate 5</td><td>180,00 €</td><td>Trail technique, terrain engagé.</td></tr>
+            <tr>
+            <td>Nnormal Tomir 2.0 NN</td><td>190,00 €</td><td>Trail long, montagne, sorties de plusieurs heures.</td></tr>
+            <tr>
+            <td>Asics Novablast 6</td><td>200,00 €</td><td>Route dynamique, coureur expérimenté.</td></tr>
+            <tr>
+            <td>Saucony Triumph 24</td><td>250,00 €</td><td>Amorti maximal, gros volumes, blessures récurrentes.</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=2468APoP4KafeDjfOpEvl7uPBc4dmfyeXUjAYdTf4QY_b6_a6tSjyBV4Zkw_ayqpLw28PhoeoRjdEXM1_bCunt4i8VKub9nlq_bwI1FMZ2w_c_c&new=https%3A%2F%2Fendurance-store.fr%2F%3Futm_source%3Dkwanko%26utm_campaign%3D%7Bidsite%7D%26utm_term%3D%7Btypology%7D" target="_blank" rel="sponsored nofollow noopener">Shop Endurance Store</a>.</p>
+        <p>Un tableau de dix lignes ne remplace pas un essai, mais il évite l'erreur la plus fréquente : acheter la paire la plus chère du mur en croyant acheter la plus solide. Les Triumph 24 à 250 € sont d'excellentes chaussures de volume, et elles sont un mauvais choix pour quelqu'un qui court trois fois par semaine sur du bitume plat et veut une paire légère.</p>
+        <h2>Route et trail ne se comparent pas</h2>
+        <p>Le site sépare proprement les deux univers, et cette séparation est la première décision à prendre. En trail, la hauteur de crampons, la protection de la tige et la stabilité latérale comptent plus que le poids ; en route, c'est l'inverse, le poids et la souplesse du mesh décident du confort sur dix kilomètres. Une Ghost Trail à 180 € et une Ghost 18 à 160 € portent presque le même nom et ne répondent pas du tout à la même question. Si votre pratique est majoritairement routière avec deux ou trois sorties chemins par an, une Trabuco Max 5 à 150 € suffit ; si vous courez en montagne toutes les semaines, les 190 € du Tomir 2.0 NN se justifient.</p>
+        <h2>Femme, homme : vérifier la version avant le prix</h2>
+        <p>Plusieurs modèles du catalogue existent en version femme, avec un prix qui bouge d'une dizaine d'euros pour la même chaussure : la 1080v15 Breathe est à 170 €, la Ghost Trail femme également, alors que la Ghost 18 homme est à 160 €. La différence tient à la semelle et au volume, rarement à la couleur. Avant de comparer deux lignes, lisez donc la mention femme ou homme dans l'intitulé : c'est elle qui explique l'écart, pas une promotion cachée.</p>
+        <h2>Les trois pièges du premier achat</h2>
+        <ul>
+            <li>Prendre la paire la plus chère pour la plus durable. Au-delà de 200 €, on achète de l'amorti et du volume, pas des kilomètres supplémentaires garantis.</li>
+            <li>Acheter du trail pour trois sorties par an. Une Trabuco Max 5 à 150 € couvre déjà les chemins roulants sans pénaliser la route.</li>
+            <li>Commander sans regarder les dernières sorties. La page Dernières sorties produits signale les nouveautés dont le prix n'a pas encore bougé, alors que les best-sellers sont parfois en fin de série.</li>
+        </ul>
+        <p>Le code EXTRA affiché sur le site retire 5 % supplémentaires, ce qui représente 7,50 € sur une paire à 150 € et 12,50 € sur une Triumph 24. Ce n'est pas un argument pour changer de modèle : c'est un argument pour attendre le bon moment sur le modèle déjà choisi. La page black-friday mérite d'être mise en favori pour la même raison, sans transformer la recherche d'une chaussure en chasse à la remise.</p>
+        <h2>Où mettre le budget quand on hésite</h2>
+        <p>Si vous hésitez entre deux paires séparées de 20 €, prenez celle dont la pointure est disponible. C'est une remarque moins élégante qu'un débat sur l'amorti, et elle évite de commander une demi-taille trop petite parce que le modèle convoité n'existe plus qu'en 44. Les univers du site, classés par pratique, permettent de filtrer sans parcourir toutes les marques ; la page Topmarques sert à vérifier qu'un modèle n'existe pas ailleurs dans le catalogue sous un autre nom.</p>
+        <p>Un dernier point de méthode, qui n'a rien de spectaculaire : lisez la fiche jusqu'au bout avant de comparer. Le poids, la hauteur de semelle et le type de mesh expliquent souvent mieux l'écart de prix que la marque, et deux modèles affichés à 180 € peuvent être conçus pour des coureurs très différents. La page Dernières sorties produits est utile pour repérer les modèles dont le prix vient d'être fixé, tandis que les best-sellers indiquent ce que les autres clients achètent réellement dans leur pointure. Croiser les deux évite de commander une nouveauté dont personne n'a encore parlé, ou de payer plein tarif une paire qui va passer en promotion deux semaines plus tard.</p>
+        <blockquote><p>La bonne chaussure n'est pas celle qui coûte le plus cher, c'est celle dont on connaît l'usage avant de l'acheter.</p></blockquote>
+        <h2>La méthode en quatre lignes</h2>
+        <p>Fixez la pratique d'abord : route, trail ou mixte. Fixez ensuite la fourchette : 150 € pour démarrer ou remplacer, 180 € pour tenir une saison complète, 250 € pour du volume et de l'amorti. Vérifiez la version femme ou homme dans l'intitulé. Appliquez le code EXTRA sur le modèle déjà retenu, et pas l'inverse. Le reste, ce sont des couleurs.</p>
+        <div class="cta">
+            <p><a class="btn" href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=2468APoP4KafeDjfOpEvl7uPBc4dmfyeXUjAYdTf4QY_b6_a6tSjyBV4Zkw_ayqpLw28PhoeoRjdEXM1_bCunt4i8VKub9nlq_bwI1FMZ2w_c_c&new=https%3A%2F%2Fendurance-store.fr%2F%3Futm_source%3Dkwanko%26utm_campaign%3D%7Bidsite%7D%26utm_term%3D%7Btypology%7D" target="_blank" rel="sponsored nofollow noopener">Voir Endurance Store</a></p>
+        </div>
+        <p>Un catalogue de chaussures se lit par usage, pas par prix. Une fois la pratique clarifiée, la fourchette de 150 € à 250 € cesse d'être un mur et devient une échelle : chaque marche correspond à un type de sortie, et il n'y a aucune raison de monter plus haut que nécessaire.</p>
+        <p style="font-size:13px;color:#888;">Endurance Store 的內容與價格以官網即時顯示為準（<a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=2468APoP4KafeDjfOpEvl7uPBc4dmfyeXUjAYdTf4QY_b6_a6tSjyBV4Zkw_ayqpLw28PhoeoRjdEXM1_bCunt4i8VKub9nlq_bwI1FMZ2w_c_c&new=https%3A%2F%2Fendurance-store.fr%2F%3Futm_source%3Dkwanko%26utm_campaign%3D%7Bidsite%7D%26utm_term%3D%7Btypology%7D" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+</article>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="foot-grid">
+            <div class="foot-col">
+                <h4>Sundial Reviews</h4>
+                <p>Warm, honest reviews for home, kitchen, style and beauty, written for readers in Europe and North America.</p>
+            </div>
+            <div class="foot-col">
+                <h4>Categories</h4>
+                <a href="../index.html#cats-sec">Kitchen &amp; Table</a>
+                <a href="../index.html#cats-sec">Home &amp; Living</a>
+                <a href="../index.html#cats-sec">Style</a>
+                <a href="../index.html#cats-sec">Beauty &amp; Tools</a>
+            </div>
+            <div class="foot-col">
+                <h4>Pages</h4>
+                <a href="../index.html#home">Home</a>
+                <a href="../index.html#reads">All Reviews</a>
+                <a href="../index.html#about">About Us</a>
+            </div>
+            <div class="foot-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="copyright">&copy; 2026 Sundial Reviews. All Rights Reserved.</div>
+    </div>
+</footer>
+</body>
+</html>

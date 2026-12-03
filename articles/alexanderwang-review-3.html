@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alexander Wang は「丈」で選ぶ：価格表を読み替える買い方と着回しの順番 | Sundial Reviews</title>
+    <meta name="description" content="アレクサンダー・ワンの一覧を丈で三つに分けると、買う順番が見えてきます。クロップ丈の仕立て、ドレープ、一着完結の価格帯と、日本から注文する前に確認したい地域設定まで整理します。クロップ丈が最も高く、デニムが最も働く理由も含めて、最初の一着から順に説明します。">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bungee&family=Baloo+2:wght@500;600;700;800&family=Karla:ital,wght@0,400;0,500;0,700;1,400&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        :root {
+            --cream: #F7E9CB;
+            --paper: #FCF5E4;
+            --rust: #C1552E;
+            --mustard: #E2A61C;
+            --teal: #2E7B78;
+            --brown: #432F1F;
+            --brown-soft: #6E5439;
+            --t: all .25s ease;
+        }
+        body {
+            font-family: 'Karla', sans-serif;
+            background: var(--paper);
+            color: var(--brown);
+            line-height: 1.75;
+        }
+        h1, h2 {
+            font-family: 'Bungee', cursive;
+            font-weight: 400;
+            line-height: 1.08;
+            letter-spacing: .5px;
+        }
+        h3, h4 {
+            font-family: 'Baloo 2', sans-serif;
+            font-weight: 700;
+            line-height: 1.2;
+        }
+        .container {
+            max-width: 1060px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+        .stripe {
+            background: repeating-linear-gradient(90deg, var(--rust) 0 22px, var(--mustard) 22px 44px, var(--teal) 44px 66px, var(--brown) 66px 88px);
+            height: 8px;
+        }
+        header {
+            background: var(--cream);
+            border-bottom: 3px solid var(--brown);
+            position: sticky;
+            top: 0;
+            z-index: 99;
+        }
+        .nav-wrap {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            height: 78px;
+        }
+        .logo {
+            font-family: 'Bungee', cursive;
+            font-size: 24px;
+            color: var(--rust);
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        .logo .sun {
+            width: 24px;
+            height: 24px;
+            border-radius: 50%;
+            background: repeating-conic-gradient(var(--mustard) 0deg 20deg, var(--rust) 20deg 40deg);
+            box-shadow: 0 0 0 3px var(--brown);
+        }
+        .nav-links a {
+            font-family: 'Baloo 2', sans-serif;
+            font-weight: 700;
+            font-size: 15px;
+            text-decoration: none;
+            margin-left: 22px;
+            color: var(--brown);
+            padding: 6px 14px;
+            border-radius: 999px;
+            transition: var(--t);
+        }
+        .nav-links a:hover { background: var(--mustard); }
+        article {
+            max-width: 780px;
+            margin: 48px auto 0;
+        }
+        .chip {
+            display: inline-block;
+            background: var(--brown);
+            color: var(--cream);
+            font-family: 'Baloo 2', sans-serif;
+            font-weight: 700;
+            font-size: 12.5px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            padding: 7px 16px;
+            border-radius: 999px;
+            margin-bottom: 20px;
+        }
+        article h1 {
+            font-size: 42px;
+            margin-bottom: 16px;
+        }
+        .byline {
+            font-family: 'Baloo 2', sans-serif;
+            font-weight: 700;
+            font-size: 13px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            color: var(--rust);
+            margin-bottom: 24px;
+        }
+        article p {
+            font-size: 17px;
+            color: var(--brown-soft);
+            margin-bottom: 20px;
+        }
+        article h2 {
+            font-size: 28px;
+            margin: 40px 0 14px;
+            color: var(--brown);
+        }
+        article strong {
+            color: var(--brown);
+        }
+        article a {
+            color: var(--rust-deep);
+            text-decoration: underline;
+            text-decoration-thickness: 2px;
+            text-underline-offset: 3px;
+        }
+        article a:hover {
+            color: var(--rust);
+        }
+        article ul {
+            margin: 0 0 20px 22px;
+        }
+        article li {
+            margin-bottom: 9px;
+            font-size: 16px;
+        }
+        .note {
+            background: var(--cream);
+            border: 3px solid var(--brown);
+            border-radius: 20px;
+            padding: 22px 26px;
+            margin: 28px 0;
+            box-shadow: 5px 5px 0 var(--mustard);
+        }
+        .note h4 {
+            font-size: 17px;
+            margin-bottom: 8px;
+            color: var(--rust);
+        }
+        .note p {
+            margin: 0;
+            font-size: 15.5px;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 26px 0;
+            background: #fff;
+            border: 3px solid var(--brown);
+            border-radius: 16px;
+            overflow: hidden;
+            box-shadow: 6px 6px 0 var(--brown);
+        }
+        th, td {
+            padding: 13px 16px;
+            text-align: left;
+            font-size: 15px;
+        }
+        th {
+            background: var(--mustard);
+            font-family: 'Baloo 2', sans-serif;
+            font-weight: 700;
+            color: var(--brown);
+        }
+        td {
+            border-top: 2px solid var(--cream);
+        }
+        .verdict {
+            background: var(--teal);
+            border: 3px solid var(--brown);
+            border-radius: 26px;
+            padding: 34px;
+            margin: 36px 0;
+            text-align: center;
+            box-shadow: 7px 7px 0 var(--brown);
+        }
+        .verdict h4 {
+            font-family: 'Baloo 2', sans-serif;
+            font-size: 14px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            color: var(--mustard);
+            margin-bottom: 6px;
+        }
+        .verdict .n {
+            font-family: 'Bungee', cursive;
+            font-size: 40px;
+            color: var(--cream);
+        }
+        .verdict p {
+            color: #D7E9E7;
+            margin: 14px 0 0;
+            font-size: 16px;
+        }
+        .pros-cons {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 22px;
+            margin: 36px 0;
+        }
+        .pros, .cons {
+            border: 3px solid var(--brown);
+            border-radius: 22px;
+            padding: 26px;
+            box-shadow: 5px 5px 0 var(--brown);
+        }
+        .pros { background: #E7F0DD; }
+        .cons { background: #FBE6D3; }
+        .pros h3, .cons h3 {
+            font-size: 19px;
+            margin-bottom: 14px;
+        }
+        .pros h3 { color: #3f6b28; }
+        .cons h3 { color: #a04e22; }
+        .pros li, .cons li {
+            margin-left: 18px;
+            font-size: 15px;
+            margin-bottom: 8px;
+        }
+        .cta {
+            background: var(--cream);
+            border: 3px solid var(--brown);
+            border-radius: 26px;
+            padding: 42px 32px;
+            margin: 46px 0;
+            text-align: center;
+            box-shadow: 8px 8px 0 var(--rust);
+        }
+        .cta h3 {
+            font-size: 27px;
+            margin-bottom: 10px;
+        }
+        .cta p {
+            color: var(--brown-soft);
+            font-size: 15px;
+            margin-bottom: 24px;
+        }
+        .btn {
+            display: inline-block;
+            font-family: 'Baloo 2', sans-serif;
+            font-weight: 700;
+            font-size: 17px;
+            text-decoration: none;
+            padding: 16px 38px;
+            border-radius: 999px;
+            background: var(--rust);
+            color: var(--cream);
+            border: 3px solid var(--brown);
+            box-shadow: 5px 5px 0 var(--brown);
+            transition: var(--t);
+        }
+        .btn:hover {
+            transform: translate(-2px, -2px);
+            box-shadow: 8px 8px 0 var(--brown);
+        }
+        .related {
+            margin-top: 54px;
+        }
+        .related h2 {
+            font-size: 23px;
+            margin-bottom: 18px;
+        }
+        .related a {
+            display: block;
+            background: #fff;
+            border: 3px solid var(--brown);
+            border-radius: 16px;
+            padding: 16px 22px;
+            margin-bottom: 14px;
+            text-decoration: none;
+            font-family: 'Baloo 2', sans-serif;
+            font-weight: 700;
+            font-size: 16px;
+            color: var(--brown);
+            box-shadow: 5px 5px 0 var(--mustard);
+            transition: var(--t);
+        }
+        .related a:hover { transform: translate(-2px, -2px); box-shadow: 7px 7px 0 var(--rust); color: var(--rust); }
+        footer {
+            background: var(--brown);
+            color: var(--cream);
+            margin-top: 56px;
+            padding: 52px 0 28px;
+        }
+        .foot-grid {
+            display: grid;
+            grid-template-columns: 2fr 1fr 1fr 1fr;
+            gap: 34px;
+            margin-bottom: 34px;
+        }
+        .foot-col h4 {
+            font-family: 'Baloo 2', sans-serif;
+            font-size: 17px;
+            color: var(--mustard);
+            margin-bottom: 16px;
+        }
+        .foot-col p, .foot-col a {
+            color: #E4D3B4;
+            font-size: 14.5px;
+        }
+        .foot-col a {
+            display: block;
+            text-decoration: none;
+            margin-bottom: 9px;
+            transition: var(--t);
+        }
+        .foot-col a:hover { color: var(--mustard); }
+        .copyright {
+            text-align: center;
+            color: #C9B491;
+            font-size: 13px;
+            padding-top: 22px;
+            border-top: 1px solid rgba(247, 233, 203, .18);
+        }
+        @media(max-width:768px) {
+            article h1 {
+                font-size: 31px;
+            }
+            article h2 {
+                font-size: 24px;
+            }
+            .pros-cons {
+                grid-template-columns: 1fr;
+            }
+            .foot-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+            .nav-links {
+                display: none;
+            }
+        }
+        @media(max-width:560px) {
+            .foot-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+<div class="stripe"></div>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo"><span class="sun"></span>Sundial</a>
+        <nav class="nav-links">
+            <a href="../index.html#home">Home</a>
+            <a href="../index.html#reads">Reviews</a>
+            <a href="../index.html#about">About</a>
+            <a href="../index.html#privacy">Privacy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container">
+<article>
+    <span class="chip">Lifestyle</span>
+    <h1>Alexander Wang は「丈」で選ぶ：価格表を読み替える買い方と着回しの順番</h1>
+    <p class="byline"><time datetime="2026-11-11">Published November 11, 2026</time></p>
+
+
+        <p>この店の値札は、布の量と手間を測っている。一覧の価格は $175 から $1,295 まで開いているが、その差は素材の格ではなく、一着が体のどこまでを覆い、どれだけの仕立てを要するかで決まる。最初に決めるべきは「何を買うか」ではなく「どの丈が自分の一週間に合うか」だ。</p>
+        <h2>まず丈で三つに分ける</h2>
+        <p>腰の上で終わる仕立てが一つ目で、<strong>クロップドブレザー</strong> $1,295、<strong>テーラードパンツ</strong> $1,195、<strong>ミニスコート</strong> $795、<strong>ピンストライプのスコート</strong> $525 が入る。二つ目は布が落ちるもので、<strong>アシンメトリードレープミディドレス</strong> $695、<strong>ケープレットシャツ</strong> $595、<strong>ポロドレス</strong> $795。三つ目は一着で完結する服で、<strong>ツイードブレザードレス</strong> $1,195 と<strong>プリスタイルドスカーフビスチェミニドレス</strong> $850 になる。</p>
+        <p>三つは好みの違いではなく、着替えの考え方の違いだ。クロップ丈はウエストで服を終わらせ、ドレープは布の動きで終わらせ、一着完結は朝の判断そのものを消す。値段は、それぞれが必要とする手間の量に対応している。</p>
+        <h2>クロップ丈が一番高い理由</h2>
+        <p>最も高い二点はどちらもクロップ丈の仕立てだ。腰の上で終わるジャケットには視覚的なウエストを上げる効果があり、太めのパンツを合わせても意図的に見える。<strong>$1,295</strong> のブレザーは単体でも、<strong>$1,195</strong> のパンツと組でも成立し、スリップドレスに羽織れば夜の服になる。この切り替えの多さが値段の根拠だ。</p>
+        <h2>丈と価格の対応</h2>
+        <table>
+            <thead><tr><th>丈</th><th>主なアイテム</th><th>価格帯</th><th>着る場面</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>クロップ丈</td><td>クロップドブレザー、テーラードパンツ、ミニスコート</td><td>$525〜$1,295</td><td>仕事、会食、人に会う日</td></tr>
+            <tr>
+            <td>ドレープ</td><td>アシンメトリーミディ、ケープレットシャツ、ポロドレス</td><td>$595〜$795</td><td>夜、旅行、寒暖差のある日</td></tr>
+            <tr>
+            <td>一着完結</td><td>ツイードブレザードレス、プリスタイルドミニ</td><td>$850〜$1,195</td><td>一着で決めたい日</td></tr>
+            <tr>
+            <td>デニム</td><td>フロートジーン、オーバーサイズフーディ</td><td>$595〜$695</td><td>週末、移動日</td></tr>
+            <tr>
+            <td>トップス</td><td>シルクカミシャツトップ、クリスタルツイストトップ</td><td>$495〜$695</td><td>仕立ての下に重ねる</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=539dm_axtXuvOCIYmpX_btUb9y0B_aeZq9q5ixV_bQgC74apRX_bh8TkLBWUttG1snbdRvBtqjxsfg09PP4bvZuWucV4ye_b_abjq7WwDaE0w_c_c&new=https%3A%2F%2Fwww.alexanderwang.com%2Fjp-ja%2F" target="_blank" rel="sponsored nofollow noopener">Shop Alexanderwang</a>.</p>
+        <h2>夜はドレープか、整った一着か</h2>
+        <p>夜の答えは二つある。<strong>アシンメトリードレープミディドレス</strong> $695 は柔らかい方で、構造を保つ手間がいらない。<strong>ツイードブレザードレス</strong> $1,195 は仕立ての方で、上を選ぶ必要がない。<strong>プリスタイルドミニ</strong> $850 はスタイリングが済んでいるので、残る判断は靴だけになる。</p>
+        <h2>デニムは値段の割によく働く</h2>
+        <p><strong>フロートジーン</strong> $595 と<strong>起毛デニムのオーバーサイズフーディ</strong> $695 は、クリスタルを平日に下ろすための二点だ。ジーンはクロップドブレザーの下に収まる幅で作られ、フーディは意図的に大きいので、シルエットが選んだ結果に見える。二点でツイードブレザードレスとほぼ同じ金額になる。</p>
+        <h2>買う順番</h2>
+        <ul>
+            <li>フロートジーン $595。合わせられる回数が最も多い。</li>
+            <li>クロップドブレザー $1,295。仕事着で着る日が多い人向け。夜中心ならドレープミディ $695 を先に。</li>
+            <li>テーラードパンツ $1,195。ブレザーを上着からスーツに変える一点。</li>
+            <li>夜のトップス。シルクカミシャツトップ $495 か、クリスタルツイストトップ $695。</li>
+            <li>ミニスコート $795 とスコート $525 は、暖かい季節の追加。</li>
+        </ul>
+        <h2>注文前に確認すること</h2>
+        <p>見るべきは二点だ。一つはページ隅の国と言語のセレクターで、通貨、配送条件、在庫は選んだ地域に従って変わる。日本から注文するなら、地域を設定してから価格を見たい。もう一つは価格の幅で、$175 から $1,295 まで開いているということは、入口の価格帯がスタイリングの中心ではないということでもある。</p>
+        <blockquote><p>丈を決めれば、あとは価格が候補を絞る。値札は好みの話ではない。</p></blockquote>
+        <h2>まとめ</h2>
+        <p>最初に丈、次に買う順番、最後に色だ。クロップ丈は人に会う日、ドレープは夜、一着完結は判断をなくしたい朝に向く。クリスタルがこの三層をつなぐので、層をまたいで足しても互いに響き合う。ページには米国向けの通常配送無料の記載があるため、日本からの注文では適用条件を別に確認したい。</p>
+        <div class="cta">
+            <p><a class="btn" href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=539dm_axtXuvOCIYmpX_btUb9y0B_aeZq9q5ixV_bQgC74apRX_bh8TkLBWUttG1snbdRvBtqjxsfg09PP4bvZuWucV4ye_b_abjq7WwDaE0w_c_c&new=https%3A%2F%2Fwww.alexanderwang.com%2Fjp-ja%2F" target="_blank" rel="sponsored nofollow noopener">Alexander Wang のショップへ</a></p>
+        </div>
+        <p>商品名と価格は alexanderwang.com の掲載内容にもとづく。在庫と地域価格は変わるため、注文前に最新の商品ページを確認してほしい。</p>
+        <p style="font-size:13px;color:#888;">Alexanderwang 的內容與價格以官網即時顯示為準（<a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=539dm_axtXuvOCIYmpX_btUb9y0B_aeZq9q5ixV_bQgC74apRX_bh8TkLBWUttG1snbdRvBtqjxsfg09PP4bvZuWucV4ye_b_abjq7WwDaE0w_c_c&new=https%3A%2F%2Fwww.alexanderwang.com%2Fjp-ja%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+</article>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="foot-grid">
+            <div class="foot-col">
+                <h4>Sundial Reviews</h4>
+                <p>Warm, honest reviews for home, kitchen, style and beauty, written for readers in Europe and North America.</p>
+            </div>
+            <div class="foot-col">
+                <h4>Categories</h4>
+                <a href="../index.html#cats-sec">Kitchen &amp; Table</a>
+                <a href="../index.html#cats-sec">Home &amp; Living</a>
+                <a href="../index.html#cats-sec">Style</a>
+                <a href="../index.html#cats-sec">Beauty &amp; Tools</a>
+            </div>
+            <div class="foot-col">
+                <h4>Pages</h4>
+                <a href="../index.html#home">Home</a>
+                <a href="../index.html#reads">All Reviews</a>
+                <a href="../index.html#about">About Us</a>
+            </div>
+            <div class="foot-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="copyright">&copy; 2026 Sundial Reviews. All Rights Reserved.</div>
+    </div>
+</footer>
+</body>
+</html>

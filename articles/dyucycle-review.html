@@ -1,0 +1,467 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DYU e-bikes: folding, mini or all-terrain? | Sundial Reviews</title>
+    <meta name="description" content="DYU lists seven e-bikes from €250 to €899. How to choose between a 14-inch folder, a 20-inch folder and the all-terrain M20, and what the page leaves out.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bungee&family=Baloo+2:wght@500;600;700;800&family=Karla:ital,wght@0,400;0,500;0,700;1,400&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        :root {
+            --cream: #F7E9CB;
+            --paper: #FCF5E4;
+            --rust: #C1552E;
+            --mustard: #E2A61C;
+            --teal: #2E7B78;
+            --brown: #432F1F;
+            --brown-soft: #6E5439;
+            --t: all .25s ease;
+        }
+        body {
+            font-family: 'Karla', sans-serif;
+            background: var(--paper);
+            color: var(--brown);
+            line-height: 1.75;
+        }
+        h1, h2 {
+            font-family: 'Bungee', cursive;
+            font-weight: 400;
+            line-height: 1.08;
+            letter-spacing: .5px;
+        }
+        h3, h4 {
+            font-family: 'Baloo 2', sans-serif;
+            font-weight: 700;
+            line-height: 1.2;
+        }
+        .container {
+            max-width: 1060px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+        .stripe {
+            background: repeating-linear-gradient(90deg, var(--rust) 0 22px, var(--mustard) 22px 44px, var(--teal) 44px 66px, var(--brown) 66px 88px);
+            height: 8px;
+        }
+        header {
+            background: var(--cream);
+            border-bottom: 3px solid var(--brown);
+            position: sticky;
+            top: 0;
+            z-index: 99;
+        }
+        .nav-wrap {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            height: 78px;
+        }
+        .logo {
+            font-family: 'Bungee', cursive;
+            font-size: 24px;
+            color: var(--rust);
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        .logo .sun {
+            width: 24px;
+            height: 24px;
+            border-radius: 50%;
+            background: repeating-conic-gradient(var(--mustard) 0deg 20deg, var(--rust) 20deg 40deg);
+            box-shadow: 0 0 0 3px var(--brown);
+        }
+        .nav-links a {
+            font-family: 'Baloo 2', sans-serif;
+            font-weight: 700;
+            font-size: 15px;
+            text-decoration: none;
+            margin-left: 22px;
+            color: var(--brown);
+            padding: 6px 14px;
+            border-radius: 999px;
+            transition: var(--t);
+        }
+        .nav-links a:hover { background: var(--mustard); }
+        article {
+            max-width: 780px;
+            margin: 48px auto 0;
+        }
+        .chip {
+            display: inline-block;
+            background: var(--brown);
+            color: var(--cream);
+            font-family: 'Baloo 2', sans-serif;
+            font-weight: 700;
+            font-size: 12.5px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            padding: 7px 16px;
+            border-radius: 999px;
+            margin-bottom: 20px;
+        }
+        article h1 {
+            font-size: 42px;
+            margin-bottom: 16px;
+        }
+        .byline {
+            font-family: 'Baloo 2', sans-serif;
+            font-weight: 700;
+            font-size: 13px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            color: var(--rust);
+            margin-bottom: 24px;
+        }
+        article p {
+            font-size: 17px;
+            color: var(--brown-soft);
+            margin-bottom: 20px;
+        }
+        article h2 {
+            font-size: 28px;
+            margin: 40px 0 14px;
+            color: var(--brown);
+        }
+        article strong {
+            color: var(--brown);
+        }
+        article a {
+            color: var(--rust-deep);
+            text-decoration: underline;
+            text-decoration-thickness: 2px;
+            text-underline-offset: 3px;
+        }
+        article a:hover {
+            color: var(--rust);
+        }
+        article ul {
+            margin: 0 0 20px 22px;
+        }
+        article li {
+            margin-bottom: 9px;
+            font-size: 16px;
+        }
+        .note {
+            background: var(--cream);
+            border: 3px solid var(--brown);
+            border-radius: 20px;
+            padding: 22px 26px;
+            margin: 28px 0;
+            box-shadow: 5px 5px 0 var(--mustard);
+        }
+        .note h4 {
+            font-size: 17px;
+            margin-bottom: 8px;
+            color: var(--rust);
+        }
+        .note p {
+            margin: 0;
+            font-size: 15.5px;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 26px 0;
+            background: #fff;
+            border: 3px solid var(--brown);
+            border-radius: 16px;
+            overflow: hidden;
+            box-shadow: 6px 6px 0 var(--brown);
+        }
+        th, td {
+            padding: 13px 16px;
+            text-align: left;
+            font-size: 15px;
+        }
+        th {
+            background: var(--mustard);
+            font-family: 'Baloo 2', sans-serif;
+            font-weight: 700;
+            color: var(--brown);
+        }
+        td {
+            border-top: 2px solid var(--cream);
+        }
+        .verdict {
+            background: var(--teal);
+            border: 3px solid var(--brown);
+            border-radius: 26px;
+            padding: 34px;
+            margin: 36px 0;
+            text-align: center;
+            box-shadow: 7px 7px 0 var(--brown);
+        }
+        .verdict h4 {
+            font-family: 'Baloo 2', sans-serif;
+            font-size: 14px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            color: var(--mustard);
+            margin-bottom: 6px;
+        }
+        .verdict .n {
+            font-family: 'Bungee', cursive;
+            font-size: 40px;
+            color: var(--cream);
+        }
+        .verdict p {
+            color: #D7E9E7;
+            margin: 14px 0 0;
+            font-size: 16px;
+        }
+        .pros-cons {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 22px;
+            margin: 36px 0;
+        }
+        .pros, .cons {
+            border: 3px solid var(--brown);
+            border-radius: 22px;
+            padding: 26px;
+            box-shadow: 5px 5px 0 var(--brown);
+        }
+        .pros { background: #E7F0DD; }
+        .cons { background: #FBE6D3; }
+        .pros h3, .cons h3 {
+            font-size: 19px;
+            margin-bottom: 14px;
+        }
+        .pros h3 { color: #3f6b28; }
+        .cons h3 { color: #a04e22; }
+        .pros li, .cons li {
+            margin-left: 18px;
+            font-size: 15px;
+            margin-bottom: 8px;
+        }
+        .cta {
+            background: var(--cream);
+            border: 3px solid var(--brown);
+            border-radius: 26px;
+            padding: 42px 32px;
+            margin: 46px 0;
+            text-align: center;
+            box-shadow: 8px 8px 0 var(--rust);
+        }
+        .cta h3 {
+            font-size: 27px;
+            margin-bottom: 10px;
+        }
+        .cta p {
+            color: var(--brown-soft);
+            font-size: 15px;
+            margin-bottom: 24px;
+        }
+        .btn {
+            display: inline-block;
+            font-family: 'Baloo 2', sans-serif;
+            font-weight: 700;
+            font-size: 17px;
+            text-decoration: none;
+            padding: 16px 38px;
+            border-radius: 999px;
+            background: var(--rust);
+            color: var(--cream);
+            border: 3px solid var(--brown);
+            box-shadow: 5px 5px 0 var(--brown);
+            transition: var(--t);
+        }
+        .btn:hover {
+            transform: translate(-2px, -2px);
+            box-shadow: 8px 8px 0 var(--brown);
+        }
+        .related {
+            margin-top: 54px;
+        }
+        .related h2 {
+            font-size: 23px;
+            margin-bottom: 18px;
+        }
+        .related a {
+            display: block;
+            background: #fff;
+            border: 3px solid var(--brown);
+            border-radius: 16px;
+            padding: 16px 22px;
+            margin-bottom: 14px;
+            text-decoration: none;
+            font-family: 'Baloo 2', sans-serif;
+            font-weight: 700;
+            font-size: 16px;
+            color: var(--brown);
+            box-shadow: 5px 5px 0 var(--mustard);
+            transition: var(--t);
+        }
+        .related a:hover { transform: translate(-2px, -2px); box-shadow: 7px 7px 0 var(--rust); color: var(--rust); }
+        footer {
+            background: var(--brown);
+            color: var(--cream);
+            margin-top: 56px;
+            padding: 52px 0 28px;
+        }
+        .foot-grid {
+            display: grid;
+            grid-template-columns: 2fr 1fr 1fr 1fr;
+            gap: 34px;
+            margin-bottom: 34px;
+        }
+        .foot-col h4 {
+            font-family: 'Baloo 2', sans-serif;
+            font-size: 17px;
+            color: var(--mustard);
+            margin-bottom: 16px;
+        }
+        .foot-col p, .foot-col a {
+            color: #E4D3B4;
+            font-size: 14.5px;
+        }
+        .foot-col a {
+            display: block;
+            text-decoration: none;
+            margin-bottom: 9px;
+            transition: var(--t);
+        }
+        .foot-col a:hover { color: var(--mustard); }
+        .copyright {
+            text-align: center;
+            color: #C9B491;
+            font-size: 13px;
+            padding-top: 22px;
+            border-top: 1px solid rgba(247, 233, 203, .18);
+        }
+        @media(max-width:768px) {
+            article h1 {
+                font-size: 31px;
+            }
+            article h2 {
+                font-size: 24px;
+            }
+            .pros-cons {
+                grid-template-columns: 1fr;
+            }
+            .foot-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+            .nav-links {
+                display: none;
+            }
+        }
+        @media(max-width:560px) {
+            .foot-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+<div class="stripe"></div>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo"><span class="sun"></span>Sundial</a>
+        <nav class="nav-links">
+            <a href="../index.html#home">Home</a>
+            <a href="../index.html#reads">Reviews</a>
+            <a href="../index.html#about">About</a>
+            <a href="../index.html#privacy">Privacy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container">
+<article>
+    <span class="chip">Cycling</span>
+    <h1>DYU e-bikes: folding, mini or all-terrain?</h1>
+    <p class="byline"><time datetime="2026-10-22">Published October 22, 2026</time></p>
+
+
+        <p>DYU’s homepage opens with a Black Friday banner and a wall of numbers: €500 OFF here, €250 OFF there, “Buy 2 E-bikes, Save 10% Off”. Behind the discount theatre sits a seven-model range that runs from a 14-inch folder to an all-terrain long-range bike, and the spread between the cheapest and dearest figure on the page is wide enough that picking by price alone will land you on the wrong machine. The useful first move is not to compare prices at all — it is to decide what the bike has to survive: a flight of stairs, a train carriage, a gravel path, or a 20-kilometre round trip.</p>
+        <h2>Three questions that eliminate most of the range</h2>
+        <p>Question one is storage. If the bike lives in a hallway, a lift or the back of a small car, a folder is not a preference but a requirement, and that narrows the field to the D3S and the T1. Question two is the door it has to pass through and the step it has to be carried up — weight and folded bulk matter more than frame style, and neither is answered by a homepage badge. Question three is the surface: smooth tarmac to a station, or broken paths and hills on a long ride. Answer those three honestly and the seven models collapse to two or three, at which point the price pairs on the page become readable instead of confusing.</p>
+        <h2>Fourteen inches or twenty: the folding decision</h2>
+        <p>The D3S is the 14-inch mini folder at €499, and the T1 is the 20-inch foldable at €699. The 20-inch bike is the better ride on distance and rough ground because the larger wheel rolls over imperfections instead of transmitting them; the 14-inch bike is the better multimodal commuter because it packs smaller and can be wheeled into a building without a scene. That €200 gap is not a quality gap, it is a use-case gap, and it is the single most common place to overspend: buying the 20-inch on the assumption that bigger is better, then folding it twice a week onto a crowded train that the smaller bike would have suited.</p>
+        <table>
+            <thead><tr><th>Model</th><th>Format</th><th>Figures on the page</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>M20 All-Terrain Long-Range</td><td>Full-size, all-terrain</td><td>€500 listed; brown shown at €899 against €1,399</td></tr>
+            <tr>
+            <td>D3S 14 Inch Mini Folding</td><td>14-inch folding</td><td>€499 listed; €250 also shown in the deal block</td></tr>
+            <tr>
+            <td>T1 20 Inch Foldable</td><td>20-inch folding</td><td>€699 against €949</td></tr>
+            <tr>
+            <td>SP1</td><td>E-bike</td><td>€600</td></tr>
+            <tr>
+            <td>C6</td><td>E-bike</td><td>€370</td></tr>
+            <tr>
+            <td>C9</td><td>E-bike</td><td>€500</td></tr>
+            <tr>
+            <td>UX-BMX</td><td>BMX-style</td><td>€450</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=5cdf6IYkc6yT96RD_aa7Ruh53ir1NyRlZhWzRe5dIMEvCArb98Fj3RuEPFyYsOWGzEdBAVTVV0tGAFOYi_bxt6wkmyW27VQfFvheZM_aA_c_c&new=https%3A%2F%2Fdyucycle.com" target="_blank" rel="sponsored nofollow noopener">Shop Dyucycle</a>.</p>
+        <h2>What the price pairs are really telling you</h2>
+        <p>Some models are shown twice on the page, once at a current price and once against a crossed-out one: the brown M20 at €899 against €1,399, the T1 at €699 against €949. Those pairs are the only places where the homepage states a reference price, which makes them the honest part of the page. Elsewhere the numbers are thinner — the D3S appears at both €499 and €250, and the C-series figures of €370, €450, €500 and €600 appear without a crossed-out comparison. When a model shows two prices, treat the higher one as the reference and the lower one as the offer, and confirm which applies on the product page before you build a basket around it.</p>
+        <h2>Where the M20 earns its place</h2>
+        <p>The M20 is the only model the page calls all-terrain <em>and</em> long-range in the same name, and it is the one to consider if the bike is replacing car trips rather than topping up a train journey. Prices for it appear at €500 and, for the brown version, at €899 against €1,399 — a spread wide enough that you should check which variant and which battery the figure refers to before comparing it with anything else. If your ride is mostly flat tarmac under five kilometres, the M20 is more bike than the job needs; if it involves hills, gravel or a weekly long errand, the cheaper folders are the ones that will disappoint.</p>
+        <h2>Two bikes, ten per cent, three instalments</h2>
+        <p>Two offers sit on top of the model prices. “Buy 2 E-bikes, Save 10% Off” is a straightforward pair discount: two T1s at €699 come to €1,398, and 10% takes that to about €1,258 — a saving of roughly €140, which is real money but only if the second bike has a rider. The other is the Klarna line shown against the discounted M20 and T1: three interest-free instalments, which turns €699 into about €233 a month and €899 into about €300. Read together, the pair discount is the one that requires a second person to want a bike, while the instalments simply move the same total across three months.</p>
+        <h2>Five checks before you commit</h2>
+        <ul>
+            <li>Measure the folded footprint against the space it will actually live in, not the space you wish you had.</li>
+            <li>Check the weight — you will lift it more often than you expect, especially on stairs and platforms.</li>
+            <li>Confirm which battery and which variant each price refers to; the M20 alone shows two very different figures.</li>
+            <li>Decide whether the second bike in the pair offer has a rider before the discount pulls you into buying one.</li>
+            <li>Look at the service page and the blog, which the homepage links under “Great Bikes, Even Better Service” — spares and support outlast the discount.</li>
+        </ul>
+        <blockquote><p>A folder you can carry beats a bigger bike you leave at home, whatever the crossed-out price says.</p></blockquote>
+        <h2>What the homepage will not answer</h2>
+        <p>Three things decide whether an e-bike gets used, and none of them appear on a homepage grid: the real range on your terrain, the availability of a replacement battery in two years, and whether the local rules where you ride treat a bike of that power as a bicycle. DYU leans on social proof instead — “Thousands shipped”, “Recommended by celebrities” — which tells you the brand sells widely but nothing about your commute. The blog section is the better place to look for range and setup detail, and the product page is where motor, battery and folded dimensions should be confirmed.</p>
+        <div class="cta">
+            <p><a class="btn" href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=5cdf6IYkc6yT96RD_aa7Ruh53ir1NyRlZhWzRe5dIMEvCArb98Fj3RuEPFyYsOWGzEdBAVTVV0tGAFOYi_bxt6wkmyW27VQfFvheZM_aA_c_c&new=https%3A%2F%2Fdyucycle.com" target="_blank" rel="sponsored nofollow noopener">Shop DYU e-bikes</a></p>
+        </div>
+        <p>The shortest route through the range: a train-and-desk commute points at the 14-inch D3S, a mixed path-and-road ride with stairs at both ends points at the T1, and a car-replacing weekly errand points at the M20. Take the pair discount only when the second rider already exists, and check the variant behind each price before you pay.</p>
+        <p style="font-size:13px;color:#888;">Dyucycle 的內容與價格以官網即時顯示為準（<a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=5cdf6IYkc6yT96RD_aa7Ruh53ir1NyRlZhWzRe5dIMEvCArb98Fj3RuEPFyYsOWGzEdBAVTVV0tGAFOYi_bxt6wkmyW27VQfFvheZM_aA_c_c&new=https%3A%2F%2Fdyucycle.com" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+</article>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="foot-grid">
+            <div class="foot-col">
+                <h4>Sundial Reviews</h4>
+                <p>Warm, honest reviews for home, kitchen, style and beauty, written for readers in Europe and North America.</p>
+            </div>
+            <div class="foot-col">
+                <h4>Categories</h4>
+                <a href="../index.html#cats-sec">Kitchen &amp; Table</a>
+                <a href="../index.html#cats-sec">Home &amp; Living</a>
+                <a href="../index.html#cats-sec">Style</a>
+                <a href="../index.html#cats-sec">Beauty &amp; Tools</a>
+            </div>
+            <div class="foot-col">
+                <h4>Pages</h4>
+                <a href="../index.html#home">Home</a>
+                <a href="../index.html#reads">All Reviews</a>
+                <a href="../index.html#about">About Us</a>
+            </div>
+            <div class="foot-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="copyright">&copy; 2026 Sundial Reviews. All Rights Reserved.</div>
+    </div>
+</footer>
+</body>
+</html>

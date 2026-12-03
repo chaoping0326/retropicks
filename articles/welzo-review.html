@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Welzo: Tests First, Supplements Second, Devices Last | Sundial Reviews</title>
+    <meta name="description" content="Welzo sells blood tests, supplements and red-light devices under one sale. Spend in that order, and the 20% and 30% lines stop being confusing.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bungee&family=Baloo+2:wght@500;600;700;800&family=Karla:ital,wght@0,400;0,500;0,700;1,400&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        :root {
+            --cream: #F7E9CB;
+            --paper: #FCF5E4;
+            --rust: #C1552E;
+            --mustard: #E2A61C;
+            --teal: #2E7B78;
+            --brown: #432F1F;
+            --brown-soft: #6E5439;
+            --t: all .25s ease;
+        }
+        body {
+            font-family: 'Karla', sans-serif;
+            background: var(--paper);
+            color: var(--brown);
+            line-height: 1.75;
+        }
+        h1, h2 {
+            font-family: 'Bungee', cursive;
+            font-weight: 400;
+            line-height: 1.08;
+            letter-spacing: .5px;
+        }
+        h3, h4 {
+            font-family: 'Baloo 2', sans-serif;
+            font-weight: 700;
+            line-height: 1.2;
+        }
+        .container {
+            max-width: 1060px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+        .stripe {
+            background: repeating-linear-gradient(90deg, var(--rust) 0 22px, var(--mustard) 22px 44px, var(--teal) 44px 66px, var(--brown) 66px 88px);
+            height: 8px;
+        }
+        header {
+            background: var(--cream);
+            border-bottom: 3px solid var(--brown);
+            position: sticky;
+            top: 0;
+            z-index: 99;
+        }
+        .nav-wrap {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            height: 78px;
+        }
+        .logo {
+            font-family: 'Bungee', cursive;
+            font-size: 24px;
+            color: var(--rust);
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        .logo .sun {
+            width: 24px;
+            height: 24px;
+            border-radius: 50%;
+            background: repeating-conic-gradient(var(--mustard) 0deg 20deg, var(--rust) 20deg 40deg);
+            box-shadow: 0 0 0 3px var(--brown);
+        }
+        .nav-links a {
+            font-family: 'Baloo 2', sans-serif;
+            font-weight: 700;
+            font-size: 15px;
+            text-decoration: none;
+            margin-left: 22px;
+            color: var(--brown);
+            padding: 6px 14px;
+            border-radius: 999px;
+            transition: var(--t);
+        }
+        .nav-links a:hover { background: var(--mustard); }
+        article {
+            max-width: 780px;
+            margin: 48px auto 0;
+        }
+        .chip {
+            display: inline-block;
+            background: var(--brown);
+            color: var(--cream);
+            font-family: 'Baloo 2', sans-serif;
+            font-weight: 700;
+            font-size: 12.5px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            padding: 7px 16px;
+            border-radius: 999px;
+            margin-bottom: 20px;
+        }
+        article h1 {
+            font-size: 42px;
+            margin-bottom: 16px;
+        }
+        .byline {
+            font-family: 'Baloo 2', sans-serif;
+            font-weight: 700;
+            font-size: 13px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            color: var(--rust);
+            margin-bottom: 24px;
+        }
+        article p {
+            font-size: 17px;
+            color: var(--brown-soft);
+            margin-bottom: 20px;
+        }
+        article h2 {
+            font-size: 28px;
+            margin: 40px 0 14px;
+            color: var(--brown);
+        }
+        article strong {
+            color: var(--brown);
+        }
+        article a {
+            color: var(--rust-deep);
+            text-decoration: underline;
+            text-decoration-thickness: 2px;
+            text-underline-offset: 3px;
+        }
+        article a:hover {
+            color: var(--rust);
+        }
+        article ul {
+            margin: 0 0 20px 22px;
+        }
+        article li {
+            margin-bottom: 9px;
+            font-size: 16px;
+        }
+        .note {
+            background: var(--cream);
+            border: 3px solid var(--brown);
+            border-radius: 20px;
+            padding: 22px 26px;
+            margin: 28px 0;
+            box-shadow: 5px 5px 0 var(--mustard);
+        }
+        .note h4 {
+            font-size: 17px;
+            margin-bottom: 8px;
+            color: var(--rust);
+        }
+        .note p {
+            margin: 0;
+            font-size: 15.5px;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 26px 0;
+            background: #fff;
+            border: 3px solid var(--brown);
+            border-radius: 16px;
+            overflow: hidden;
+            box-shadow: 6px 6px 0 var(--brown);
+        }
+        th, td {
+            padding: 13px 16px;
+            text-align: left;
+            font-size: 15px;
+        }
+        th {
+            background: var(--mustard);
+            font-family: 'Baloo 2', sans-serif;
+            font-weight: 700;
+            color: var(--brown);
+        }
+        td {
+            border-top: 2px solid var(--cream);
+        }
+        .verdict {
+            background: var(--teal);
+            border: 3px solid var(--brown);
+            border-radius: 26px;
+            padding: 34px;
+            margin: 36px 0;
+            text-align: center;
+            box-shadow: 7px 7px 0 var(--brown);
+        }
+        .verdict h4 {
+            font-family: 'Baloo 2', sans-serif;
+            font-size: 14px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            color: var(--mustard);
+            margin-bottom: 6px;
+        }
+        .verdict .n {
+            font-family: 'Bungee', cursive;
+            font-size: 40px;
+            color: var(--cream);
+        }
+        .verdict p {
+            color: #D7E9E7;
+            margin: 14px 0 0;
+            font-size: 16px;
+        }
+        .pros-cons {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 22px;
+            margin: 36px 0;
+        }
+        .pros, .cons {
+            border: 3px solid var(--brown);
+            border-radius: 22px;
+            padding: 26px;
+            box-shadow: 5px 5px 0 var(--brown);
+        }
+        .pros { background: #E7F0DD; }
+        .cons { background: #FBE6D3; }
+        .pros h3, .cons h3 {
+            font-size: 19px;
+            margin-bottom: 14px;
+        }
+        .pros h3 { color: #3f6b28; }
+        .cons h3 { color: #a04e22; }
+        .pros li, .cons li {
+            margin-left: 18px;
+            font-size: 15px;
+            margin-bottom: 8px;
+        }
+        .cta {
+            background: var(--cream);
+            border: 3px solid var(--brown);
+            border-radius: 26px;
+            padding: 42px 32px;
+            margin: 46px 0;
+            text-align: center;
+            box-shadow: 8px 8px 0 var(--rust);
+        }
+        .cta h3 {
+            font-size: 27px;
+            margin-bottom: 10px;
+        }
+        .cta p {
+            color: var(--brown-soft);
+            font-size: 15px;
+            margin-bottom: 24px;
+        }
+        .btn {
+            display: inline-block;
+            font-family: 'Baloo 2', sans-serif;
+            font-weight: 700;
+            font-size: 17px;
+            text-decoration: none;
+            padding: 16px 38px;
+            border-radius: 999px;
+            background: var(--rust);
+            color: var(--cream);
+            border: 3px solid var(--brown);
+            box-shadow: 5px 5px 0 var(--brown);
+            transition: var(--t);
+        }
+        .btn:hover {
+            transform: translate(-2px, -2px);
+            box-shadow: 8px 8px 0 var(--brown);
+        }
+        .related {
+            margin-top: 54px;
+        }
+        .related h2 {
+            font-size: 23px;
+            margin-bottom: 18px;
+        }
+        .related a {
+            display: block;
+            background: #fff;
+            border: 3px solid var(--brown);
+            border-radius: 16px;
+            padding: 16px 22px;
+            margin-bottom: 14px;
+            text-decoration: none;
+            font-family: 'Baloo 2', sans-serif;
+            font-weight: 700;
+            font-size: 16px;
+            color: var(--brown);
+            box-shadow: 5px 5px 0 var(--mustard);
+            transition: var(--t);
+        }
+        .related a:hover { transform: translate(-2px, -2px); box-shadow: 7px 7px 0 var(--rust); color: var(--rust); }
+        footer {
+            background: var(--brown);
+            color: var(--cream);
+            margin-top: 56px;
+            padding: 52px 0 28px;
+        }
+        .foot-grid {
+            display: grid;
+            grid-template-columns: 2fr 1fr 1fr 1fr;
+            gap: 34px;
+            margin-bottom: 34px;
+        }
+        .foot-col h4 {
+            font-family: 'Baloo 2', sans-serif;
+            font-size: 17px;
+            color: var(--mustard);
+            margin-bottom: 16px;
+        }
+        .foot-col p, .foot-col a {
+            color: #E4D3B4;
+            font-size: 14.5px;
+        }
+        .foot-col a {
+            display: block;
+            text-decoration: none;
+            margin-bottom: 9px;
+            transition: var(--t);
+        }
+        .foot-col a:hover { color: var(--mustard); }
+        .copyright {
+            text-align: center;
+            color: #C9B491;
+            font-size: 13px;
+            padding-top: 22px;
+            border-top: 1px solid rgba(247, 233, 203, .18);
+        }
+        @media(max-width:768px) {
+            article h1 {
+                font-size: 31px;
+            }
+            article h2 {
+                font-size: 24px;
+            }
+            .pros-cons {
+                grid-template-columns: 1fr;
+            }
+            .foot-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+            .nav-links {
+                display: none;
+            }
+        }
+        @media(max-width:560px) {
+            .foot-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+<div class="stripe"></div>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo"><span class="sun"></span>Sundial</a>
+        <nav class="nav-links">
+            <a href="../index.html#home">Home</a>
+            <a href="../index.html#reads">Reviews</a>
+            <a href="../index.html#about">About</a>
+            <a href="../index.html#privacy">Privacy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container">
+<article>
+    <span class="chip">Lifestyle</span>
+    <h1>Welzo: Tests First, Supplements Second, Devices Last</h1>
+    <p class="byline"><time datetime="2026-07-26">Published July 26, 2026</time></p>
+
+
+        <p>The most expensive mistake on this site is buying the device first. Welzo runs three very different product lines through one checkout — home blood tests, Ultra Purity supplements and a shelf of red-light and infrared hardware — and the Black Friday page throws 30% at one line, 20% at two others and a £35 code at a fourth. That looks like a discount problem. It is actually an order-of-purchase problem: the test tells you what to supplement, the supplement is cheap to change, and the device is the only purchase you cannot undo with a fortnight of patience.</p>
+        <h2>Begin With the Question, Not the Bottle</h2>
+        <p>The test shelf is the part of the site that produces information rather than hope. The Advanced 11 sexual health test sits at £99.99, and alongside it the page lists a full blood count, a cortisol test, a Wellman test, a Well Woman test and a liver function test, each priced per item. The useful way to choose is to name the question you want answered — energy, hormones, liver, general screening — and buy the test that answers it. One specific test beats a basket of supplements chosen from a description of a feeling.</p>
+        <h2>Where the 30% Actually Applies</h2>
+        <p>Ultra Purity is the line carrying the deepest cut, and it is also the line where a discount makes sense, because supplements are consumables bought on a cycle. NMN Pro 1000 at £26.99, Longevity Elite at £34.99, Trans-Resveratrol at £24.99, MitoRenew Urolithin A at £33.99, Akkermansia and Astaxanthin and Berberine at £21.99 each, and collagen peptides at £19.99. At 30% off, the £34.99 Longevity Elite lands near £24.50, which is roughly what one single-ingredient bottle costs before the discount. That is the arithmetic worth doing: the blends are where the sale bites hardest.</p>
+        <h2>Two Hair Caps, One Decision</h2>
+        <p>The device shelf has an overlap problem. There are two red-light hair products — the Red Light Infrared Hat at £99.99 and the BluePrint Hat at 650NM for £129.99 — and they answer the same question. Buy one. The cheaper cap is the rational first device if you have never used red light consistently; the dearer one is for someone who already knows they will sit under it three times a week. The infrared sauna blanket at £129.99 is a third option that competes for the same money and does a different job, so decide which job you want before comparing prices.</p>
+        <table>
+            <thead><tr><th>Group</th><th>Example on the page</th><th>Price</th><th>Discount stated</th><th>Buy it when</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Home blood test</td><td>Advanced 11 sexual health test</td><td>£99.99</td><td>20%</td><td>You have a specific question to answer</td></tr>
+            <tr>
+            <td>Home blood test</td><td>Full blood count, cortisol, liver, Wellman, Well Woman</td><td>listed per test</td><td>20%</td><td>You want a baseline rather than a guess</td></tr>
+            <tr>
+            <td>Ultra Purity</td><td>NMN Pro 1000</td><td>£26.99</td><td>30%</td><td>A single-ingredient start</td></tr>
+            <tr>
+            <td>Ultra Purity</td><td>Longevity Elite: NMN, resveratrol and TMG</td><td>£34.99</td><td>30%</td><td>You would otherwise buy three bottles</td></tr>
+            <tr>
+            <td>Red light for hair</td><td>Red Light Infrared Hat</td><td>£99.99</td><td>20%</td><td>Your first device</td></tr>
+            <tr>
+            <td>Red light for hair</td><td>BluePrint Hat, 650NM</td><td>£129.99</td><td>20%</td><td>You already know you will keep using it</td></tr>
+            <tr>
+            <td>Full-body device</td><td>PEMF infrared therapy mat</td><td>£299.99</td><td>20%</td><td>Recovery is the goal, not hair</td></tr>
+            <tr>
+            <td>Full-body device</td><td>Ultimate Max panel, 1000W</td><td>£379.99</td><td>20%</td><td>You have the space and the habit</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=eaf3sQL1rvcfAiTTRGIWMTKcy8nXAANqfI7dvkda9jNorzY98dT_bVGKWuT_bwi9JA8CDY3Bo3rsKfjCe6I7maN9akk_bjXi6YCh0DR0g_c_c&new=https%3A%2F%2Fwww.welzo.com" target="_blank" rel="sponsored nofollow noopener">Shop Welzo</a>.</p>
+        <p>The right-hand column is the one to read twice. Everything above it is a discount; the last column is the reason a device either earns its price or becomes an expensive coat stand.</p>
+        <h2>Which Code Belongs to Which Basket</h2>
+        <ul>
+            <li>The 30% applies to Ultra Purity, so put the supplements in their own order rather than mixing lines.</li>
+            <li>Red light therapy and health tests carry 20%, which is the code to use if the basket is a device or a test.</li>
+            <li>The £35 code is for the mobility offers, not for longevity or red light; the page states which lines it covers.</li>
+            <li>Some lines advertise 30% plus an extra 20% with the same code — read the line you are buying, not the banner.</li>
+            <li>Delivery is free in the UK, so there is no reason to pad an order to reach a threshold.</li>
+            <li>Check that the code has actually applied before paying, because sale codes usually apply once per order.</li>
+        </ul>
+        <h2>The Order That Makes Sense Financially</h2>
+        <p>If you have £150, buy a test and one supplement, not a device. The test is £99.99 before any discount, the supplement is £20 to £35, and together they produce a plan you can act on. If you have £300, a test, a supplement cycle and one modest device is a coherent basket. If you have £600, the full-body panel at £379.99 plus the mat at £299.99 is not a coherent basket — they overlap in what they claim to do for recovery, and buying both before you know whether you will use either is how home wellness equipment ends up in a cupboard.</p>
+        <h2>What to Skip</h2>
+        <p>Skip the second hair device, whichever pair you are looking at. Skip the most expensive panel on a first order: 1000W of full-body red light is a commitment to a routine and to floor space, not a purchase that improves with wattage alone. Skip buying three single-ingredient bottles when a blend covers the same ground for less. And skip supplementing before testing if the symptom is specific enough to have a test — the test is the cheaper way to find out you did not need the bottle.</p>
+        <blockquote><p>Test to get a number, supplement to act on it, and buy the device only once the routine already exists.</p></blockquote>
+        <h2>The Short Version</h2>
+        <p>Start with the test that answers your question at 20% off. Move to Ultra Purity for the 30%, and prefer a blend to three singles. Choose one hair device, not two, and treat the mat and the panel as alternatives rather than a set. Use the £35 code only on the mobility lines it covers, keep the supplement order separate so the 30% applies cleanly, and let free UK delivery remove any temptation to pad the basket. Order once, set a reminder for the next test, and leave the device purchase until the supplement routine has survived a month of ordinary weekdays.</p>
+        <div class="cta">
+            <p><a class="btn" href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=eaf3sQL1rvcfAiTTRGIWMTKcy8nXAANqfI7dvkda9jNorzY98dT_bVGKWuT_bwi9JA8CDY3Bo3rsKfjCe6I7maN9akk_bjXi6YCh0DR0g_c_c&new=https%3A%2F%2Fwww.welzo.com" target="_blank" rel="sponsored nofollow noopener">Shop Welzo</a></p>
+        </div>
+        <p>Prices, discount codes and the lines each offer covers are stated on the page, and sale terms change, so confirm the figure and the code before you check out.</p>
+        <p style="font-size:13px;color:#888;">Welzo 的內容與價格以官網即時顯示為準（<a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=eaf3sQL1rvcfAiTTRGIWMTKcy8nXAANqfI7dvkda9jNorzY98dT_bVGKWuT_bwi9JA8CDY3Bo3rsKfjCe6I7maN9akk_bjXi6YCh0DR0g_c_c&new=https%3A%2F%2Fwww.welzo.com" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+</article>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="foot-grid">
+            <div class="foot-col">
+                <h4>Sundial Reviews</h4>
+                <p>Warm, honest reviews for home, kitchen, style and beauty, written for readers in Europe and North America.</p>
+            </div>
+            <div class="foot-col">
+                <h4>Categories</h4>
+                <a href="../index.html#cats-sec">Kitchen &amp; Table</a>
+                <a href="../index.html#cats-sec">Home &amp; Living</a>
+                <a href="../index.html#cats-sec">Style</a>
+                <a href="../index.html#cats-sec">Beauty &amp; Tools</a>
+            </div>
+            <div class="foot-col">
+                <h4>Pages</h4>
+                <a href="../index.html#home">Home</a>
+                <a href="../index.html#reads">All Reviews</a>
+                <a href="../index.html#about">About Us</a>
+            </div>
+            <div class="foot-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="copyright">&copy; 2026 Sundial Reviews. All Rights Reserved.</div>
+    </div>
+</footer>
+</body>
+</html>

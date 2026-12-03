@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aromatherapy Associates: Building a Ritual, Not a Basket | Sundial Reviews</title>
+    <meta name="description" content="A guide to shopping Aromatherapy Associates: which bath and shower oils justify the price, how the atomiser works, and how the $150 gift threshold works.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bungee&family=Baloo+2:wght@500;600;700;800&family=Karla:ital,wght@0,400;0,500;0,700;1,400&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        :root {
+            --cream: #F7E9CB;
+            --paper: #FCF5E4;
+            --rust: #C1552E;
+            --mustard: #E2A61C;
+            --teal: #2E7B78;
+            --brown: #432F1F;
+            --brown-soft: #6E5439;
+            --t: all .25s ease;
+        }
+        body {
+            font-family: 'Karla', sans-serif;
+            background: var(--paper);
+            color: var(--brown);
+            line-height: 1.75;
+        }
+        h1, h2 {
+            font-family: 'Bungee', cursive;
+            font-weight: 400;
+            line-height: 1.08;
+            letter-spacing: .5px;
+        }
+        h3, h4 {
+            font-family: 'Baloo 2', sans-serif;
+            font-weight: 700;
+            line-height: 1.2;
+        }
+        .container {
+            max-width: 1060px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+        .stripe {
+            background: repeating-linear-gradient(90deg, var(--rust) 0 22px, var(--mustard) 22px 44px, var(--teal) 44px 66px, var(--brown) 66px 88px);
+            height: 8px;
+        }
+        header {
+            background: var(--cream);
+            border-bottom: 3px solid var(--brown);
+            position: sticky;
+            top: 0;
+            z-index: 99;
+        }
+        .nav-wrap {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            height: 78px;
+        }
+        .logo {
+            font-family: 'Bungee', cursive;
+            font-size: 24px;
+            color: var(--rust);
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        .logo .sun {
+            width: 24px;
+            height: 24px;
+            border-radius: 50%;
+            background: repeating-conic-gradient(var(--mustard) 0deg 20deg, var(--rust) 20deg 40deg);
+            box-shadow: 0 0 0 3px var(--brown);
+        }
+        .nav-links a {
+            font-family: 'Baloo 2', sans-serif;
+            font-weight: 700;
+            font-size: 15px;
+            text-decoration: none;
+            margin-left: 22px;
+            color: var(--brown);
+            padding: 6px 14px;
+            border-radius: 999px;
+            transition: var(--t);
+        }
+        .nav-links a:hover { background: var(--mustard); }
+        article {
+            max-width: 780px;
+            margin: 48px auto 0;
+        }
+        .chip {
+            display: inline-block;
+            background: var(--brown);
+            color: var(--cream);
+            font-family: 'Baloo 2', sans-serif;
+            font-weight: 700;
+            font-size: 12.5px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            padding: 7px 16px;
+            border-radius: 999px;
+            margin-bottom: 20px;
+        }
+        article h1 {
+            font-size: 42px;
+            margin-bottom: 16px;
+        }
+        .byline {
+            font-family: 'Baloo 2', sans-serif;
+            font-weight: 700;
+            font-size: 13px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            color: var(--rust);
+            margin-bottom: 24px;
+        }
+        article p {
+            font-size: 17px;
+            color: var(--brown-soft);
+            margin-bottom: 20px;
+        }
+        article h2 {
+            font-size: 28px;
+            margin: 40px 0 14px;
+            color: var(--brown);
+        }
+        article strong {
+            color: var(--brown);
+        }
+        article a {
+            color: var(--rust-deep);
+            text-decoration: underline;
+            text-decoration-thickness: 2px;
+            text-underline-offset: 3px;
+        }
+        article a:hover {
+            color: var(--rust);
+        }
+        article ul {
+            margin: 0 0 20px 22px;
+        }
+        article li {
+            margin-bottom: 9px;
+            font-size: 16px;
+        }
+        .note {
+            background: var(--cream);
+            border: 3px solid var(--brown);
+            border-radius: 20px;
+            padding: 22px 26px;
+            margin: 28px 0;
+            box-shadow: 5px 5px 0 var(--mustard);
+        }
+        .note h4 {
+            font-size: 17px;
+            margin-bottom: 8px;
+            color: var(--rust);
+        }
+        .note p {
+            margin: 0;
+            font-size: 15.5px;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 26px 0;
+            background: #fff;
+            border: 3px solid var(--brown);
+            border-radius: 16px;
+            overflow: hidden;
+            box-shadow: 6px 6px 0 var(--brown);
+        }
+        th, td {
+            padding: 13px 16px;
+            text-align: left;
+            font-size: 15px;
+        }
+        th {
+            background: var(--mustard);
+            font-family: 'Baloo 2', sans-serif;
+            font-weight: 700;
+            color: var(--brown);
+        }
+        td {
+            border-top: 2px solid var(--cream);
+        }
+        .verdict {
+            background: var(--teal);
+            border: 3px solid var(--brown);
+            border-radius: 26px;
+            padding: 34px;
+            margin: 36px 0;
+            text-align: center;
+            box-shadow: 7px 7px 0 var(--brown);
+        }
+        .verdict h4 {
+            font-family: 'Baloo 2', sans-serif;
+            font-size: 14px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            color: var(--mustard);
+            margin-bottom: 6px;
+        }
+        .verdict .n {
+            font-family: 'Bungee', cursive;
+            font-size: 40px;
+            color: var(--cream);
+        }
+        .verdict p {
+            color: #D7E9E7;
+            margin: 14px 0 0;
+            font-size: 16px;
+        }
+        .pros-cons {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 22px;
+            margin: 36px 0;
+        }
+        .pros, .cons {
+            border: 3px solid var(--brown);
+            border-radius: 22px;
+            padding: 26px;
+            box-shadow: 5px 5px 0 var(--brown);
+        }
+        .pros { background: #E7F0DD; }
+        .cons { background: #FBE6D3; }
+        .pros h3, .cons h3 {
+            font-size: 19px;
+            margin-bottom: 14px;
+        }
+        .pros h3 { color: #3f6b28; }
+        .cons h3 { color: #a04e22; }
+        .pros li, .cons li {
+            margin-left: 18px;
+            font-size: 15px;
+            margin-bottom: 8px;
+        }
+        .cta {
+            background: var(--cream);
+            border: 3px solid var(--brown);
+            border-radius: 26px;
+            padding: 42px 32px;
+            margin: 46px 0;
+            text-align: center;
+            box-shadow: 8px 8px 0 var(--rust);
+        }
+        .cta h3 {
+            font-size: 27px;
+            margin-bottom: 10px;
+        }
+        .cta p {
+            color: var(--brown-soft);
+            font-size: 15px;
+            margin-bottom: 24px;
+        }
+        .btn {
+            display: inline-block;
+            font-family: 'Baloo 2', sans-serif;
+            font-weight: 700;
+            font-size: 17px;
+            text-decoration: none;
+            padding: 16px 38px;
+            border-radius: 999px;
+            background: var(--rust);
+            color: var(--cream);
+            border: 3px solid var(--brown);
+            box-shadow: 5px 5px 0 var(--brown);
+            transition: var(--t);
+        }
+        .btn:hover {
+            transform: translate(-2px, -2px);
+            box-shadow: 8px 8px 0 var(--brown);
+        }
+        .related {
+            margin-top: 54px;
+        }
+        .related h2 {
+            font-size: 23px;
+            margin-bottom: 18px;
+        }
+        .related a {
+            display: block;
+            background: #fff;
+            border: 3px solid var(--brown);
+            border-radius: 16px;
+            padding: 16px 22px;
+            margin-bottom: 14px;
+            text-decoration: none;
+            font-family: 'Baloo 2', sans-serif;
+            font-weight: 700;
+            font-size: 16px;
+            color: var(--brown);
+            box-shadow: 5px 5px 0 var(--mustard);
+            transition: var(--t);
+        }
+        .related a:hover { transform: translate(-2px, -2px); box-shadow: 7px 7px 0 var(--rust); color: var(--rust); }
+        footer {
+            background: var(--brown);
+            color: var(--cream);
+            margin-top: 56px;
+            padding: 52px 0 28px;
+        }
+        .foot-grid {
+            display: grid;
+            grid-template-columns: 2fr 1fr 1fr 1fr;
+            gap: 34px;
+            margin-bottom: 34px;
+        }
+        .foot-col h4 {
+            font-family: 'Baloo 2', sans-serif;
+            font-size: 17px;
+            color: var(--mustard);
+            margin-bottom: 16px;
+        }
+        .foot-col p, .foot-col a {
+            color: #E4D3B4;
+            font-size: 14.5px;
+        }
+        .foot-col a {
+            display: block;
+            text-decoration: none;
+            margin-bottom: 9px;
+            transition: var(--t);
+        }
+        .foot-col a:hover { color: var(--mustard); }
+        .copyright {
+            text-align: center;
+            color: #C9B491;
+            font-size: 13px;
+            padding-top: 22px;
+            border-top: 1px solid rgba(247, 233, 203, .18);
+        }
+        @media(max-width:768px) {
+            article h1 {
+                font-size: 31px;
+            }
+            article h2 {
+                font-size: 24px;
+            }
+            .pros-cons {
+                grid-template-columns: 1fr;
+            }
+            .foot-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+            .nav-links {
+                display: none;
+            }
+        }
+        @media(max-width:560px) {
+            .foot-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+<div class="stripe"></div>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo"><span class="sun"></span>Sundial</a>
+        <nav class="nav-links">
+            <a href="../index.html#home">Home</a>
+            <a href="../index.html#reads">Reviews</a>
+            <a href="../index.html#about">About</a>
+            <a href="../index.html#privacy">Privacy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container">
+<article>
+    <span class="chip">Lifestyle</span>
+    <h1>Aromatherapy Associates: Building a Ritual, Not a Basket</h1>
+    <p class="byline"><time datetime="2026-11-06">Published November 6, 2026</time></p>
+
+
+        <p>Forty-plus years of blending essential oils is the kind of claim that sounds like decoration until you notice what it does to the range. Aromatherapy Associates does not sell a hundred products; it sells a small number of blends in several formats, and the sensible way to shop here is to pick two blends and stay with them rather than to collect one bottle of each.</p>
+        <h2>The blend comes first, the format second</h2>
+        <p>Everything on the site is organised around a handful of named blends, and the same blend appears as a bath and shower oil, a body oil or a shower oil depending on the line. Deep Relax and Revive are the two best-known, and they are opposites by design: one is a wind-down blend used at the end of the day, the other a morning blend. Choose by the moment you need it for, not by the bottle you like.</p>
+        <p>Formats are where the money is actually spent. Bath and shower oils are the core: a few drops in a bath, or poured over the shoulders before a shower so the steam carries the blend. Shower oils are a lighter, faster version for people who do not take baths. Body brushes, muscle gels and atomisers sit around the core rather than replacing it.</p>
+        <h2>What the bestsellers cost</h2>
+        <p>The range has a clear price hierarchy, and the gap between the entry pieces and the collections is larger than it looks once promotions are applied. Prices below are what the store showed at the time of writing, and a sitewide 30% discount was running alongside them, which is why the reduced figures appear next to the originals.</p>
+        <table>
+            <thead><tr><th>Product</th><th>Price seen</th><th>Reduced</th><th>Best for</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Travel Rose Shower Oil</td><td>$25</td><td>—</td><td>Testing a blend before committing</td></tr>
+            <tr>
+            <td>Travel Rose Pink Clay Mask</td><td>$25</td><td>—</td><td>A single-use treatment to try</td></tr>
+            <tr>
+            <td>Deep Relax Bath & Shower Oil</td><td>$92</td><td>$64.40</td><td>The classic evening ritual</td></tr>
+            <tr>
+            <td>Ultimate Bath & Shower Oil Collection</td><td>$124</td><td>$86.80</td><td>A full set of blends in one box</td></tr>
+            <tr>
+            <td>The Atomiser</td><td>$185</td><td>$111</td><td>Scenting a room without a candle</td></tr>
+            <tr>
+            <td>Deluxe Deep Relax Bath & Shower Oil 100ml</td><td>$185</td><td>—</td><td>The large format of the signature blend</td></tr>
+            <tr>
+            <td>Revive Body Brush</td><td>$129</td><td>$90.30</td><td>Dry brushing before a morning shower</td></tr>
+            <tr>
+            <td>De-Stress Muscle Gel</td><td>$91</td><td>$63.70</td><td>Tense shoulders and post-exercise legs</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=9723WIZc04Cu5XtMj4s2wqkC6DclTaO0x5RWiXeFxMX14N8OW1oexHbNE3_bV9BQGF5cUMDuJ8QI0KooN2gnDj2Ly66CKKdC2ZVug3A_c_c&new=https%3A%2F%2Fwww.aromatherapyassociates.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop Aromatherapyassociates</a>.</p>
+        <h2>How to read the discounts</h2>
+        <p>Two offers are running side by side and they are not the same thing. A sitewide 30% discount applies to the range and explains the reduced prices in the table. Separately, there is 50% off The Seasonal Edit, a curated last-chance collection, and 30% off The Atomiser Connect specifically. The practical consequence: if a piece you want is in the Seasonal Edit, buy it there rather than in the main range, because the discount is deeper.</p>
+        <p>The other mechanic is the gift threshold. Orders over $150 receive a full-size Revive Shower Oil, and the cart itself tells you how much more you need to spend. This is the single largest arbitrage on the site — the gift is a full-size product rather than a sachet — so if you are buying a $92 oil and a $63.70 gel, you are close enough that adding a $25 travel size clears the line and returns something worth more than the addition.</p>
+        <h2>Reviews as a proxy for intensity</h2>
+        <p>The site publishes review counts next to bestsellers, and those counts are the most honest guide to which products people re-buy. The bath and shower oils carry the highest numbers by a wide margin; the accessories sit far lower even when the price is similar. If you are choosing between a $92 oil and a $129 body brush, the review count is telling you which one people actually keep using.</p>
+        <ul>
+            <li><strong>Start with a travel size</strong> — $25 is the cheapest honest test of a blend on your own skin.</li>
+            <li><strong>Then buy the core format</strong> — Deep Relax or Revive in the standard size, once you know you like it.</li>
+            <li><strong>Add the collection only as a gift</strong> — $124 buys several blends, which is useful for someone else, less so for you.</li>
+            <li><strong>Treat accessories as complements</strong> — a body brush or muscle gel supports a ritual rather than creating one.</li>
+            <li><strong>Use the quiz before the collection</strong> — the personalised ritual tool answers questions first, which is cheaper than guessing.</li>
+        </ul>
+        <h2>The atomiser deserves its own paragraph</h2>
+        <p>The Atomiser is the most expensive object in the catalogue and the least understood. It is a room-scenting device rather than a skincare product: you load a blend and it disperses without heat or flame, which is why the brand positions it against candles. The Connect version is currently reduced by 30%, and if you already own bath oils the atomiser lets you use the same blends in a room. If you do not already have a blend you love, buy the oil first.</p>
+        <blockquote><p>We have over 40 years' experience pioneering aromatherapy.</p></blockquote>
+        <h2>Where to start, and what to skip</h2>
+        <p>Skip the large-format bottles on a first order. The Deluxe Deep Relax at 100ml is excellent value per millilitre and a terrible first purchase if you discover you prefer a different blend. Skip the collections unless you are buying a gift. And skip anything you have not smelled, unless it is a travel size — the brand's blends are genuinely aromatic, and preferences are personal in a way that star ratings cannot capture.</p>
+        <p>Buy the travel sizes, then the standard Deep Relax and the De-Stress Muscle Gel if you carry tension in your shoulders. That combination covers evening and post-exercise use, clears the gift threshold once discounted, and costs less than a single atomiser.</p>
+        <div class="cta">
+            <p><a class="btn" href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=9723WIZc04Cu5XtMj4s2wqkC6DclTaO0x5RWiXeFxMX14N8OW1oexHbNE3_bV9BQGF5cUMDuJ8QI0KooN2gnDj2Ly66CKKdC2ZVug3A_c_c&new=https%3A%2F%2Fwww.aromatherapyassociates.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop Aromatherapy Associates</a></p>
+        </div>
+        <p>Check the current promotion before checkout, because the sitewide discount and the Seasonal Edit are time-limited and do not always overlap. Confirm the gift threshold in the cart rather than assuming, and remember that a full-size shower oil is a better reason to add to an order than a percentage off a product you did not want.</p>
+        <p style="font-size:13px;color:#888;">Aromatherapyassociates 的內容與價格以官網即時顯示為準（<a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=9723WIZc04Cu5XtMj4s2wqkC6DclTaO0x5RWiXeFxMX14N8OW1oexHbNE3_bV9BQGF5cUMDuJ8QI0KooN2gnDj2Ly66CKKdC2ZVug3A_c_c&new=https%3A%2F%2Fwww.aromatherapyassociates.com%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+</article>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="foot-grid">
+            <div class="foot-col">
+                <h4>Sundial Reviews</h4>
+                <p>Warm, honest reviews for home, kitchen, style and beauty, written for readers in Europe and North America.</p>
+            </div>
+            <div class="foot-col">
+                <h4>Categories</h4>
+                <a href="../index.html#cats-sec">Kitchen &amp; Table</a>
+                <a href="../index.html#cats-sec">Home &amp; Living</a>
+                <a href="../index.html#cats-sec">Style</a>
+                <a href="../index.html#cats-sec">Beauty &amp; Tools</a>
+            </div>
+            <div class="foot-col">
+                <h4>Pages</h4>
+                <a href="../index.html#home">Home</a>
+                <a href="../index.html#reads">All Reviews</a>
+                <a href="../index.html#about">About Us</a>
+            </div>
+            <div class="foot-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="copyright">&copy; 2026 Sundial Reviews. All Rights Reserved.</div>
+    </div>
+</footer>
+</body>
+</html>

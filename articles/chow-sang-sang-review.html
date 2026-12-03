@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chow Sang Sang: reading gold and diamonds before you buy | Sundial Reviews</title>
+    <meta name="description" content="Two lines on a jewellery page decide the price: the metal and what the price is made of. How to read gold, four diamond grades and a setting before ordering.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bungee&family=Baloo+2:wght@500;600;700;800&family=Karla:ital,wght@0,400;0,500;0,700;1,400&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        :root {
+            --cream: #F7E9CB;
+            --paper: #FCF5E4;
+            --rust: #C1552E;
+            --mustard: #E2A61C;
+            --teal: #2E7B78;
+            --brown: #432F1F;
+            --brown-soft: #6E5439;
+            --t: all .25s ease;
+        }
+        body {
+            font-family: 'Karla', sans-serif;
+            background: var(--paper);
+            color: var(--brown);
+            line-height: 1.75;
+        }
+        h1, h2 {
+            font-family: 'Bungee', cursive;
+            font-weight: 400;
+            line-height: 1.08;
+            letter-spacing: .5px;
+        }
+        h3, h4 {
+            font-family: 'Baloo 2', sans-serif;
+            font-weight: 700;
+            line-height: 1.2;
+        }
+        .container {
+            max-width: 1060px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+        .stripe {
+            background: repeating-linear-gradient(90deg, var(--rust) 0 22px, var(--mustard) 22px 44px, var(--teal) 44px 66px, var(--brown) 66px 88px);
+            height: 8px;
+        }
+        header {
+            background: var(--cream);
+            border-bottom: 3px solid var(--brown);
+            position: sticky;
+            top: 0;
+            z-index: 99;
+        }
+        .nav-wrap {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            height: 78px;
+        }
+        .logo {
+            font-family: 'Bungee', cursive;
+            font-size: 24px;
+            color: var(--rust);
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        .logo .sun {
+            width: 24px;
+            height: 24px;
+            border-radius: 50%;
+            background: repeating-conic-gradient(var(--mustard) 0deg 20deg, var(--rust) 20deg 40deg);
+            box-shadow: 0 0 0 3px var(--brown);
+        }
+        .nav-links a {
+            font-family: 'Baloo 2', sans-serif;
+            font-weight: 700;
+            font-size: 15px;
+            text-decoration: none;
+            margin-left: 22px;
+            color: var(--brown);
+            padding: 6px 14px;
+            border-radius: 999px;
+            transition: var(--t);
+        }
+        .nav-links a:hover { background: var(--mustard); }
+        article {
+            max-width: 780px;
+            margin: 48px auto 0;
+        }
+        .chip {
+            display: inline-block;
+            background: var(--brown);
+            color: var(--cream);
+            font-family: 'Baloo 2', sans-serif;
+            font-weight: 700;
+            font-size: 12.5px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            padding: 7px 16px;
+            border-radius: 999px;
+            margin-bottom: 20px;
+        }
+        article h1 {
+            font-size: 42px;
+            margin-bottom: 16px;
+        }
+        .byline {
+            font-family: 'Baloo 2', sans-serif;
+            font-weight: 700;
+            font-size: 13px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            color: var(--rust);
+            margin-bottom: 24px;
+        }
+        article p {
+            font-size: 17px;
+            color: var(--brown-soft);
+            margin-bottom: 20px;
+        }
+        article h2 {
+            font-size: 28px;
+            margin: 40px 0 14px;
+            color: var(--brown);
+        }
+        article strong {
+            color: var(--brown);
+        }
+        article a {
+            color: var(--rust-deep);
+            text-decoration: underline;
+            text-decoration-thickness: 2px;
+            text-underline-offset: 3px;
+        }
+        article a:hover {
+            color: var(--rust);
+        }
+        article ul {
+            margin: 0 0 20px 22px;
+        }
+        article li {
+            margin-bottom: 9px;
+            font-size: 16px;
+        }
+        .note {
+            background: var(--cream);
+            border: 3px solid var(--brown);
+            border-radius: 20px;
+            padding: 22px 26px;
+            margin: 28px 0;
+            box-shadow: 5px 5px 0 var(--mustard);
+        }
+        .note h4 {
+            font-size: 17px;
+            margin-bottom: 8px;
+            color: var(--rust);
+        }
+        .note p {
+            margin: 0;
+            font-size: 15.5px;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 26px 0;
+            background: #fff;
+            border: 3px solid var(--brown);
+            border-radius: 16px;
+            overflow: hidden;
+            box-shadow: 6px 6px 0 var(--brown);
+        }
+        th, td {
+            padding: 13px 16px;
+            text-align: left;
+            font-size: 15px;
+        }
+        th {
+            background: var(--mustard);
+            font-family: 'Baloo 2', sans-serif;
+            font-weight: 700;
+            color: var(--brown);
+        }
+        td {
+            border-top: 2px solid var(--cream);
+        }
+        .verdict {
+            background: var(--teal);
+            border: 3px solid var(--brown);
+            border-radius: 26px;
+            padding: 34px;
+            margin: 36px 0;
+            text-align: center;
+            box-shadow: 7px 7px 0 var(--brown);
+        }
+        .verdict h4 {
+            font-family: 'Baloo 2', sans-serif;
+            font-size: 14px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            color: var(--mustard);
+            margin-bottom: 6px;
+        }
+        .verdict .n {
+            font-family: 'Bungee', cursive;
+            font-size: 40px;
+            color: var(--cream);
+        }
+        .verdict p {
+            color: #D7E9E7;
+            margin: 14px 0 0;
+            font-size: 16px;
+        }
+        .pros-cons {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 22px;
+            margin: 36px 0;
+        }
+        .pros, .cons {
+            border: 3px solid var(--brown);
+            border-radius: 22px;
+            padding: 26px;
+            box-shadow: 5px 5px 0 var(--brown);
+        }
+        .pros { background: #E7F0DD; }
+        .cons { background: #FBE6D3; }
+        .pros h3, .cons h3 {
+            font-size: 19px;
+            margin-bottom: 14px;
+        }
+        .pros h3 { color: #3f6b28; }
+        .cons h3 { color: #a04e22; }
+        .pros li, .cons li {
+            margin-left: 18px;
+            font-size: 15px;
+            margin-bottom: 8px;
+        }
+        .cta {
+            background: var(--cream);
+            border: 3px solid var(--brown);
+            border-radius: 26px;
+            padding: 42px 32px;
+            margin: 46px 0;
+            text-align: center;
+            box-shadow: 8px 8px 0 var(--rust);
+        }
+        .cta h3 {
+            font-size: 27px;
+            margin-bottom: 10px;
+        }
+        .cta p {
+            color: var(--brown-soft);
+            font-size: 15px;
+            margin-bottom: 24px;
+        }
+        .btn {
+            display: inline-block;
+            font-family: 'Baloo 2', sans-serif;
+            font-weight: 700;
+            font-size: 17px;
+            text-decoration: none;
+            padding: 16px 38px;
+            border-radius: 999px;
+            background: var(--rust);
+            color: var(--cream);
+            border: 3px solid var(--brown);
+            box-shadow: 5px 5px 0 var(--brown);
+            transition: var(--t);
+        }
+        .btn:hover {
+            transform: translate(-2px, -2px);
+            box-shadow: 8px 8px 0 var(--brown);
+        }
+        .related {
+            margin-top: 54px;
+        }
+        .related h2 {
+            font-size: 23px;
+            margin-bottom: 18px;
+        }
+        .related a {
+            display: block;
+            background: #fff;
+            border: 3px solid var(--brown);
+            border-radius: 16px;
+            padding: 16px 22px;
+            margin-bottom: 14px;
+            text-decoration: none;
+            font-family: 'Baloo 2', sans-serif;
+            font-weight: 700;
+            font-size: 16px;
+            color: var(--brown);
+            box-shadow: 5px 5px 0 var(--mustard);
+            transition: var(--t);
+        }
+        .related a:hover { transform: translate(-2px, -2px); box-shadow: 7px 7px 0 var(--rust); color: var(--rust); }
+        footer {
+            background: var(--brown);
+            color: var(--cream);
+            margin-top: 56px;
+            padding: 52px 0 28px;
+        }
+        .foot-grid {
+            display: grid;
+            grid-template-columns: 2fr 1fr 1fr 1fr;
+            gap: 34px;
+            margin-bottom: 34px;
+        }
+        .foot-col h4 {
+            font-family: 'Baloo 2', sans-serif;
+            font-size: 17px;
+            color: var(--mustard);
+            margin-bottom: 16px;
+        }
+        .foot-col p, .foot-col a {
+            color: #E4D3B4;
+            font-size: 14.5px;
+        }
+        .foot-col a {
+            display: block;
+            text-decoration: none;
+            margin-bottom: 9px;
+            transition: var(--t);
+        }
+        .foot-col a:hover { color: var(--mustard); }
+        .copyright {
+            text-align: center;
+            color: #C9B491;
+            font-size: 13px;
+            padding-top: 22px;
+            border-top: 1px solid rgba(247, 233, 203, .18);
+        }
+        @media(max-width:768px) {
+            article h1 {
+                font-size: 31px;
+            }
+            article h2 {
+                font-size: 24px;
+            }
+            .pros-cons {
+                grid-template-columns: 1fr;
+            }
+            .foot-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+            .nav-links {
+                display: none;
+            }
+        }
+        @media(max-width:560px) {
+            .foot-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+<div class="stripe"></div>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo"><span class="sun"></span>Sundial</a>
+        <nav class="nav-links">
+            <a href="../index.html#home">Home</a>
+            <a href="../index.html#reads">Reviews</a>
+            <a href="../index.html#about">About</a>
+            <a href="../index.html#privacy">Privacy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container">
+<article>
+    <span class="chip">Jewellery</span>
+    <h1>Chow Sang Sang: reading gold and diamonds before you buy</h1>
+    <p class="byline"><time datetime="2026-11-01">Published November 1, 2026</time></p>
+
+
+        <p>Two pieces of gold jewellery on the same page can differ by a factor of three and look almost identical in a photograph. The difference is never the picture. It sits in two lines of the product page: the metal, and what the price is made of. Chow Sang Sang splits its catalogue along exactly those two lines, and once you read them in that order the site becomes much smaller — you stop comparing designs and start comparing the things that actually decide the bill.</p>
+        <h2>The metal line decides almost everything</h2>
+        <p>The first real fork is <strong>999 gold</strong> against <strong>18K gold</strong>. 999 is the language of weight and of gifts: its value tracks the gold price, its shapes stay deliberate and restrained, and it is the metal a grandparent recognises without being told. 18K — white, rose or yellow — is the language of design. The alloy is hard enough to hold a fine setting, which is why almost every diamond piece in the catalogue lives on that side. Deciding which of the two you want takes one sentence, and it removes half the site.</p>
+        <p>The common mistake is to start with a series, fall for a photograph, and only then discover that the piece is 18K when the budget was set for gold. Series are the last filter, not the first.</p>
+        <h2>Four buyers, four default answers</h2>
+        <p>If you can name the occasion precisely, the choice collapses. The table below is the short version of that collapse.</p>
+        <table>
+            <thead><tr><th>Buyer or occasion</th><th>Metal to look at</th><th>Series to open</th><th>What to confirm</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Gift for a parent or grandparent</td><td>999 gold</td><td>Cultural Blessings</td><td>That the meaning is explained on the card, and the certificate if stones are set</td></tr>
+            <tr>
+            <td>Building a piece over time</td><td>Gold charms</td><td>Charme</td><td>How charms attach, and whether the chain is sold separately</td></tr>
+            <tr>
+            <td>Everyday wear, first fine piece</td><td>18K rose gold</td><td>Minty Collection</td><td>That the setting suits daily wear, and the size chart</td></tr>
+            <tr>
+            <td>Wedding or anniversary</td><td>18K white gold</td><td>Diamond Symphony</td><td>All four grades, the setting type, and the certificate</td></tr>
+            <tr>
+            <td>Birth or milestone gift</td><td>999 gold</td><td>Cultural Blessings</td><td>Weight, craftsmanship fee, and gift packaging</td></tr>
+            </tbody>
+        </table>
+        <p>完整系列與即時價格： <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=2ff3ko4aUIvv_baI06iH0Y4TW9Vw9j7vaFSZtnzJ0usYXlpRp6UBUBblMcniKBIGprzrtUi1kO3ao7VhAh_a1Lw4xWLFUwP9eyG3orBQ_c_c&new=https%3A%2F%2Fwww.chowsangsang.com%2Ftc%2Fhome" target="_blank" rel="sponsored nofollow noopener">前往周生生官方網店</a>.</p>
+        <h2>The four series, in one line each</h2>
+        <p><strong>Cultural Blessings</strong> is the 999 gold and diamond line built around meaning — longevity, birth, festival — and it is the one to open when the piece is a gift for someone older. <strong>Charme</strong> is gold charms: a bracelet or necklace you add to year by year, which is a different kind of purchase because the first unit is only a beginning. <strong>Minty Collection</strong> is 18K rose gold with diamonds, cut fine and priced at the entry end of the diamond range. <strong>Diamond Symphony</strong> is 18K white gold and the most formal of the four, which is why it carries the bridal and anniversary pieces.</p>
+        <h2>What a diamond page has to tell you</h2>
+        <p>Four grades set the price of a diamond: carat, colour, clarity, cut. On a fixed budget, put the money into cut. Cut is what makes a stone return light; carat only makes it bigger, and a big stone with a dull cut reads as a worse stone from across a table. Then read the setting. A prong setting lifts the stone and shows it off, at the cost of more cleaning and more chance of catching on knitwear. A bezel surrounds it, protects the edge and needs almost no maintenance. Neither is better; the question is whether you will actually wear the piece every day.</p>
+        <p>A page that lists carat, colour and clarity but says nothing about cut or setting has told you the size of the stone, not its quality. That absence is information too.</p>
+        <h2>Gold is priced in two parts</h2>
+        <p>Gold jewellery is quoted on weight plus a craftsmanship fee, and the two are shown as separate lines. That matters at the comparison stage: two bracelets at the same total can be a heavy simple piece and a light intricate one, and the second carries more of its price in labour. It also matters later. Buy-back and trade-in recognise weight, not design, so a piece with a high labour share will not return what you paid. That is not a reason to avoid design — it is a reason to know which half of the receipt you are buying.</p>
+        <h2>Sizing and certificates</h2>
+        <p>Rings and bangles can only be resized within limits, and some patterns cannot be resized at all without losing the finish. Check the size chart on the page instead of assuming the size you wear in another brand. Diamond-set pieces come with a certificate; for a gift, confirm that it travels in the same parcel, because a certificate that arrives by email a week later is awkward to hand over. Neither point is glamorous, and both cause more returns than taste ever does.</p>
+        <h2>The first order I would place</h2>
+        <p>For yourself, an 18K piece first: a fine diamond bracelet, a small pendant, or a ring from the entry end of the collection. The price sits below a gold set and you will wear it far more often. For a gift where you cannot ask the size, 999 gold in Cultural Blessings is the safer choice: the meaning is legible, the fit is rarely a problem, and the value is easy to explain to the person receiving it.</p>
+        <ul>
+            <li>The metal, in the heading, not in the small print.</li>
+            <li>For gold, weight and craftsmanship fee as two separate lines.</li>
+            <li>For diamonds, all four grades, plus the setting type.</li>
+            <li>The size chart, and whether the size can be adjusted afterwards.</li>
+            <li>Whether the certificate ships with the piece.</li>
+        </ul>
+        <blockquote><p>Gold is bought by weight and remembered for meaning; a diamond is bought by cut and remembered for light.</p></blockquote>
+        <h2>What I would not buy first</h2>
+        <p>A second piece in the same metal and the same mood, bought because the first one worked. A diamond pendant chosen on carat alone. A ring in a size you intend to sort out later. And a whole set at once — necklace, earrings, bracelet — before you know how the first piece sits on you at the end of a day. Jewellery is a slow category, and the site rewards a second visit more than a bigger basket.</p>
+        <div class="cta">
+            <p><a class="btn" href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=2ff3ko4aUIvv_baI06iH0Y4TW9Vw9j7vaFSZtnzJ0usYXlpRp6UBUBblMcniKBIGprzrtUi1kO3ao7VhAh_a1Lw4xWLFUwP9eyG3orBQ_c_c&new=https%3A%2F%2Fwww.chowsangsang.com%2Ftc%2Fhome" target="_blank" rel="sponsored nofollow noopener">Shop Chow Sang Sang</a></p>
+        </div>
+        <p>Gold prices and diamond availability move, so the figure that applies is the one on the page at checkout. The structure does not move: metal, then occasion, then the grades. <strong>Read those three before you look at the photograph again.</strong></p>
+        <p style="font-size:13px;color:#888;">周生生 的內容與價格以官網即時顯示為準（<a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=2ff3ko4aUIvv_baI06iH0Y4TW9Vw9j7vaFSZtnzJ0usYXlpRp6UBUBblMcniKBIGprzrtUi1kO3ao7VhAh_a1Lw4xWLFUwP9eyG3orBQ_c_c&new=https%3A%2F%2Fwww.chowsangsang.com%2Ftc%2Fhome" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+</article>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="foot-grid">
+            <div class="foot-col">
+                <h4>Sundial Reviews</h4>
+                <p>Warm, honest reviews for home, kitchen, style and beauty, written for readers in Europe and North America.</p>
+            </div>
+            <div class="foot-col">
+                <h4>Categories</h4>
+                <a href="../index.html#cats-sec">Kitchen &amp; Table</a>
+                <a href="../index.html#cats-sec">Home &amp; Living</a>
+                <a href="../index.html#cats-sec">Style</a>
+                <a href="../index.html#cats-sec">Beauty &amp; Tools</a>
+            </div>
+            <div class="foot-col">
+                <h4>Pages</h4>
+                <a href="../index.html#home">Home</a>
+                <a href="../index.html#reads">All Reviews</a>
+                <a href="../index.html#about">About Us</a>
+            </div>
+            <div class="foot-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="copyright">&copy; 2026 Sundial Reviews. All Rights Reserved.</div>
+    </div>
+</footer>
+</body>
+</html>

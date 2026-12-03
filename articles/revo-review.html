@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Revo Sunglasses: Lens, Frame and Face, in That Order | Sundial Reviews</title>
+    <meta name="description" content="Fourteen pairs from $199 to $369, nine within $30 of each other. What the price bands do not tell you, how to size a frame, and when Care+ beats a spare pair.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bungee&family=Baloo+2:wght@500;600;700;800&family=Karla:ital,wght@0,400;0,500;0,700;1,400&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        :root {
+            --cream: #F7E9CB;
+            --paper: #FCF5E4;
+            --rust: #C1552E;
+            --mustard: #E2A61C;
+            --teal: #2E7B78;
+            --brown: #432F1F;
+            --brown-soft: #6E5439;
+            --t: all .25s ease;
+        }
+        body {
+            font-family: 'Karla', sans-serif;
+            background: var(--paper);
+            color: var(--brown);
+            line-height: 1.75;
+        }
+        h1, h2 {
+            font-family: 'Bungee', cursive;
+            font-weight: 400;
+            line-height: 1.08;
+            letter-spacing: .5px;
+        }
+        h3, h4 {
+            font-family: 'Baloo 2', sans-serif;
+            font-weight: 700;
+            line-height: 1.2;
+        }
+        .container {
+            max-width: 1060px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+        .stripe {
+            background: repeating-linear-gradient(90deg, var(--rust) 0 22px, var(--mustard) 22px 44px, var(--teal) 44px 66px, var(--brown) 66px 88px);
+            height: 8px;
+        }
+        header {
+            background: var(--cream);
+            border-bottom: 3px solid var(--brown);
+            position: sticky;
+            top: 0;
+            z-index: 99;
+        }
+        .nav-wrap {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            height: 78px;
+        }
+        .logo {
+            font-family: 'Bungee', cursive;
+            font-size: 24px;
+            color: var(--rust);
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        .logo .sun {
+            width: 24px;
+            height: 24px;
+            border-radius: 50%;
+            background: repeating-conic-gradient(var(--mustard) 0deg 20deg, var(--rust) 20deg 40deg);
+            box-shadow: 0 0 0 3px var(--brown);
+        }
+        .nav-links a {
+            font-family: 'Baloo 2', sans-serif;
+            font-weight: 700;
+            font-size: 15px;
+            text-decoration: none;
+            margin-left: 22px;
+            color: var(--brown);
+            padding: 6px 14px;
+            border-radius: 999px;
+            transition: var(--t);
+        }
+        .nav-links a:hover { background: var(--mustard); }
+        article {
+            max-width: 780px;
+            margin: 48px auto 0;
+        }
+        .chip {
+            display: inline-block;
+            background: var(--brown);
+            color: var(--cream);
+            font-family: 'Baloo 2', sans-serif;
+            font-weight: 700;
+            font-size: 12.5px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            padding: 7px 16px;
+            border-radius: 999px;
+            margin-bottom: 20px;
+        }
+        article h1 {
+            font-size: 42px;
+            margin-bottom: 16px;
+        }
+        .byline {
+            font-family: 'Baloo 2', sans-serif;
+            font-weight: 700;
+            font-size: 13px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            color: var(--rust);
+            margin-bottom: 24px;
+        }
+        article p {
+            font-size: 17px;
+            color: var(--brown-soft);
+            margin-bottom: 20px;
+        }
+        article h2 {
+            font-size: 28px;
+            margin: 40px 0 14px;
+            color: var(--brown);
+        }
+        article strong {
+            color: var(--brown);
+        }
+        article a {
+            color: var(--rust-deep);
+            text-decoration: underline;
+            text-decoration-thickness: 2px;
+            text-underline-offset: 3px;
+        }
+        article a:hover {
+            color: var(--rust);
+        }
+        article ul {
+            margin: 0 0 20px 22px;
+        }
+        article li {
+            margin-bottom: 9px;
+            font-size: 16px;
+        }
+        .note {
+            background: var(--cream);
+            border: 3px solid var(--brown);
+            border-radius: 20px;
+            padding: 22px 26px;
+            margin: 28px 0;
+            box-shadow: 5px 5px 0 var(--mustard);
+        }
+        .note h4 {
+            font-size: 17px;
+            margin-bottom: 8px;
+            color: var(--rust);
+        }
+        .note p {
+            margin: 0;
+            font-size: 15.5px;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 26px 0;
+            background: #fff;
+            border: 3px solid var(--brown);
+            border-radius: 16px;
+            overflow: hidden;
+            box-shadow: 6px 6px 0 var(--brown);
+        }
+        th, td {
+            padding: 13px 16px;
+            text-align: left;
+            font-size: 15px;
+        }
+        th {
+            background: var(--mustard);
+            font-family: 'Baloo 2', sans-serif;
+            font-weight: 700;
+            color: var(--brown);
+        }
+        td {
+            border-top: 2px solid var(--cream);
+        }
+        .verdict {
+            background: var(--teal);
+            border: 3px solid var(--brown);
+            border-radius: 26px;
+            padding: 34px;
+            margin: 36px 0;
+            text-align: center;
+            box-shadow: 7px 7px 0 var(--brown);
+        }
+        .verdict h4 {
+            font-family: 'Baloo 2', sans-serif;
+            font-size: 14px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            color: var(--mustard);
+            margin-bottom: 6px;
+        }
+        .verdict .n {
+            font-family: 'Bungee', cursive;
+            font-size: 40px;
+            color: var(--cream);
+        }
+        .verdict p {
+            color: #D7E9E7;
+            margin: 14px 0 0;
+            font-size: 16px;
+        }
+        .pros-cons {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 22px;
+            margin: 36px 0;
+        }
+        .pros, .cons {
+            border: 3px solid var(--brown);
+            border-radius: 22px;
+            padding: 26px;
+            box-shadow: 5px 5px 0 var(--brown);
+        }
+        .pros { background: #E7F0DD; }
+        .cons { background: #FBE6D3; }
+        .pros h3, .cons h3 {
+            font-size: 19px;
+            margin-bottom: 14px;
+        }
+        .pros h3 { color: #3f6b28; }
+        .cons h3 { color: #a04e22; }
+        .pros li, .cons li {
+            margin-left: 18px;
+            font-size: 15px;
+            margin-bottom: 8px;
+        }
+        .cta {
+            background: var(--cream);
+            border: 3px solid var(--brown);
+            border-radius: 26px;
+            padding: 42px 32px;
+            margin: 46px 0;
+            text-align: center;
+            box-shadow: 8px 8px 0 var(--rust);
+        }
+        .cta h3 {
+            font-size: 27px;
+            margin-bottom: 10px;
+        }
+        .cta p {
+            color: var(--brown-soft);
+            font-size: 15px;
+            margin-bottom: 24px;
+        }
+        .btn {
+            display: inline-block;
+            font-family: 'Baloo 2', sans-serif;
+            font-weight: 700;
+            font-size: 17px;
+            text-decoration: none;
+            padding: 16px 38px;
+            border-radius: 999px;
+            background: var(--rust);
+            color: var(--cream);
+            border: 3px solid var(--brown);
+            box-shadow: 5px 5px 0 var(--brown);
+            transition: var(--t);
+        }
+        .btn:hover {
+            transform: translate(-2px, -2px);
+            box-shadow: 8px 8px 0 var(--brown);
+        }
+        .related {
+            margin-top: 54px;
+        }
+        .related h2 {
+            font-size: 23px;
+            margin-bottom: 18px;
+        }
+        .related a {
+            display: block;
+            background: #fff;
+            border: 3px solid var(--brown);
+            border-radius: 16px;
+            padding: 16px 22px;
+            margin-bottom: 14px;
+            text-decoration: none;
+            font-family: 'Baloo 2', sans-serif;
+            font-weight: 700;
+            font-size: 16px;
+            color: var(--brown);
+            box-shadow: 5px 5px 0 var(--mustard);
+            transition: var(--t);
+        }
+        .related a:hover { transform: translate(-2px, -2px); box-shadow: 7px 7px 0 var(--rust); color: var(--rust); }
+        footer {
+            background: var(--brown);
+            color: var(--cream);
+            margin-top: 56px;
+            padding: 52px 0 28px;
+        }
+        .foot-grid {
+            display: grid;
+            grid-template-columns: 2fr 1fr 1fr 1fr;
+            gap: 34px;
+            margin-bottom: 34px;
+        }
+        .foot-col h4 {
+            font-family: 'Baloo 2', sans-serif;
+            font-size: 17px;
+            color: var(--mustard);
+            margin-bottom: 16px;
+        }
+        .foot-col p, .foot-col a {
+            color: #E4D3B4;
+            font-size: 14.5px;
+        }
+        .foot-col a {
+            display: block;
+            text-decoration: none;
+            margin-bottom: 9px;
+            transition: var(--t);
+        }
+        .foot-col a:hover { color: var(--mustard); }
+        .copyright {
+            text-align: center;
+            color: #C9B491;
+            font-size: 13px;
+            padding-top: 22px;
+            border-top: 1px solid rgba(247, 233, 203, .18);
+        }
+        @media(max-width:768px) {
+            article h1 {
+                font-size: 31px;
+            }
+            article h2 {
+                font-size: 24px;
+            }
+            .pros-cons {
+                grid-template-columns: 1fr;
+            }
+            .foot-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+            .nav-links {
+                display: none;
+            }
+        }
+        @media(max-width:560px) {
+            .foot-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+<div class="stripe"></div>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo"><span class="sun"></span>Sundial</a>
+        <nav class="nav-links">
+            <a href="../index.html#home">Home</a>
+            <a href="../index.html#reads">Reviews</a>
+            <a href="../index.html#about">About</a>
+            <a href="../index.html#privacy">Privacy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container">
+<article>
+    <span class="chip">Eyewear</span>
+    <h1>Revo Sunglasses: Lens, Frame and Face, in That Order</h1>
+    <p class="byline"><time datetime="2026-08-25">Published August 25, 2026</time></p>
+
+
+        <p>Fourteen pairs, $199 at the bottom and $369 at the top, and nine of them packed between $219 and $249. That clustering is the most useful fact on the page, because it means price is a weak way to choose sunglasses here — a $219 pair and a $249 pair are not a worse and a better product, they are two shapes at almost the same money. So take the decisions in a fixed order: lens, frame, face, price last. By the time the first three are settled, the fourth has usually settled itself, and the pair you end up with is the one that fits rather than the one that cost most.</p>
+        <h2>The Ladder in Numbers</h2>
+        <p>The range breaks into six price positions. Laid out like this, the ladder stops being a ranking and becomes a shape catalogue: the middle bands hold the most choice, and the two ends hold the fewest options rather than the best and worst ones.</p>
+        <table>
+            <thead><tr><th>Band</th><th>Models</th><th>What it means for a buyer</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>$199</td><td>Vertex</td><td>The floor — one pair at the price, no alternatives if the shape does not suit</td></tr>
+            <tr>
+            <td>$219–$229</td><td>Descend N, Harness, Crawler, Caspar</td><td>Four shapes at nearly the same money; choose on fit, not on price</td></tr>
+            <tr>
+            <td>$239–$249</td><td>Annika 2, Cove, Shadow, Winston, Sterling</td><td>Five pairs inside a $10 spread — a shape decision, almost nothing else</td></tr>
+            <tr>
+            <td>$269</td><td>Descend Pro</td><td>The first real step out of the middle</td></tr>
+            <tr>
+            <td>$299</td><td>Jasper</td><td>One pair between the middle and the ceiling</td></tr>
+            <tr>
+            <td>$369</td><td>Horizon, Air 3</td><td>Two pairs share the top of the range</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=791dFKiae954tYnEgtrjRQhU9JzXsQZyIrSQQ0osSmtOr6lN7LH5i2ClMUJS3gi9U6TBhH7d8DhqRqmAmRLPB5F6NOP5WyuwrO_asWg_c_c&new=https%3A%2F%2Fwww.revo.com" target="_blank" rel="sponsored nofollow noopener">Shop Revo</a>.</p>
+        <h2>Lens: Decide What You Are Looking Through</h2>
+        <p>The page treats the lens as the reason to buy the brand — 'The Revo Difference' is a section heading, not a footnote — so the lens is where the decision starts. But the useful question is not which coating sounds most advanced; it is which light you are buying for. A pair worn for a midday drive and a pair worn for a bright afternoon on water are the same product only on paper: one wants the least tint that still keeps you comfortable, the other wants as much glare control as the lens can give. Read the lens description on the individual product page and match it to the hours you actually wear them, not the two weeks a year you imagine.</p>
+        <h2>Frame: The Only Numbers That Matter</h2>
+        <p>Fit is arithmetic before it is taste. Measure the pair you already wear and like: the total width across the front, the bridge, the temple length. Where the listing gives those figures, hold them against anything you are considering, and treat a drift of more than two or three millimetres as a different pair rather than a variant of the same one. The second fit question is coverage. A frame whose top edge stops below your brow lets light in over the lens, which is why a pair that looks perfect in a photograph can be tiring to wear on a genuinely bright day. Wide face: go wider in the front, not longer in the temple. Narrow face: the reverse, or the frame will rest on your cheeks instead of your nose.</p>
+        <h2>Face Shape Is a Proportion Question</h2>
+        <p>The standard advice — round faces take angular frames, angular faces take round ones — is true and nearly useless, because almost nobody classifies their own face honestly. Two rules that survive that problem: the frame should be as wide as the widest part of your face and no wider, and the frame's shape should differ from the shape of your jaw. A strong square jaw and a square frame compete; a soft jaw and a round frame disappear into the face. Apply both and most of the fourteen pairs eliminate themselves before you have looked at a single price, which is the point of setting the rules before you browse.</p>
+        <h2>Category and Activity Are Two Routes to One Pair</h2>
+        <p>The page offers two ways in, by category and by activity, and they are not duplicates. Category gives you the shape family; activity gives you the use case. Use both, and see whether the pair that wins on shape also wins on use. When the two routes disagree, activity wins — a shape you love that slips, fogs or lets light past the edge will spend its life in the car.</p>
+        <h2>The Ceiling Is Not Automatically the Buy</h2>
+        <p>Horizon and Air 3 share the top price at $369; Vertex stands alone at $199; Descend Pro is the only pair at $269. The $50 between the floor and the middle of the range buys a different shape rather than a different class of product. The honest reading is that a $219 pair that fits you is not a lesser sunglass than a $369 pair; it is a different one. Put the difference into Care+ instead of into the ceiling.</p>
+        <h2>Care+ Is Cheaper Than a Spare Pair</h2>
+        <p>Revo Care+ replaces a lost, stolen or accidentally damaged pair for $59, and the page makes the comparison itself: a premium pair can cost $200 or more, and the cover exists for the day it disappears. The arithmetic is awkward for the classic backup-pair strategy. A second pair at $219 sits in a drawer until you need it and ties up $219 in the meantime, while $59 of cover protects the pair you actually wear. The page also lists free shipping, easy returns and a two-year warranty, and the current Black Friday line is buy one, get one free sitewide — a better deal than Care+ if you genuinely want two different pairs, and a worse one if you want one pair looked after, because two pairs you half-like is not a collection.</p>
+        <h2>Six Rules for Buying One Pair</h2>
+        <ul>
+            <li>Measure your current pair first — frame width, bridge and temple length are the only hard numbers in the decision.</li>
+            <li>Choose the lens for the light you are usually in, not the light you are in on holiday.</li>
+            <li>Treat more than two or three millimetres of frame-width drift as a different pair.</li>
+            <li>Check the top edge against your brow: coverage is what separates a wearable pair from a photograph.</li>
+            <li>Use category and activity together, and let the use case break the tie.</li>
+            <li>Budget $59 for Care+ before you budget for a second pair.</li>
+        </ul>
+        <h2>What Not to Buy</h2>
+        <p>Not the $369 pair as a first purchase unless you have already confirmed the shape — the ceiling is the most expensive place to discover that a frame does not suit you. Not a spare pair as insurance; that is what the $59 replacement is for. Not the $199 Vertex purely as a way of testing the brand if the shape is wrong for you, because a cheap mistake is still a mistake. And not a pair chosen from the activity menu alone: the use case narrows the field, but the frame is what closes the sale.</p>
+        <blockquote><p>The lens is what you buy; the frame is what decides whether you can wear it.</p></blockquote>
+        <div class="cta">
+            <p><a class="btn" href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=791dFKiae954tYnEgtrjRQhU9JzXsQZyIrSQQ0osSmtOr6lN7LH5i2ClMUJS3gi9U6TBhH7d8DhqRqmAmRLPB5F6NOP5WyuwrO_asWg_c_c&new=https%3A%2F%2Fwww.revo.com" target="_blank" rel="sponsored nofollow noopener">Shop Revo</a></p>
+        </div>
+        <p>Prices are the ones on the product pages at the time of writing. The Black Friday offer, the warranty terms and stock all change, so confirm both the price and the lens description before checkout.</p>
+        <p style="font-size:13px;color:#888;">Revo 的內容與價格以官網即時顯示為準（<a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=791dFKiae954tYnEgtrjRQhU9JzXsQZyIrSQQ0osSmtOr6lN7LH5i2ClMUJS3gi9U6TBhH7d8DhqRqmAmRLPB5F6NOP5WyuwrO_asWg_c_c&new=https%3A%2F%2Fwww.revo.com" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+</article>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="foot-grid">
+            <div class="foot-col">
+                <h4>Sundial Reviews</h4>
+                <p>Warm, honest reviews for home, kitchen, style and beauty, written for readers in Europe and North America.</p>
+            </div>
+            <div class="foot-col">
+                <h4>Categories</h4>
+                <a href="../index.html#cats-sec">Kitchen &amp; Table</a>
+                <a href="../index.html#cats-sec">Home &amp; Living</a>
+                <a href="../index.html#cats-sec">Style</a>
+                <a href="../index.html#cats-sec">Beauty &amp; Tools</a>
+            </div>
+            <div class="foot-col">
+                <h4>Pages</h4>
+                <a href="../index.html#home">Home</a>
+                <a href="../index.html#reads">All Reviews</a>
+                <a href="../index.html#about">About Us</a>
+            </div>
+            <div class="foot-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="copyright">&copy; 2026 Sundial Reviews. All Rights Reserved.</div>
+    </div>
+</footer>
+</body>
+</html>

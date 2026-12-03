@@ -1,0 +1,469 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Private Sport Shop: taglia e lotto, come comprare bene | Sundial Reviews</title>
+    <meta name="description" content="Come leggere un outlet sportivo a rotazione: scegliere la taglia prima che il lotto finisca, capire «termina a breve» e cosa conviene prendere subito.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bungee&family=Baloo+2:wght@500;600;700;800&family=Karla:ital,wght@0,400;0,500;0,700;1,400&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        :root {
+            --cream: #F7E9CB;
+            --paper: #FCF5E4;
+            --rust: #C1552E;
+            --mustard: #E2A61C;
+            --teal: #2E7B78;
+            --brown: #432F1F;
+            --brown-soft: #6E5439;
+            --t: all .25s ease;
+        }
+        body {
+            font-family: 'Karla', sans-serif;
+            background: var(--paper);
+            color: var(--brown);
+            line-height: 1.75;
+        }
+        h1, h2 {
+            font-family: 'Bungee', cursive;
+            font-weight: 400;
+            line-height: 1.08;
+            letter-spacing: .5px;
+        }
+        h3, h4 {
+            font-family: 'Baloo 2', sans-serif;
+            font-weight: 700;
+            line-height: 1.2;
+        }
+        .container {
+            max-width: 1060px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+        .stripe {
+            background: repeating-linear-gradient(90deg, var(--rust) 0 22px, var(--mustard) 22px 44px, var(--teal) 44px 66px, var(--brown) 66px 88px);
+            height: 8px;
+        }
+        header {
+            background: var(--cream);
+            border-bottom: 3px solid var(--brown);
+            position: sticky;
+            top: 0;
+            z-index: 99;
+        }
+        .nav-wrap {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            height: 78px;
+        }
+        .logo {
+            font-family: 'Bungee', cursive;
+            font-size: 24px;
+            color: var(--rust);
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        .logo .sun {
+            width: 24px;
+            height: 24px;
+            border-radius: 50%;
+            background: repeating-conic-gradient(var(--mustard) 0deg 20deg, var(--rust) 20deg 40deg);
+            box-shadow: 0 0 0 3px var(--brown);
+        }
+        .nav-links a {
+            font-family: 'Baloo 2', sans-serif;
+            font-weight: 700;
+            font-size: 15px;
+            text-decoration: none;
+            margin-left: 22px;
+            color: var(--brown);
+            padding: 6px 14px;
+            border-radius: 999px;
+            transition: var(--t);
+        }
+        .nav-links a:hover { background: var(--mustard); }
+        article {
+            max-width: 780px;
+            margin: 48px auto 0;
+        }
+        .chip {
+            display: inline-block;
+            background: var(--brown);
+            color: var(--cream);
+            font-family: 'Baloo 2', sans-serif;
+            font-weight: 700;
+            font-size: 12.5px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            padding: 7px 16px;
+            border-radius: 999px;
+            margin-bottom: 20px;
+        }
+        article h1 {
+            font-size: 42px;
+            margin-bottom: 16px;
+        }
+        .byline {
+            font-family: 'Baloo 2', sans-serif;
+            font-weight: 700;
+            font-size: 13px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            color: var(--rust);
+            margin-bottom: 24px;
+        }
+        article p {
+            font-size: 17px;
+            color: var(--brown-soft);
+            margin-bottom: 20px;
+        }
+        article h2 {
+            font-size: 28px;
+            margin: 40px 0 14px;
+            color: var(--brown);
+        }
+        article strong {
+            color: var(--brown);
+        }
+        article a {
+            color: var(--rust-deep);
+            text-decoration: underline;
+            text-decoration-thickness: 2px;
+            text-underline-offset: 3px;
+        }
+        article a:hover {
+            color: var(--rust);
+        }
+        article ul {
+            margin: 0 0 20px 22px;
+        }
+        article li {
+            margin-bottom: 9px;
+            font-size: 16px;
+        }
+        .note {
+            background: var(--cream);
+            border: 3px solid var(--brown);
+            border-radius: 20px;
+            padding: 22px 26px;
+            margin: 28px 0;
+            box-shadow: 5px 5px 0 var(--mustard);
+        }
+        .note h4 {
+            font-size: 17px;
+            margin-bottom: 8px;
+            color: var(--rust);
+        }
+        .note p {
+            margin: 0;
+            font-size: 15.5px;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 26px 0;
+            background: #fff;
+            border: 3px solid var(--brown);
+            border-radius: 16px;
+            overflow: hidden;
+            box-shadow: 6px 6px 0 var(--brown);
+        }
+        th, td {
+            padding: 13px 16px;
+            text-align: left;
+            font-size: 15px;
+        }
+        th {
+            background: var(--mustard);
+            font-family: 'Baloo 2', sans-serif;
+            font-weight: 700;
+            color: var(--brown);
+        }
+        td {
+            border-top: 2px solid var(--cream);
+        }
+        .verdict {
+            background: var(--teal);
+            border: 3px solid var(--brown);
+            border-radius: 26px;
+            padding: 34px;
+            margin: 36px 0;
+            text-align: center;
+            box-shadow: 7px 7px 0 var(--brown);
+        }
+        .verdict h4 {
+            font-family: 'Baloo 2', sans-serif;
+            font-size: 14px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            color: var(--mustard);
+            margin-bottom: 6px;
+        }
+        .verdict .n {
+            font-family: 'Bungee', cursive;
+            font-size: 40px;
+            color: var(--cream);
+        }
+        .verdict p {
+            color: #D7E9E7;
+            margin: 14px 0 0;
+            font-size: 16px;
+        }
+        .pros-cons {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 22px;
+            margin: 36px 0;
+        }
+        .pros, .cons {
+            border: 3px solid var(--brown);
+            border-radius: 22px;
+            padding: 26px;
+            box-shadow: 5px 5px 0 var(--brown);
+        }
+        .pros { background: #E7F0DD; }
+        .cons { background: #FBE6D3; }
+        .pros h3, .cons h3 {
+            font-size: 19px;
+            margin-bottom: 14px;
+        }
+        .pros h3 { color: #3f6b28; }
+        .cons h3 { color: #a04e22; }
+        .pros li, .cons li {
+            margin-left: 18px;
+            font-size: 15px;
+            margin-bottom: 8px;
+        }
+        .cta {
+            background: var(--cream);
+            border: 3px solid var(--brown);
+            border-radius: 26px;
+            padding: 42px 32px;
+            margin: 46px 0;
+            text-align: center;
+            box-shadow: 8px 8px 0 var(--rust);
+        }
+        .cta h3 {
+            font-size: 27px;
+            margin-bottom: 10px;
+        }
+        .cta p {
+            color: var(--brown-soft);
+            font-size: 15px;
+            margin-bottom: 24px;
+        }
+        .btn {
+            display: inline-block;
+            font-family: 'Baloo 2', sans-serif;
+            font-weight: 700;
+            font-size: 17px;
+            text-decoration: none;
+            padding: 16px 38px;
+            border-radius: 999px;
+            background: var(--rust);
+            color: var(--cream);
+            border: 3px solid var(--brown);
+            box-shadow: 5px 5px 0 var(--brown);
+            transition: var(--t);
+        }
+        .btn:hover {
+            transform: translate(-2px, -2px);
+            box-shadow: 8px 8px 0 var(--brown);
+        }
+        .related {
+            margin-top: 54px;
+        }
+        .related h2 {
+            font-size: 23px;
+            margin-bottom: 18px;
+        }
+        .related a {
+            display: block;
+            background: #fff;
+            border: 3px solid var(--brown);
+            border-radius: 16px;
+            padding: 16px 22px;
+            margin-bottom: 14px;
+            text-decoration: none;
+            font-family: 'Baloo 2', sans-serif;
+            font-weight: 700;
+            font-size: 16px;
+            color: var(--brown);
+            box-shadow: 5px 5px 0 var(--mustard);
+            transition: var(--t);
+        }
+        .related a:hover { transform: translate(-2px, -2px); box-shadow: 7px 7px 0 var(--rust); color: var(--rust); }
+        footer {
+            background: var(--brown);
+            color: var(--cream);
+            margin-top: 56px;
+            padding: 52px 0 28px;
+        }
+        .foot-grid {
+            display: grid;
+            grid-template-columns: 2fr 1fr 1fr 1fr;
+            gap: 34px;
+            margin-bottom: 34px;
+        }
+        .foot-col h4 {
+            font-family: 'Baloo 2', sans-serif;
+            font-size: 17px;
+            color: var(--mustard);
+            margin-bottom: 16px;
+        }
+        .foot-col p, .foot-col a {
+            color: #E4D3B4;
+            font-size: 14.5px;
+        }
+        .foot-col a {
+            display: block;
+            text-decoration: none;
+            margin-bottom: 9px;
+            transition: var(--t);
+        }
+        .foot-col a:hover { color: var(--mustard); }
+        .copyright {
+            text-align: center;
+            color: #C9B491;
+            font-size: 13px;
+            padding-top: 22px;
+            border-top: 1px solid rgba(247, 233, 203, .18);
+        }
+        @media(max-width:768px) {
+            article h1 {
+                font-size: 31px;
+            }
+            article h2 {
+                font-size: 24px;
+            }
+            .pros-cons {
+                grid-template-columns: 1fr;
+            }
+            .foot-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+            .nav-links {
+                display: none;
+            }
+        }
+        @media(max-width:560px) {
+            .foot-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+<div class="stripe"></div>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo"><span class="sun"></span>Sundial</a>
+        <nav class="nav-links">
+            <a href="../index.html#home">Home</a>
+            <a href="../index.html#reads">Reviews</a>
+            <a href="../index.html#about">About</a>
+            <a href="../index.html#privacy">Privacy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container">
+<article>
+    <span class="chip">Sportswear</span>
+    <h1>Private Sport Shop: taglia e lotto, come comprare bene</h1>
+    <p class="byline"><time datetime="2026-11-16">Published November 16, 2026</time></p>
+
+
+        <p>In un outlet a rotazione il catalogo non è un elenco: è un calendario. Le stesse scarpe che oggi costano ottanta euro possono non esserci più domani, e la taglia di mezzo è sempre la prima a sparire. Chi compra bene in questi siti non confronta più prodotti: impara a leggere il turno, la taglia e il lotto — e solo dopo guarda il prezzo.</p>
+        <h2>Il catalogo non esiste, esiste il turno</h2>
+        <p>La home è organizzata per fasi, non per reparti: una selezione, un blocco di ciò che è disponibile in questo momento, uno che termina a breve, uno con ciò che arriva prossimamente. È il modo in cui il sito dice che la merce arriva a lotti e che ogni lotto ha una fine. «Termina a breve» non è una formula pubblicitaria: significa che le unità rimaste sono poche e che, quando finiscono, quella taglia non torna. «Prossimamente» significa che il lotto successivo non si può prenotare.</p>
+        <p>Da qui una conseguenza pratica: la decisione da prendere in fretta non è «lo compro?», è «so la mia taglia?». Se la risposta è no, il tempo che il lotto concede non basta per scoprirlo. Se la risposta è sì, si può comprare con calma anche l'ultimo giorno.</p>
+        <h2>Lo stesso modello, due prezzi</h2>
+        <p>Il prezzo, in questi siti, non misura la qualità del capo: misura quanto quel colore e quella taglia stanno vendendo. Due righe della stessa scheda lo dimostrano meglio di qualsiasi spiegazione.</p>
+        <table>
+            <thead><tr><th>Modello</th><th>Prezzo</th><th>Cosa dice</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Scarpe da running Ghost 17 Uomo (Bianco)</td><td>94,99 €</td><td>Neutra da allenamento quotidiano: la prima da prendere se corri tre volte a settimana</td></tr>
+            <tr>
+            <td>Scarpe da running Novablast 6 Uomo (Grigio)</td><td>109,99 €</td><td>Più ammortizzata, prezzo vicino: la scelta si fa sul comfort, non sul risparmio</td></tr>
+            <tr>
+            <td>Scarpe da running Endorphin Speed 5 Uomo (Bianco)</td><td>234,99 €</td><td>La più cara della selezione: ha senso solo se hai già una scarpa da allenamento</td></tr>
+            <tr>
+            <td>Scarpe Air Zoom Alphafly Next% 3 Uomo (Arancione)</td><td>82,99 €</td><td>Lo stesso modello in Giallo costa 120,00 €: 37 € di differenza per il colore</td></tr>
+            <tr>
+            <td>Giacca Arktis III Down Hooded Uomo (Nero/Carbone)</td><td>89,99 €</td><td>La versione Nero costa 139,99 €: 50 € di differenza sullo stesso capo</td></tr>
+            <tr>
+            <td>Giacca da sci Iventa Dermizax EV Uomo (Verde)</td><td>179,99 €</td><td>Il capo più tecnico della pagina: da prendere solo se hai già i pantaloni giusti</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=0b85hxIJNZH_ade0jFqdSHt8PNdDd9XjJl18o6BgxzdTv9dsMJnwPCCGfSDbB_bSCQgEF_a3e_b5zFrnSqUSzUUoGtlRs2BmOh9OynwXKA_c_c&new=https%3A%2F%2Fwww.privatesportshop.it%2F" target="_blank" rel="sponsored nofollow noopener">Shop Privatesportshop</a>.</p>
+        <p>La pagina mostra anche prezzi pieni barrati, da 190,00 € a 649,00 €: servono a ricordare il listino, non a decidere. Quello che conta è il confronto interno — stesso modello, colori diversi, prezzi diversi. Chi guarda solo il primo prezzo che vede paga, sullo stesso capo, cinquanta euro in più.</p>
+        <h2>La taglia è l'unica cosa che non si può rimandare</h2>
+        <p>Negli outlet a rotazione il reso è più complicato che in un negozio normale e il riassortimento è raro: la taglia sbagliata non si corregge, si rivende. Per le scarpe la misura utile è in centimetri, presa a fine giornata, in piedi, dal tallone all'alluce più lungo; poi si confronta con la tabella della scheda, non con la taglia che si porta in un'altra marca. Per il running vale una regola in più: tra due misure si prende la più grande, perché il piede si gonfia e le dita devono avere spazio davanti.</p>
+        <ul>
+            <li>Misura il piede in centimetri e confrontalo con la tabella della scheda, non con la taglia che porti di solito.</li>
+            <li>Prova con la calza che userai davvero: una calza tecnica spessa cambia mezza taglia.</li>
+            <li>Per le giacche lascia spazio per un pile sotto: una taglia esatta d'inverno diventa una taglia stretta.</li>
+            <li>Per i pantaloni da sci controlla la lunghezza del cavallo e la copertura del ginocchio quando sei in posizione.</li>
+            <li>Se esiti tra due taglie su un capo che non puoi rendere, non comprare: il risparmio è minore del rischio.</li>
+        </ul>
+        <p>Quest'ultima riga è quella che fa risparmiare più denaro. Un capo scontato della metà che non indossi costa il cento per cento del suo prezzo, e in più occupa spazio.</p>
+        <h2>Che cos'è il rischio del lotto</h2>
+        <p>Un lotto è una partita di merce: un certo numero di pezzi, in poche taglie, in uno o due colori, spesso di una stagione precedente. Quando il lotto si chiude, la taglia esaurita non torna — non perché il sito non voglia venderla, ma perché quel colore e quella taglia non esistono più nel magazzino del fornitore. Per questo la scritta «ultima possibilità» va letta alla lettera.</p>
+        <p>Il rischio non è solo di perdere l'occasione: è di comprare la taglia sbagliata per non perderla. La fretta è la vera trappola di questi siti, e la difesa è una sola: arrivare al lotto sapendo già misura, colore e uso. Chi lo fa compra due paia all'anno e le consuma; chi non lo fa ne compra cinque e ne indossa una.</p>
+        <h2>Cosa prendere subito e cosa lasciare</h2>
+        <p>Prendi subito ciò di cui conosci già la misura e l'uso: scarpe da allenamento nello stesso modello che porti da anni, una giacca da sci se hai già i pantaloni, un pile se ti serve uno strato in più. Lascia stare ciò che richiede una prova: il primo paio di una marca che non conosci, il capo al confine tra due taglie, la scarpa da gara se non hai ancora la scarpa da allenamento.</p>
+        <p>E lascia stare anche il carrello pieno. Qui il costo del singolo pezzo è basso, quindi si tende ad aggiungere; ma ogni aggiunta è una decisione di taglia in più da indovinare. Un carrello pieno si riconosce da un dettaglio: tre dei pezzi esistono in una sola taglia, e quella taglia è quasi sempre la tua — è il motivo per cui finiscono dentro, non perché servano. Due pezzi giusti valgono più di sei pezzi a caso, anche se i sei sembravano un affare.</p>
+        <blockquote><p>In un outlet a rotazione non vince chi compra di più: vince chi conosce la propria taglia prima che il lotto finisca.</p></blockquote>
+        <h2>Il test finale prima di pagare</h2>
+        <p>Prima di confermare, tre cose da rileggere: la taglia nella tabella della scheda, il colore effettivo del pezzo che stai ordinando — perché sullo stesso modello il prezzo cambia con il colore — e le condizioni di reso. Se una delle tre non è chiara, il lotto può aspettare un giorno: quasi sempre è la taglia a non aspettare, non il prezzo.</p>
+        <div class="cta">
+            <p><a class="btn" href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=0b85hxIJNZH_ade0jFqdSHt8PNdDd9XjJl18o6BgxzdTv9dsMJnwPCCGfSDbB_bSCQgEF_a3e_b5zFrnSqUSzUUoGtlRs2BmOh9OynwXKA_c_c&new=https%3A%2F%2Fwww.privatesportshop.it%2F" target="_blank" rel="sponsored nofollow noopener">Scopri le offerte</a></p>
+        </div>
+        <p>La differenza tra un affare e uno spreco, in questi siti, è quasi sempre una misura. Il prezzo barrato dice quanto costa il capo; la tabella delle taglie dice se lo indosserai. Vale la pena guardare la seconda prima della prima.</p>
+        <p style="font-size:13px;color:#888;">Privatesportshop 的內容與價格以官網即時顯示為準（<a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=0b85hxIJNZH_ade0jFqdSHt8PNdDd9XjJl18o6BgxzdTv9dsMJnwPCCGfSDbB_bSCQgEF_a3e_b5zFrnSqUSzUUoGtlRs2BmOh9OynwXKA_c_c&new=https%3A%2F%2Fwww.privatesportshop.it%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+</article>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="foot-grid">
+            <div class="foot-col">
+                <h4>Sundial Reviews</h4>
+                <p>Warm, honest reviews for home, kitchen, style and beauty, written for readers in Europe and North America.</p>
+            </div>
+            <div class="foot-col">
+                <h4>Categories</h4>
+                <a href="../index.html#cats-sec">Kitchen &amp; Table</a>
+                <a href="../index.html#cats-sec">Home &amp; Living</a>
+                <a href="../index.html#cats-sec">Style</a>
+                <a href="../index.html#cats-sec">Beauty &amp; Tools</a>
+            </div>
+            <div class="foot-col">
+                <h4>Pages</h4>
+                <a href="../index.html#home">Home</a>
+                <a href="../index.html#reads">All Reviews</a>
+                <a href="../index.html#about">About Us</a>
+            </div>
+            <div class="foot-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="copyright">&copy; 2026 Sundial Reviews. All Rights Reserved.</div>
+    </div>
+</footer>
+</body>
+</html>

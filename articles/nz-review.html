@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>L'Occitane New Zealand: Care Steps, Refills and Gift Sets | Sundial Reviews</title>
+    <meta name="description" content="Shop nz.loccitane.com by care step: cleansing, body, face, hands and fragrance, where eco-refills cut the long-run cost, and which gift sets earn their box.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bungee&family=Baloo+2:wght@500;600;700;800&family=Karla:ital,wght@0,400;0,500;0,700;1,400&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        :root {
+            --cream: #F7E9CB;
+            --paper: #FCF5E4;
+            --rust: #C1552E;
+            --mustard: #E2A61C;
+            --teal: #2E7B78;
+            --brown: #432F1F;
+            --brown-soft: #6E5439;
+            --t: all .25s ease;
+        }
+        body {
+            font-family: 'Karla', sans-serif;
+            background: var(--paper);
+            color: var(--brown);
+            line-height: 1.75;
+        }
+        h1, h2 {
+            font-family: 'Bungee', cursive;
+            font-weight: 400;
+            line-height: 1.08;
+            letter-spacing: .5px;
+        }
+        h3, h4 {
+            font-family: 'Baloo 2', sans-serif;
+            font-weight: 700;
+            line-height: 1.2;
+        }
+        .container {
+            max-width: 1060px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+        .stripe {
+            background: repeating-linear-gradient(90deg, var(--rust) 0 22px, var(--mustard) 22px 44px, var(--teal) 44px 66px, var(--brown) 66px 88px);
+            height: 8px;
+        }
+        header {
+            background: var(--cream);
+            border-bottom: 3px solid var(--brown);
+            position: sticky;
+            top: 0;
+            z-index: 99;
+        }
+        .nav-wrap {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            height: 78px;
+        }
+        .logo {
+            font-family: 'Bungee', cursive;
+            font-size: 24px;
+            color: var(--rust);
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        .logo .sun {
+            width: 24px;
+            height: 24px;
+            border-radius: 50%;
+            background: repeating-conic-gradient(var(--mustard) 0deg 20deg, var(--rust) 20deg 40deg);
+            box-shadow: 0 0 0 3px var(--brown);
+        }
+        .nav-links a {
+            font-family: 'Baloo 2', sans-serif;
+            font-weight: 700;
+            font-size: 15px;
+            text-decoration: none;
+            margin-left: 22px;
+            color: var(--brown);
+            padding: 6px 14px;
+            border-radius: 999px;
+            transition: var(--t);
+        }
+        .nav-links a:hover { background: var(--mustard); }
+        article {
+            max-width: 780px;
+            margin: 48px auto 0;
+        }
+        .chip {
+            display: inline-block;
+            background: var(--brown);
+            color: var(--cream);
+            font-family: 'Baloo 2', sans-serif;
+            font-weight: 700;
+            font-size: 12.5px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            padding: 7px 16px;
+            border-radius: 999px;
+            margin-bottom: 20px;
+        }
+        article h1 {
+            font-size: 42px;
+            margin-bottom: 16px;
+        }
+        .byline {
+            font-family: 'Baloo 2', sans-serif;
+            font-weight: 700;
+            font-size: 13px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            color: var(--rust);
+            margin-bottom: 24px;
+        }
+        article p {
+            font-size: 17px;
+            color: var(--brown-soft);
+            margin-bottom: 20px;
+        }
+        article h2 {
+            font-size: 28px;
+            margin: 40px 0 14px;
+            color: var(--brown);
+        }
+        article strong {
+            color: var(--brown);
+        }
+        article a {
+            color: var(--rust-deep);
+            text-decoration: underline;
+            text-decoration-thickness: 2px;
+            text-underline-offset: 3px;
+        }
+        article a:hover {
+            color: var(--rust);
+        }
+        article ul {
+            margin: 0 0 20px 22px;
+        }
+        article li {
+            margin-bottom: 9px;
+            font-size: 16px;
+        }
+        .note {
+            background: var(--cream);
+            border: 3px solid var(--brown);
+            border-radius: 20px;
+            padding: 22px 26px;
+            margin: 28px 0;
+            box-shadow: 5px 5px 0 var(--mustard);
+        }
+        .note h4 {
+            font-size: 17px;
+            margin-bottom: 8px;
+            color: var(--rust);
+        }
+        .note p {
+            margin: 0;
+            font-size: 15.5px;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 26px 0;
+            background: #fff;
+            border: 3px solid var(--brown);
+            border-radius: 16px;
+            overflow: hidden;
+            box-shadow: 6px 6px 0 var(--brown);
+        }
+        th, td {
+            padding: 13px 16px;
+            text-align: left;
+            font-size: 15px;
+        }
+        th {
+            background: var(--mustard);
+            font-family: 'Baloo 2', sans-serif;
+            font-weight: 700;
+            color: var(--brown);
+        }
+        td {
+            border-top: 2px solid var(--cream);
+        }
+        .verdict {
+            background: var(--teal);
+            border: 3px solid var(--brown);
+            border-radius: 26px;
+            padding: 34px;
+            margin: 36px 0;
+            text-align: center;
+            box-shadow: 7px 7px 0 var(--brown);
+        }
+        .verdict h4 {
+            font-family: 'Baloo 2', sans-serif;
+            font-size: 14px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            color: var(--mustard);
+            margin-bottom: 6px;
+        }
+        .verdict .n {
+            font-family: 'Bungee', cursive;
+            font-size: 40px;
+            color: var(--cream);
+        }
+        .verdict p {
+            color: #D7E9E7;
+            margin: 14px 0 0;
+            font-size: 16px;
+        }
+        .pros-cons {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 22px;
+            margin: 36px 0;
+        }
+        .pros, .cons {
+            border: 3px solid var(--brown);
+            border-radius: 22px;
+            padding: 26px;
+            box-shadow: 5px 5px 0 var(--brown);
+        }
+        .pros { background: #E7F0DD; }
+        .cons { background: #FBE6D3; }
+        .pros h3, .cons h3 {
+            font-size: 19px;
+            margin-bottom: 14px;
+        }
+        .pros h3 { color: #3f6b28; }
+        .cons h3 { color: #a04e22; }
+        .pros li, .cons li {
+            margin-left: 18px;
+            font-size: 15px;
+            margin-bottom: 8px;
+        }
+        .cta {
+            background: var(--cream);
+            border: 3px solid var(--brown);
+            border-radius: 26px;
+            padding: 42px 32px;
+            margin: 46px 0;
+            text-align: center;
+            box-shadow: 8px 8px 0 var(--rust);
+        }
+        .cta h3 {
+            font-size: 27px;
+            margin-bottom: 10px;
+        }
+        .cta p {
+            color: var(--brown-soft);
+            font-size: 15px;
+            margin-bottom: 24px;
+        }
+        .btn {
+            display: inline-block;
+            font-family: 'Baloo 2', sans-serif;
+            font-weight: 700;
+            font-size: 17px;
+            text-decoration: none;
+            padding: 16px 38px;
+            border-radius: 999px;
+            background: var(--rust);
+            color: var(--cream);
+            border: 3px solid var(--brown);
+            box-shadow: 5px 5px 0 var(--brown);
+            transition: var(--t);
+        }
+        .btn:hover {
+            transform: translate(-2px, -2px);
+            box-shadow: 8px 8px 0 var(--brown);
+        }
+        .related {
+            margin-top: 54px;
+        }
+        .related h2 {
+            font-size: 23px;
+            margin-bottom: 18px;
+        }
+        .related a {
+            display: block;
+            background: #fff;
+            border: 3px solid var(--brown);
+            border-radius: 16px;
+            padding: 16px 22px;
+            margin-bottom: 14px;
+            text-decoration: none;
+            font-family: 'Baloo 2', sans-serif;
+            font-weight: 700;
+            font-size: 16px;
+            color: var(--brown);
+            box-shadow: 5px 5px 0 var(--mustard);
+            transition: var(--t);
+        }
+        .related a:hover { transform: translate(-2px, -2px); box-shadow: 7px 7px 0 var(--rust); color: var(--rust); }
+        footer {
+            background: var(--brown);
+            color: var(--cream);
+            margin-top: 56px;
+            padding: 52px 0 28px;
+        }
+        .foot-grid {
+            display: grid;
+            grid-template-columns: 2fr 1fr 1fr 1fr;
+            gap: 34px;
+            margin-bottom: 34px;
+        }
+        .foot-col h4 {
+            font-family: 'Baloo 2', sans-serif;
+            font-size: 17px;
+            color: var(--mustard);
+            margin-bottom: 16px;
+        }
+        .foot-col p, .foot-col a {
+            color: #E4D3B4;
+            font-size: 14.5px;
+        }
+        .foot-col a {
+            display: block;
+            text-decoration: none;
+            margin-bottom: 9px;
+            transition: var(--t);
+        }
+        .foot-col a:hover { color: var(--mustard); }
+        .copyright {
+            text-align: center;
+            color: #C9B491;
+            font-size: 13px;
+            padding-top: 22px;
+            border-top: 1px solid rgba(247, 233, 203, .18);
+        }
+        @media(max-width:768px) {
+            article h1 {
+                font-size: 31px;
+            }
+            article h2 {
+                font-size: 24px;
+            }
+            .pros-cons {
+                grid-template-columns: 1fr;
+            }
+            .foot-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+            .nav-links {
+                display: none;
+            }
+        }
+        @media(max-width:560px) {
+            .foot-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+<div class="stripe"></div>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo"><span class="sun"></span>Sundial</a>
+        <nav class="nav-links">
+            <a href="../index.html#home">Home</a>
+            <a href="../index.html#reads">Reviews</a>
+            <a href="../index.html#about">About</a>
+            <a href="../index.html#privacy">Privacy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container">
+<article>
+    <span class="chip">Lifestyle</span>
+    <h1>L'Occitane New Zealand: Care Steps, Refills and Gift Sets</h1>
+    <p class="byline"><time datetime="2026-11-14">Published November 14, 2026</time></p>
+
+
+        <p>Most people arrive at the New Zealand store with one product in mind and leave with three. It is easier to shop if you ignore the grid for a minute and think in steps: cleanse, body, face, hands, fragrance. Once you know which step you are replacing, the <strong>refill collection</strong> and the gift pages stop being decoration and become the part of the site that decides what you pay over a year.</p>
+        <h2>Map the Store to Five Steps</h2>
+        <p>The navigation runs on body parts and concerns rather than routines, so the same product surfaces under three headings. Read it as five steps instead: hand care stands alone, body care covers wash and moisturiser, skincare holds the face ranges, and fragrance sits apart. Everything else is a filter on top of that.</p>
+        <p>The filters are where the value hides. The refill collection narrows by collection (Almond or Shea Butter), by product type (refills or body moisturisers) and by texture (cream or milk), with a concern filter for dry skin and, in hair, oily scalp and build-up.</p>
+        <table>
+            <thead><tr><th>Step</th><th>What belongs there</th><th>Refill or set option</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Cleanse</td><td>Shea Cream Hand Wash, Shea Hands & Body Wash, Almond Shower Oil</td><td>A 500 ml hand wash refill; Shea Hands & Body Wash Eco Duo</td></tr>
+            <tr>
+            <td>Body</td><td>Shea Nourish Body Cream, Almond Milk Concentrate</td><td>Shea Nourish Body Cream Eco Duo; Almond Shower Oil Refill Duo</td></tr>
+            <tr>
+            <td>Face</td><td>Immortelle Divine cream, Immortelle Reset serum</td><td>Outside the refill collection; buy the size you finish</td></tr>
+            <tr>
+            <td>Hands</td><td>Shea Butter Hand Cream, hand and lip duo</td><td>Duo sets rather than single refills</td></tr>
+            <tr>
+            <td>Fragrance</td><td>Verbena, Cherry Blossom, lavender-led sets</td><td>Sets, not refills</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=3cbbgl7XHn_b7ICTxPfWRjt7UcRVbMAShT7j5E6_adDFlXh71aKVcwPFCZEu47g7wDfk61cEPUyn2P2DmRgOHJzw9aOXdzrTUe3XauyA_c_c&new=https%3A%2F%2Fnz.loccitane.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop Nz</a>.</p>
+        <h2>What a Refill Actually Saves</h2>
+        <p>The eco-refill page claims an average <strong>85% less plastic</strong> than the original product; the Shea Cream Hand Wash refill states 78% of saved material. Both figures describe packaging weight, not your bank balance. A pouch costs less than a bottle, but the saving per use is modest — the real gain is that you keep the object you already like.</p>
+        <p>So buy the bottle once and treat it as permanent. The Shea Cream Hand Wash refill holds 500 ml of a cream-to-foam cleanser with 5% shea butter, meant to be poured into the bottle you own. If you own nothing yet, start with a duo: the full-size product plus its pouch does the work of two.</p>
+        <h2>Cleansing and Body: Where the Cost Compounds</h2>
+        <p>Wash and moisturiser are the lines you repurchase most, which makes them the only places where a refill habit changes an annual total. Almond suits anyone who wants the shower step to double as fragrance — the <strong>Almond Shower Oil</strong> is what the refill collection is built around. Shea suits anyone shopping because of their skin: the body cream is the thickest texture here.</p>
+        <p>One ordering trick: start with the eco duo for whichever you use fastest and a single refill for the other, so you are never holding two half-used bottles and you learn within one cycle whether the scent is one you will live with.</p>
+        <h2>Face: Buy One Product, Not a Ritual</h2>
+        <p>The refill logic breaks down on the face side, because the refill collection is built around wash and body. <strong>Immortelle Divine</strong> is the anti-ageing cream and the most expensive texture here; Immortelle Reset is the serum underneath. Neither is a place to build a five-step routine out of curiosity: pick one, finish it, then decide.</p>
+        <p>The discipline is the opposite of the body aisle. Buy the smaller size of the expensive line, and never buy a face set to sample a cream — you will pay for a cleanser you did not want and a miniature of the one you did.</p>
+        <h2>Hands and Fragrance: The Cheap Test and the Gift Layer</h2>
+        <p>Before committing serious money, the Shea Butter Hand Cream is the most honest test: 20% shea butter, absorbed quickly, and the product most people here already own. The hand and lip duo does the same job in gift packaging. Fragrance runs the other way — Verbena, Cherry Blossom and the lavender-led sets sell the scent itself, so buy the small set that lets someone wear it for a week.</p>
+        <h2>Which Gift Set Beats Buying Separately</h2>
+        <p>Two pages serve different shoppers. The limited-edition page gathers sets across body, skincare, hand and hair care, from Almond and Shea up to Immortelle Divine and Reset. The body care sets page is narrower: it groups by scent and states that the sets draw on lavender, floral, Almond and Shea.</p>
+        <p>Read the bundle, not the box. The duos show the bundle price beside the stated value of the contents — the Almond Shower Oil Refill Duo also carries a limited-edition gift charm — and a set only beats two singles when both items get used. The stated value is the least interesting number on the page.</p>
+        <p>The rule that keeps gifting from becoming clutter: pick the set holding one product the recipient already finishes, and treat the second item as the bonus. A set built around a hand cream gets used; a set built around a cream for skin they do not have sits until it expires.</p>
+        <ul>
+            <li>Buy the step you are actually out of, not the step that happens to be promoted.</li>
+            <li>For wash and body cream, buy the eco duo once and single refills after that.</li>
+            <li>For face, buy one Immortelle product in the smallest size before considering a second.</li>
+            <li>For gifts, choose by recipient, then by scent, and check the bundle against its stated value.</li>
+            <li>Confirm stock before planning around a refill: eco duos and limited-edition sets sell out.</li>
+        </ul>
+        <blockquote><p>A refill is not a discount, it is a decision to stop rebuying the bottle. Make that decision once, on the two products you actually finish, and the rest of the site gets simple.</p></blockquote>
+        <h2>Before You Check Out</h2>
+        <p>Delivery is domestic only: orders dispatch from within New Zealand, travel by NZ Post, and will not go to an address outside the country. Standard delivery is free past the threshold shown in the cart, and rural addresses can take up to seven business days after dispatch. Stock moves too — eco duos and limited-edition sets were marked out of stock or flagged as limited while the pages were read.</p>
+        <div class="cta">
+            <p><a class="btn" href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=3cbbgl7XHn_b7ICTxPfWRjt7UcRVbMAShT7j5E6_adDFlXh71aKVcwPFCZEu47g7wDfk61cEPUyn2P2DmRgOHJzw9aOXdzrTUe3XauyA_c_c&new=https%3A%2F%2Fnz.loccitane.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop L'Occitane New Zealand</a></p>
+        </div>
+        <p>None of this has to be settled in one visit. Pick the step you are replacing, check whether a refill or duo sits behind it, and let the gift sets wait until you know whose cupboard they go into. Prices, stock and set contents change, so the figure on the product page is the one that counts.</p>
+        <p style="font-size:13px;color:#888;">Nz 的內容與價格以官網即時顯示為準（<a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=3cbbgl7XHn_b7ICTxPfWRjt7UcRVbMAShT7j5E6_adDFlXh71aKVcwPFCZEu47g7wDfk61cEPUyn2P2DmRgOHJzw9aOXdzrTUe3XauyA_c_c&new=https%3A%2F%2Fnz.loccitane.com%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+</article>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="foot-grid">
+            <div class="foot-col">
+                <h4>Sundial Reviews</h4>
+                <p>Warm, honest reviews for home, kitchen, style and beauty, written for readers in Europe and North America.</p>
+            </div>
+            <div class="foot-col">
+                <h4>Categories</h4>
+                <a href="../index.html#cats-sec">Kitchen &amp; Table</a>
+                <a href="../index.html#cats-sec">Home &amp; Living</a>
+                <a href="../index.html#cats-sec">Style</a>
+                <a href="../index.html#cats-sec">Beauty &amp; Tools</a>
+            </div>
+            <div class="foot-col">
+                <h4>Pages</h4>
+                <a href="../index.html#home">Home</a>
+                <a href="../index.html#reads">All Reviews</a>
+                <a href="../index.html#about">About Us</a>
+            </div>
+            <div class="foot-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="copyright">&copy; 2026 Sundial Reviews. All Rights Reserved.</div>
+    </div>
+</footer>
+</body>
+</html>

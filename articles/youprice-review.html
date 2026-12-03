@@ -1,0 +1,469 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Comparer une offre d'énergie: les clauses qui comptent | Sundial Reviews</title>
+    <meta name="description" content="Prix du kWh, abonnement, durée et frais: comment lire une fiche tarifaire, estimer la bonne puissance et éviter les options payées pour rien.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bungee&family=Baloo+2:wght@500;600;700;800&family=Karla:ital,wght@0,400;0,500;0,700;1,400&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        :root {
+            --cream: #F7E9CB;
+            --paper: #FCF5E4;
+            --rust: #C1552E;
+            --mustard: #E2A61C;
+            --teal: #2E7B78;
+            --brown: #432F1F;
+            --brown-soft: #6E5439;
+            --t: all .25s ease;
+        }
+        body {
+            font-family: 'Karla', sans-serif;
+            background: var(--paper);
+            color: var(--brown);
+            line-height: 1.75;
+        }
+        h1, h2 {
+            font-family: 'Bungee', cursive;
+            font-weight: 400;
+            line-height: 1.08;
+            letter-spacing: .5px;
+        }
+        h3, h4 {
+            font-family: 'Baloo 2', sans-serif;
+            font-weight: 700;
+            line-height: 1.2;
+        }
+        .container {
+            max-width: 1060px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+        .stripe {
+            background: repeating-linear-gradient(90deg, var(--rust) 0 22px, var(--mustard) 22px 44px, var(--teal) 44px 66px, var(--brown) 66px 88px);
+            height: 8px;
+        }
+        header {
+            background: var(--cream);
+            border-bottom: 3px solid var(--brown);
+            position: sticky;
+            top: 0;
+            z-index: 99;
+        }
+        .nav-wrap {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            height: 78px;
+        }
+        .logo {
+            font-family: 'Bungee', cursive;
+            font-size: 24px;
+            color: var(--rust);
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        .logo .sun {
+            width: 24px;
+            height: 24px;
+            border-radius: 50%;
+            background: repeating-conic-gradient(var(--mustard) 0deg 20deg, var(--rust) 20deg 40deg);
+            box-shadow: 0 0 0 3px var(--brown);
+        }
+        .nav-links a {
+            font-family: 'Baloo 2', sans-serif;
+            font-weight: 700;
+            font-size: 15px;
+            text-decoration: none;
+            margin-left: 22px;
+            color: var(--brown);
+            padding: 6px 14px;
+            border-radius: 999px;
+            transition: var(--t);
+        }
+        .nav-links a:hover { background: var(--mustard); }
+        article {
+            max-width: 780px;
+            margin: 48px auto 0;
+        }
+        .chip {
+            display: inline-block;
+            background: var(--brown);
+            color: var(--cream);
+            font-family: 'Baloo 2', sans-serif;
+            font-weight: 700;
+            font-size: 12.5px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            padding: 7px 16px;
+            border-radius: 999px;
+            margin-bottom: 20px;
+        }
+        article h1 {
+            font-size: 42px;
+            margin-bottom: 16px;
+        }
+        .byline {
+            font-family: 'Baloo 2', sans-serif;
+            font-weight: 700;
+            font-size: 13px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            color: var(--rust);
+            margin-bottom: 24px;
+        }
+        article p {
+            font-size: 17px;
+            color: var(--brown-soft);
+            margin-bottom: 20px;
+        }
+        article h2 {
+            font-size: 28px;
+            margin: 40px 0 14px;
+            color: var(--brown);
+        }
+        article strong {
+            color: var(--brown);
+        }
+        article a {
+            color: var(--rust-deep);
+            text-decoration: underline;
+            text-decoration-thickness: 2px;
+            text-underline-offset: 3px;
+        }
+        article a:hover {
+            color: var(--rust);
+        }
+        article ul {
+            margin: 0 0 20px 22px;
+        }
+        article li {
+            margin-bottom: 9px;
+            font-size: 16px;
+        }
+        .note {
+            background: var(--cream);
+            border: 3px solid var(--brown);
+            border-radius: 20px;
+            padding: 22px 26px;
+            margin: 28px 0;
+            box-shadow: 5px 5px 0 var(--mustard);
+        }
+        .note h4 {
+            font-size: 17px;
+            margin-bottom: 8px;
+            color: var(--rust);
+        }
+        .note p {
+            margin: 0;
+            font-size: 15.5px;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 26px 0;
+            background: #fff;
+            border: 3px solid var(--brown);
+            border-radius: 16px;
+            overflow: hidden;
+            box-shadow: 6px 6px 0 var(--brown);
+        }
+        th, td {
+            padding: 13px 16px;
+            text-align: left;
+            font-size: 15px;
+        }
+        th {
+            background: var(--mustard);
+            font-family: 'Baloo 2', sans-serif;
+            font-weight: 700;
+            color: var(--brown);
+        }
+        td {
+            border-top: 2px solid var(--cream);
+        }
+        .verdict {
+            background: var(--teal);
+            border: 3px solid var(--brown);
+            border-radius: 26px;
+            padding: 34px;
+            margin: 36px 0;
+            text-align: center;
+            box-shadow: 7px 7px 0 var(--brown);
+        }
+        .verdict h4 {
+            font-family: 'Baloo 2', sans-serif;
+            font-size: 14px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            color: var(--mustard);
+            margin-bottom: 6px;
+        }
+        .verdict .n {
+            font-family: 'Bungee', cursive;
+            font-size: 40px;
+            color: var(--cream);
+        }
+        .verdict p {
+            color: #D7E9E7;
+            margin: 14px 0 0;
+            font-size: 16px;
+        }
+        .pros-cons {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 22px;
+            margin: 36px 0;
+        }
+        .pros, .cons {
+            border: 3px solid var(--brown);
+            border-radius: 22px;
+            padding: 26px;
+            box-shadow: 5px 5px 0 var(--brown);
+        }
+        .pros { background: #E7F0DD; }
+        .cons { background: #FBE6D3; }
+        .pros h3, .cons h3 {
+            font-size: 19px;
+            margin-bottom: 14px;
+        }
+        .pros h3 { color: #3f6b28; }
+        .cons h3 { color: #a04e22; }
+        .pros li, .cons li {
+            margin-left: 18px;
+            font-size: 15px;
+            margin-bottom: 8px;
+        }
+        .cta {
+            background: var(--cream);
+            border: 3px solid var(--brown);
+            border-radius: 26px;
+            padding: 42px 32px;
+            margin: 46px 0;
+            text-align: center;
+            box-shadow: 8px 8px 0 var(--rust);
+        }
+        .cta h3 {
+            font-size: 27px;
+            margin-bottom: 10px;
+        }
+        .cta p {
+            color: var(--brown-soft);
+            font-size: 15px;
+            margin-bottom: 24px;
+        }
+        .btn {
+            display: inline-block;
+            font-family: 'Baloo 2', sans-serif;
+            font-weight: 700;
+            font-size: 17px;
+            text-decoration: none;
+            padding: 16px 38px;
+            border-radius: 999px;
+            background: var(--rust);
+            color: var(--cream);
+            border: 3px solid var(--brown);
+            box-shadow: 5px 5px 0 var(--brown);
+            transition: var(--t);
+        }
+        .btn:hover {
+            transform: translate(-2px, -2px);
+            box-shadow: 8px 8px 0 var(--brown);
+        }
+        .related {
+            margin-top: 54px;
+        }
+        .related h2 {
+            font-size: 23px;
+            margin-bottom: 18px;
+        }
+        .related a {
+            display: block;
+            background: #fff;
+            border: 3px solid var(--brown);
+            border-radius: 16px;
+            padding: 16px 22px;
+            margin-bottom: 14px;
+            text-decoration: none;
+            font-family: 'Baloo 2', sans-serif;
+            font-weight: 700;
+            font-size: 16px;
+            color: var(--brown);
+            box-shadow: 5px 5px 0 var(--mustard);
+            transition: var(--t);
+        }
+        .related a:hover { transform: translate(-2px, -2px); box-shadow: 7px 7px 0 var(--rust); color: var(--rust); }
+        footer {
+            background: var(--brown);
+            color: var(--cream);
+            margin-top: 56px;
+            padding: 52px 0 28px;
+        }
+        .foot-grid {
+            display: grid;
+            grid-template-columns: 2fr 1fr 1fr 1fr;
+            gap: 34px;
+            margin-bottom: 34px;
+        }
+        .foot-col h4 {
+            font-family: 'Baloo 2', sans-serif;
+            font-size: 17px;
+            color: var(--mustard);
+            margin-bottom: 16px;
+        }
+        .foot-col p, .foot-col a {
+            color: #E4D3B4;
+            font-size: 14.5px;
+        }
+        .foot-col a {
+            display: block;
+            text-decoration: none;
+            margin-bottom: 9px;
+            transition: var(--t);
+        }
+        .foot-col a:hover { color: var(--mustard); }
+        .copyright {
+            text-align: center;
+            color: #C9B491;
+            font-size: 13px;
+            padding-top: 22px;
+            border-top: 1px solid rgba(247, 233, 203, .18);
+        }
+        @media(max-width:768px) {
+            article h1 {
+                font-size: 31px;
+            }
+            article h2 {
+                font-size: 24px;
+            }
+            .pros-cons {
+                grid-template-columns: 1fr;
+            }
+            .foot-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+            .nav-links {
+                display: none;
+            }
+        }
+        @media(max-width:560px) {
+            .foot-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+<div class="stripe"></div>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo"><span class="sun"></span>Sundial</a>
+        <nav class="nav-links">
+            <a href="../index.html#home">Home</a>
+            <a href="../index.html#reads">Reviews</a>
+            <a href="../index.html#about">About</a>
+            <a href="../index.html#privacy">Privacy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container">
+<article>
+    <span class="chip">Lifestyle</span>
+    <h1>Comparer une offre d'énergie: les clauses qui comptent</h1>
+    <p class="byline"><time datetime="2026-07-24">Published July 24, 2026</time></p>
+
+
+        <p>Deux offres peuvent afficher le même prix au kilowattheure et ne pas coûter la même chose sur douze mois. La différence se cache dans trois lignes que personne ne lit en premier: l'abonnement, la puissance souscrite et la durée pendant laquelle le prix s'applique. Comparer des offres, ce n'est donc pas comparer des prix, c'est comparer des <strong>contrats</strong>. La fiche tarifaire du fournisseur contient tout, à condition de savoir dans quel ordre la lire.</p>
+        <h2>Comparer des contrats, pas des prix</h2>
+        <p>Un contrat d'énergie se résume à une <strong>part fixe</strong>, une part variable et des conditions de sortie. La part fixe ne dépend pas de votre consommation, la part variable dépend de chaque kilowattheure, et les conditions de sortie décident de ce que coûte un changement d'avis. Une offre peut être moins chère à l'usage et plus chère à quitter. Avant de calculer, vérifiez donc que les trois éléments sont bien présents sur la même page: sans les trois, la comparaison est incomplète.</p>
+        <h2>Le prix du kWh seul ne dit rien</h2>
+        <p>Le prix au kilowattheure est une donnée partielle: il ne s'applique qu'à la consommation, alors qu'une partie de la facture est fixe. Pour comparer, il faut votre consommation annuelle en kilowattheures, la puissance du compteur en kVA et le montant de l'abonnement. Multipliez la consommation par le prix du kWh, ajoutez l'abonnement sur douze mois, et vous obtenez une estimation annuelle comparable. Sans votre consommation réelle, le résultat reste une projection: prenez-la sur une facture récente plutôt que sur une moyenne.</p>
+        <h2>Durée, résiliation et frais</h2>
+        <p>Une offre peut être sans engagement ou prévoir une durée, et le mot engagement ne veut pas dire la même chose selon le contrat. Cherchez la durée, le préavis, les frais éventuels en cas de sortie anticipée et la procédure exacte pour résilier. Vérifiez aussi les frais de mise en service et ce qui se passe si vous déménagez. Ces clauses ne changent pas le prix affiché, mais elles changent le coût réel d'une erreur, et c'est souvent là que se joue la différence entre deux offres proches.</p>
+        <table>
+            <thead><tr><th>Critère</th><th>Où le lire</th><th>Piège fréquent</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Part fixe</td><td>Fiche tarifaire, ligne abonnement</td><td>Comparer des abonnements mensuels avec des annuels</td></tr>
+            <tr>
+            <td>Prix du kWh</td><td>Fiche tarifaire et grille jointe</td><td>Ignorer la date de validité du prix</td></tr>
+            <tr>
+            <td>Puissance souscrite</td><td>Récapitulatif de l'offre et facture précédente</td><td>Souscrire trop haut et payer une part fixe inutile</td></tr>
+            <tr>
+            <td>Options</td><td>Conditions de l'offre, en bas de page</td><td>Options ajoutées par défaut et facturées à part</td></tr>
+            <tr>
+            <td>Durée et sortie</td><td>Conditions générales et fiche</td><td>Confondre absence d'engagement et résiliation immédiate</td></tr>
+            <tr>
+            <td>Frais de mise en service</td><td>Récapitulatif avant validation</td><td>Frais visibles seulement à la dernière étape</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=fa52hZ1fSmZMZ52ePHBIiBbip2Zd3HQdBrTpZzLlWHkAP8R2N09DUpaR3HgIJva_b_aYCiZDo_bYoTvPcQK4joDLc6UqeEVfZnkngULog_c_c&new=https%3A%2F%2Fwww.youprice.fr%2F" target="_blank" rel="sponsored nofollow noopener">Shop Youprice</a>.</p>
+        <h2>Options et services facturés à part</h2>
+        <p>Les options sont la partie la plus difficile à comparer, parce qu'elles ne figurent pas toujours dans le prix affiché. Une option d'heures creuses ne vaut le coup que si votre consommation se déplace vraiment la nuit; un service d'assistance dépannage ne sert à rien si vous en avez déjà un par ailleurs. Listez les options incluses, puis celles qui sont payantes, et demandez-vous pour chacune si vous l'utiliseriez sans y penser. Une option que vous ne savez pas décrire en une phrase est une option à retirer.</p>
+        <h2>Souscription: les pièces à préparer</h2>
+        <p>Une souscription se bloque rarement sur le prix et souvent sur un document manquant. Préparez une facture récente du fournisseur actuel, le numéro de point de livraison figurant sur cette facture, le relevé du compteur au jour du changement et un justificatif d'identité. Si vous emménagez, notez le relevé à l'arrivée et photographiez le compteur: c'est la preuve qui évite de payer la consommation du précédent occupant. Ces éléments ne sont pas là pour la forme: ils déterminent la date de bascule.</p>
+        <ul>
+            <li>Votre consommation annuelle réelle, lue sur une facture récente et non estimée de mémoire.</li>
+            <li>La puissance du compteur en kVA, qui détermine la part fixe.</li>
+            <li>Le prix de l'abonnement et sa périodicité: mensuel ou annuel, cela change le calcul.</li>
+            <li>La durée de validité du prix du kWh et la date à laquelle il peut évoluer.</li>
+            <li>Les frais de mise en service et les éventuels frais de sortie anticipée.</li>
+            <li>Les options incluses et celles facturées en plus, avec leur montant.</li>
+        </ul>
+        <h2>Ce qu'il faut vérifier avant de valider</h2>
+        <p>Avant de valider, relisez le récapitulatif ligne par ligne et comparez-le à la fiche tarifaire que vous avez lue. Les écarts apparaissent presque toujours à cette étape: une option ajoutée, une puissance différente, une date de début qui ne correspond pas au déménagement. Notez aussi le numéro de point de livraison et la date de bascule annoncée, puis conservez la confirmation. Si un élément ne correspond pas, la bonne réaction est de ne pas valider et de demander une correction écrite.</p>
+        <h2>Changer de fournisseur sans coupure</h2>
+        <p>Un changement de fournisseur ne coupe pas l'alimentation: le nouveau contrat prend le relais au point de livraison, et c'est l'ancien fournisseur qui clôture. Ce qui compte est la date de bascule et le relevé pris ce jour-là, car c'est lui qui sépare ce que vous devez à chacun. Demandez la date par écrit, relevez le compteur la veille et le jour même, et vérifiez ensuite que la facture de clôture ne facture pas au-delà de la bascule. Une erreur de relevé se corrige, mais seulement si vous avez la photo.</p>
+        <blockquote><p>Le prix affiché est une promesse sur un kilowattheure; la fiche tarifaire est la promesse sur l'année entière.</p></blockquote>
+        <h2>La méthode en quatre étapes</h2>
+        <p>Rassemblez d'abord vos chiffres: consommation, puissance, fournisseur actuel. Calculez ensuite une estimation annuelle par offre, part fixe comprise. Lisez enfin les conditions de durée, de sortie et d'options, puis comparez les récapitulatifs avant validation. Dans cet ordre, la comparaison porte sur ce que vous paierez réellement, et non sur le chiffre le plus visible de la page. Une offre qui gagne sur les deux premiers points et perd sur le troisième n'est pas une offre moins chère, c'est une offre différente.</p>
+        <div class="cta">
+            <p><a class="btn" href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=fa52hZ1fSmZMZ52ePHBIiBbip2Zd3HQdBrTpZzLlWHkAP8R2N09DUpaR3HgIJva_b_aYCiZDo_bYoTvPcQK4joDLc6UqeEVfZnkngULog_c_c&new=https%3A%2F%2Fwww.youprice.fr%2F" target="_blank" rel="sponsored nofollow noopener">Voir les offres</a></p>
+        </div>
+        <p>Les tarifs et les conditions affichés sont ceux de la fiche du jour de la souscription; les grilles évoluent au cours de l'année et une offre peut être retirée sans préavis.</p>
+        <p style="font-size:13px;color:#888;">Youprice 的內容與價格以官網即時顯示為準（<a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=fa52hZ1fSmZMZ52ePHBIiBbip2Zd3HQdBrTpZzLlWHkAP8R2N09DUpaR3HgIJva_b_aYCiZDo_bYoTvPcQK4joDLc6UqeEVfZnkngULog_c_c&new=https%3A%2F%2Fwww.youprice.fr%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+</article>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="foot-grid">
+            <div class="foot-col">
+                <h4>Sundial Reviews</h4>
+                <p>Warm, honest reviews for home, kitchen, style and beauty, written for readers in Europe and North America.</p>
+            </div>
+            <div class="foot-col">
+                <h4>Categories</h4>
+                <a href="../index.html#cats-sec">Kitchen &amp; Table</a>
+                <a href="../index.html#cats-sec">Home &amp; Living</a>
+                <a href="../index.html#cats-sec">Style</a>
+                <a href="../index.html#cats-sec">Beauty &amp; Tools</a>
+            </div>
+            <div class="foot-col">
+                <h4>Pages</h4>
+                <a href="../index.html#home">Home</a>
+                <a href="../index.html#reads">All Reviews</a>
+                <a href="../index.html#about">About Us</a>
+            </div>
+            <div class="foot-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="copyright">&copy; 2026 Sundial Reviews. All Rights Reserved.</div>
+    </div>
+</footer>
+</body>
+</html>

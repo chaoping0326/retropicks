@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EndNote has no price on its front page. Start here instead | Sundial Reviews</title>
+    <meta name="description" content="EndNote routes individuals, universities and government teams through three different doors, and the home page shows no price. How to pick the right one.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bungee&family=Baloo+2:wght@500;600;700;800&family=Karla:ital,wght@0,400;0,500;0,700;1,400&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        :root {
+            --cream: #F7E9CB;
+            --paper: #FCF5E4;
+            --rust: #C1552E;
+            --mustard: #E2A61C;
+            --teal: #2E7B78;
+            --brown: #432F1F;
+            --brown-soft: #6E5439;
+            --t: all .25s ease;
+        }
+        body {
+            font-family: 'Karla', sans-serif;
+            background: var(--paper);
+            color: var(--brown);
+            line-height: 1.75;
+        }
+        h1, h2 {
+            font-family: 'Bungee', cursive;
+            font-weight: 400;
+            line-height: 1.08;
+            letter-spacing: .5px;
+        }
+        h3, h4 {
+            font-family: 'Baloo 2', sans-serif;
+            font-weight: 700;
+            line-height: 1.2;
+        }
+        .container {
+            max-width: 1060px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+        .stripe {
+            background: repeating-linear-gradient(90deg, var(--rust) 0 22px, var(--mustard) 22px 44px, var(--teal) 44px 66px, var(--brown) 66px 88px);
+            height: 8px;
+        }
+        header {
+            background: var(--cream);
+            border-bottom: 3px solid var(--brown);
+            position: sticky;
+            top: 0;
+            z-index: 99;
+        }
+        .nav-wrap {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            height: 78px;
+        }
+        .logo {
+            font-family: 'Bungee', cursive;
+            font-size: 24px;
+            color: var(--rust);
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        .logo .sun {
+            width: 24px;
+            height: 24px;
+            border-radius: 50%;
+            background: repeating-conic-gradient(var(--mustard) 0deg 20deg, var(--rust) 20deg 40deg);
+            box-shadow: 0 0 0 3px var(--brown);
+        }
+        .nav-links a {
+            font-family: 'Baloo 2', sans-serif;
+            font-weight: 700;
+            font-size: 15px;
+            text-decoration: none;
+            margin-left: 22px;
+            color: var(--brown);
+            padding: 6px 14px;
+            border-radius: 999px;
+            transition: var(--t);
+        }
+        .nav-links a:hover { background: var(--mustard); }
+        article {
+            max-width: 780px;
+            margin: 48px auto 0;
+        }
+        .chip {
+            display: inline-block;
+            background: var(--brown);
+            color: var(--cream);
+            font-family: 'Baloo 2', sans-serif;
+            font-weight: 700;
+            font-size: 12.5px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            padding: 7px 16px;
+            border-radius: 999px;
+            margin-bottom: 20px;
+        }
+        article h1 {
+            font-size: 42px;
+            margin-bottom: 16px;
+        }
+        .byline {
+            font-family: 'Baloo 2', sans-serif;
+            font-weight: 700;
+            font-size: 13px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            color: var(--rust);
+            margin-bottom: 24px;
+        }
+        article p {
+            font-size: 17px;
+            color: var(--brown-soft);
+            margin-bottom: 20px;
+        }
+        article h2 {
+            font-size: 28px;
+            margin: 40px 0 14px;
+            color: var(--brown);
+        }
+        article strong {
+            color: var(--brown);
+        }
+        article a {
+            color: var(--rust-deep);
+            text-decoration: underline;
+            text-decoration-thickness: 2px;
+            text-underline-offset: 3px;
+        }
+        article a:hover {
+            color: var(--rust);
+        }
+        article ul {
+            margin: 0 0 20px 22px;
+        }
+        article li {
+            margin-bottom: 9px;
+            font-size: 16px;
+        }
+        .note {
+            background: var(--cream);
+            border: 3px solid var(--brown);
+            border-radius: 20px;
+            padding: 22px 26px;
+            margin: 28px 0;
+            box-shadow: 5px 5px 0 var(--mustard);
+        }
+        .note h4 {
+            font-size: 17px;
+            margin-bottom: 8px;
+            color: var(--rust);
+        }
+        .note p {
+            margin: 0;
+            font-size: 15.5px;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 26px 0;
+            background: #fff;
+            border: 3px solid var(--brown);
+            border-radius: 16px;
+            overflow: hidden;
+            box-shadow: 6px 6px 0 var(--brown);
+        }
+        th, td {
+            padding: 13px 16px;
+            text-align: left;
+            font-size: 15px;
+        }
+        th {
+            background: var(--mustard);
+            font-family: 'Baloo 2', sans-serif;
+            font-weight: 700;
+            color: var(--brown);
+        }
+        td {
+            border-top: 2px solid var(--cream);
+        }
+        .verdict {
+            background: var(--teal);
+            border: 3px solid var(--brown);
+            border-radius: 26px;
+            padding: 34px;
+            margin: 36px 0;
+            text-align: center;
+            box-shadow: 7px 7px 0 var(--brown);
+        }
+        .verdict h4 {
+            font-family: 'Baloo 2', sans-serif;
+            font-size: 14px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            color: var(--mustard);
+            margin-bottom: 6px;
+        }
+        .verdict .n {
+            font-family: 'Bungee', cursive;
+            font-size: 40px;
+            color: var(--cream);
+        }
+        .verdict p {
+            color: #D7E9E7;
+            margin: 14px 0 0;
+            font-size: 16px;
+        }
+        .pros-cons {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 22px;
+            margin: 36px 0;
+        }
+        .pros, .cons {
+            border: 3px solid var(--brown);
+            border-radius: 22px;
+            padding: 26px;
+            box-shadow: 5px 5px 0 var(--brown);
+        }
+        .pros { background: #E7F0DD; }
+        .cons { background: #FBE6D3; }
+        .pros h3, .cons h3 {
+            font-size: 19px;
+            margin-bottom: 14px;
+        }
+        .pros h3 { color: #3f6b28; }
+        .cons h3 { color: #a04e22; }
+        .pros li, .cons li {
+            margin-left: 18px;
+            font-size: 15px;
+            margin-bottom: 8px;
+        }
+        .cta {
+            background: var(--cream);
+            border: 3px solid var(--brown);
+            border-radius: 26px;
+            padding: 42px 32px;
+            margin: 46px 0;
+            text-align: center;
+            box-shadow: 8px 8px 0 var(--rust);
+        }
+        .cta h3 {
+            font-size: 27px;
+            margin-bottom: 10px;
+        }
+        .cta p {
+            color: var(--brown-soft);
+            font-size: 15px;
+            margin-bottom: 24px;
+        }
+        .btn {
+            display: inline-block;
+            font-family: 'Baloo 2', sans-serif;
+            font-weight: 700;
+            font-size: 17px;
+            text-decoration: none;
+            padding: 16px 38px;
+            border-radius: 999px;
+            background: var(--rust);
+            color: var(--cream);
+            border: 3px solid var(--brown);
+            box-shadow: 5px 5px 0 var(--brown);
+            transition: var(--t);
+        }
+        .btn:hover {
+            transform: translate(-2px, -2px);
+            box-shadow: 8px 8px 0 var(--brown);
+        }
+        .related {
+            margin-top: 54px;
+        }
+        .related h2 {
+            font-size: 23px;
+            margin-bottom: 18px;
+        }
+        .related a {
+            display: block;
+            background: #fff;
+            border: 3px solid var(--brown);
+            border-radius: 16px;
+            padding: 16px 22px;
+            margin-bottom: 14px;
+            text-decoration: none;
+            font-family: 'Baloo 2', sans-serif;
+            font-weight: 700;
+            font-size: 16px;
+            color: var(--brown);
+            box-shadow: 5px 5px 0 var(--mustard);
+            transition: var(--t);
+        }
+        .related a:hover { transform: translate(-2px, -2px); box-shadow: 7px 7px 0 var(--rust); color: var(--rust); }
+        footer {
+            background: var(--brown);
+            color: var(--cream);
+            margin-top: 56px;
+            padding: 52px 0 28px;
+        }
+        .foot-grid {
+            display: grid;
+            grid-template-columns: 2fr 1fr 1fr 1fr;
+            gap: 34px;
+            margin-bottom: 34px;
+        }
+        .foot-col h4 {
+            font-family: 'Baloo 2', sans-serif;
+            font-size: 17px;
+            color: var(--mustard);
+            margin-bottom: 16px;
+        }
+        .foot-col p, .foot-col a {
+            color: #E4D3B4;
+            font-size: 14.5px;
+        }
+        .foot-col a {
+            display: block;
+            text-decoration: none;
+            margin-bottom: 9px;
+            transition: var(--t);
+        }
+        .foot-col a:hover { color: var(--mustard); }
+        .copyright {
+            text-align: center;
+            color: #C9B491;
+            font-size: 13px;
+            padding-top: 22px;
+            border-top: 1px solid rgba(247, 233, 203, .18);
+        }
+        @media(max-width:768px) {
+            article h1 {
+                font-size: 31px;
+            }
+            article h2 {
+                font-size: 24px;
+            }
+            .pros-cons {
+                grid-template-columns: 1fr;
+            }
+            .foot-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+            .nav-links {
+                display: none;
+            }
+        }
+        @media(max-width:560px) {
+            .foot-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+<div class="stripe"></div>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo"><span class="sun"></span>Sundial</a>
+        <nav class="nav-links">
+            <a href="../index.html#home">Home</a>
+            <a href="../index.html#reads">Reviews</a>
+            <a href="../index.html#about">About</a>
+            <a href="../index.html#privacy">Privacy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container">
+<article>
+    <span class="chip">Software</span>
+    <h1>EndNote has no price on its front page. Start here instead</h1>
+    <p class="byline"><time datetime="2026-10-16">Published October 16, 2026</time></p>
+
+
+        <p>There is no price anywhere on the EndNote front page. Not a subscription figure, not a licence band, not a "from" line. For a product that sells to one researcher and to an entire university library from the same website, that omission is not laziness. It is the first thing the site tells you about how the purchase works, and it is worth reading before you click anything.</p>
+        <h2>What a missing price actually signals</h2>
+        <p>The page opens onto three doors: Individuals, Universities & Libraries, and Organizations & Government. Those are not marketing segments, they are three different buying processes wearing the same logo. One of them ends in a shopping cart somewhere further into the site. The other two tend to end in a quote, a seat count and a purchase order. When a vendor puts no number on the front page, it usually means the number depends on who is asking, and the honest way to find it is to ask.</p>
+        <p>So the useful question is not "how much does EndNote cost" but "which of these three doors am I standing in front of". Getting that wrong wastes a fortnight: an individual who emails sales for a quote waits for a reply that assumes a department purchase, and a department that tries to buy one seat at a time creates an administrative mess for its own finance team.</p>
+        <h2>The three doors, and who should walk through which</h2>
+        <table>
+            <thead><tr><th>Door</th><th>Who it fits</th><th>First move</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Individuals</td><td>One researcher, a doctoral student, a freelancer writing for clients.</td><td>Read the feature set, then look for the single-user route rather than a quote.</td></tr>
+            <tr>
+            <td>Universities & Libraries</td><td>Departments, library consortia, teaching faculty who set tools for students.</td><td>Write to the sales mailbox on the page before you compare products.</td></tr>
+            <tr>
+            <td>Organizations & Government</td><td>Non-academic research teams, policy units, labs with procurement and security review.</td><td>Same mailbox, different checklist: seats, term, data handling, support.</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=918axk_bxEHblYB0XJqNLOf2HEpIzGvK_aLVRFXmJSJinLjS_bzUTKKJvzrg6_b2d4EXk16UEIH_bpGDPSgbkNm4hUumtjH9Tk_alop5VvSg_c_c&new=https%3A%2F%2Fendnote.com" target="_blank" rel="sponsored nofollow noopener">Shop Endnote</a>.</p>
+        <h2>What the page says the product is for</h2>
+        <p>The one sentence of positioning on the page is aimed squarely at institutions: EndNote enables academic institutions and libraries to provide students and faculty with a reference management solution that supports their research endeavors. That is a library-facing sentence, which explains why the homepage leads with segments rather than prices. If you are an individual, you are welcome, but you are not the audience the front page was written for, and you should expect to do a little more navigation.</p>
+        <h2>The three questions to settle before you email anyone</h2>
+        <ul>
+            <li>How many seats, and who administers them. A licence that nobody owns becomes nobody's problem in year two.</li>
+            <li>Which citation styles your people actually submit to. Citation Styles is a headline feature, and the test is your own target journals, not a count.</li>
+            <li>Who needs Cloud Sync and who works offline. Remote staff and shared lab machines make very different demands.</li>
+        </ul>
+        <h2>Six features, four questions</h2>
+        <p>The feature list reads like a spec sheet, but it collapses neatly into four questions you can ask on a call. One-Click Capture answers "how do sources get in". Smart Organization answers "how do I find one again at 3,000 references". Citation Styles and Seamless Integration answer "will it write the paper in the tool I already use". Team Collaboration and Cloud Sync answer "what happens when two people edit the same library". Everything else is detail underneath those four.</p>
+        <p>That mapping is also the cheapest evaluation you can run. Twenty references harvested by whichever capture route the page advertises, one draft manuscript, one co-author. If those three survive a week, the feature list is irrelevant. If capture drops half your sources, no amount of organisation will rescue the library.</p>
+        <h2>What "Fusion is here" is telling you</h2>
+        <p>The first line of the page is an announcement: EndNote Fusion is here. Vendors put the thing they most want you to look at at the top, and in a category where institutions buy in multi-year cycles, a new release at the top of the site is a signal about timing. If you are buying for a department, ask explicitly whether the release is included in the plan you are being quoted and what the upgrade path looks like. If you are buying for yourself, it is the moment to check that the version you are trialling is the current one.</p>
+        <h2>The institutional procurement trap</h2>
+        <p>Because there is no list price, the quote is the product. That means the numbers you compare are seat count, contract length, support terms and whether the price is per seat or per institution. Two quotes that look identical in total can differ entirely in what happens when a student graduates, a postdoc leaves, or a new department joins halfway through the year. Ask about departures before you ask about discounts, because the answer to the first question is the one that shows up in the second and third year of the contract.</p>
+        <p>The mailbox published on the page is a sales address at clarivate.com, which is the right destination for both institutional doors. For a single user it is the wrong first stop: it puts you in a queue behind procurement requests, and the reply will be written for a purchasing officer rather than for you.</p>
+        <blockquote><p>A reference manager is judged on the day the bibliography has to be right, not on the day the trial starts.</p></blockquote>
+        <h2>The order of operations</h2>
+        <p>Decide which door you are in. Write down the four questions. Test capture, organisation, writing and sharing on material you already care about. Then ask for a price, with your seat count and your term already in hand. Approached that way, the absence of a price on the front page stops being an annoyance and becomes an accurate warning: this is a product you configure, not one you add to a cart.</p>
+        <div class="cta">
+            <p><a class="btn" href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=918axk_bxEHblYB0XJqNLOf2HEpIzGvK_aLVRFXmJSJinLjS_bzUTKKJvzrg6_b2d4EXk16UEIH_bpGDPSgbkNm4hUumtjH9Tk_alop5VvSg_c_c&new=https%3A%2F%2Fendnote.com" target="_blank" rel="sponsored nofollow noopener">Explore EndNote</a></p>
+        </div>
+        <p>One page, three doors, six features and no number. The number exists, it is simply a function of the door, the seats and the term. Walk in through the right one and the rest of the conversation is short.</p>
+        <p style="font-size:13px;color:#888;">Endnote 的內容與價格以官網即時顯示為準（<a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=918axk_bxEHblYB0XJqNLOf2HEpIzGvK_aLVRFXmJSJinLjS_bzUTKKJvzrg6_b2d4EXk16UEIH_bpGDPSgbkNm4hUumtjH9Tk_alop5VvSg_c_c&new=https%3A%2F%2Fendnote.com" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+</article>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="foot-grid">
+            <div class="foot-col">
+                <h4>Sundial Reviews</h4>
+                <p>Warm, honest reviews for home, kitchen, style and beauty, written for readers in Europe and North America.</p>
+            </div>
+            <div class="foot-col">
+                <h4>Categories</h4>
+                <a href="../index.html#cats-sec">Kitchen &amp; Table</a>
+                <a href="../index.html#cats-sec">Home &amp; Living</a>
+                <a href="../index.html#cats-sec">Style</a>
+                <a href="../index.html#cats-sec">Beauty &amp; Tools</a>
+            </div>
+            <div class="foot-col">
+                <h4>Pages</h4>
+                <a href="../index.html#home">Home</a>
+                <a href="../index.html#reads">All Reviews</a>
+                <a href="../index.html#about">About Us</a>
+            </div>
+            <div class="foot-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="copyright">&copy; 2026 Sundial Reviews. All Rights Reserved.</div>
+    </div>
+</footer>
+</body>
+</html>

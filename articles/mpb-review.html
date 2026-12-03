@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MPB: buy, sell or trade is three different decisions | Sundial Reviews</title>
+    <meta name="description" content="The page offers three routes into the same catalogue: buy a listed item, sell your own, or trade it against a purchase. Choosing the right one is the saving.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bungee&family=Baloo+2:wght@500;600;700;800&family=Karla:ital,wght@0,400;0,500;0,700;1,400&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        :root {
+            --cream: #F7E9CB;
+            --paper: #FCF5E4;
+            --rust: #C1552E;
+            --mustard: #E2A61C;
+            --teal: #2E7B78;
+            --brown: #432F1F;
+            --brown-soft: #6E5439;
+            --t: all .25s ease;
+        }
+        body {
+            font-family: 'Karla', sans-serif;
+            background: var(--paper);
+            color: var(--brown);
+            line-height: 1.75;
+        }
+        h1, h2 {
+            font-family: 'Bungee', cursive;
+            font-weight: 400;
+            line-height: 1.08;
+            letter-spacing: .5px;
+        }
+        h3, h4 {
+            font-family: 'Baloo 2', sans-serif;
+            font-weight: 700;
+            line-height: 1.2;
+        }
+        .container {
+            max-width: 1060px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+        .stripe {
+            background: repeating-linear-gradient(90deg, var(--rust) 0 22px, var(--mustard) 22px 44px, var(--teal) 44px 66px, var(--brown) 66px 88px);
+            height: 8px;
+        }
+        header {
+            background: var(--cream);
+            border-bottom: 3px solid var(--brown);
+            position: sticky;
+            top: 0;
+            z-index: 99;
+        }
+        .nav-wrap {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            height: 78px;
+        }
+        .logo {
+            font-family: 'Bungee', cursive;
+            font-size: 24px;
+            color: var(--rust);
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        .logo .sun {
+            width: 24px;
+            height: 24px;
+            border-radius: 50%;
+            background: repeating-conic-gradient(var(--mustard) 0deg 20deg, var(--rust) 20deg 40deg);
+            box-shadow: 0 0 0 3px var(--brown);
+        }
+        .nav-links a {
+            font-family: 'Baloo 2', sans-serif;
+            font-weight: 700;
+            font-size: 15px;
+            text-decoration: none;
+            margin-left: 22px;
+            color: var(--brown);
+            padding: 6px 14px;
+            border-radius: 999px;
+            transition: var(--t);
+        }
+        .nav-links a:hover { background: var(--mustard); }
+        article {
+            max-width: 780px;
+            margin: 48px auto 0;
+        }
+        .chip {
+            display: inline-block;
+            background: var(--brown);
+            color: var(--cream);
+            font-family: 'Baloo 2', sans-serif;
+            font-weight: 700;
+            font-size: 12.5px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            padding: 7px 16px;
+            border-radius: 999px;
+            margin-bottom: 20px;
+        }
+        article h1 {
+            font-size: 42px;
+            margin-bottom: 16px;
+        }
+        .byline {
+            font-family: 'Baloo 2', sans-serif;
+            font-weight: 700;
+            font-size: 13px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            color: var(--rust);
+            margin-bottom: 24px;
+        }
+        article p {
+            font-size: 17px;
+            color: var(--brown-soft);
+            margin-bottom: 20px;
+        }
+        article h2 {
+            font-size: 28px;
+            margin: 40px 0 14px;
+            color: var(--brown);
+        }
+        article strong {
+            color: var(--brown);
+        }
+        article a {
+            color: var(--rust-deep);
+            text-decoration: underline;
+            text-decoration-thickness: 2px;
+            text-underline-offset: 3px;
+        }
+        article a:hover {
+            color: var(--rust);
+        }
+        article ul {
+            margin: 0 0 20px 22px;
+        }
+        article li {
+            margin-bottom: 9px;
+            font-size: 16px;
+        }
+        .note {
+            background: var(--cream);
+            border: 3px solid var(--brown);
+            border-radius: 20px;
+            padding: 22px 26px;
+            margin: 28px 0;
+            box-shadow: 5px 5px 0 var(--mustard);
+        }
+        .note h4 {
+            font-size: 17px;
+            margin-bottom: 8px;
+            color: var(--rust);
+        }
+        .note p {
+            margin: 0;
+            font-size: 15.5px;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 26px 0;
+            background: #fff;
+            border: 3px solid var(--brown);
+            border-radius: 16px;
+            overflow: hidden;
+            box-shadow: 6px 6px 0 var(--brown);
+        }
+        th, td {
+            padding: 13px 16px;
+            text-align: left;
+            font-size: 15px;
+        }
+        th {
+            background: var(--mustard);
+            font-family: 'Baloo 2', sans-serif;
+            font-weight: 700;
+            color: var(--brown);
+        }
+        td {
+            border-top: 2px solid var(--cream);
+        }
+        .verdict {
+            background: var(--teal);
+            border: 3px solid var(--brown);
+            border-radius: 26px;
+            padding: 34px;
+            margin: 36px 0;
+            text-align: center;
+            box-shadow: 7px 7px 0 var(--brown);
+        }
+        .verdict h4 {
+            font-family: 'Baloo 2', sans-serif;
+            font-size: 14px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            color: var(--mustard);
+            margin-bottom: 6px;
+        }
+        .verdict .n {
+            font-family: 'Bungee', cursive;
+            font-size: 40px;
+            color: var(--cream);
+        }
+        .verdict p {
+            color: #D7E9E7;
+            margin: 14px 0 0;
+            font-size: 16px;
+        }
+        .pros-cons {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 22px;
+            margin: 36px 0;
+        }
+        .pros, .cons {
+            border: 3px solid var(--brown);
+            border-radius: 22px;
+            padding: 26px;
+            box-shadow: 5px 5px 0 var(--brown);
+        }
+        .pros { background: #E7F0DD; }
+        .cons { background: #FBE6D3; }
+        .pros h3, .cons h3 {
+            font-size: 19px;
+            margin-bottom: 14px;
+        }
+        .pros h3 { color: #3f6b28; }
+        .cons h3 { color: #a04e22; }
+        .pros li, .cons li {
+            margin-left: 18px;
+            font-size: 15px;
+            margin-bottom: 8px;
+        }
+        .cta {
+            background: var(--cream);
+            border: 3px solid var(--brown);
+            border-radius: 26px;
+            padding: 42px 32px;
+            margin: 46px 0;
+            text-align: center;
+            box-shadow: 8px 8px 0 var(--rust);
+        }
+        .cta h3 {
+            font-size: 27px;
+            margin-bottom: 10px;
+        }
+        .cta p {
+            color: var(--brown-soft);
+            font-size: 15px;
+            margin-bottom: 24px;
+        }
+        .btn {
+            display: inline-block;
+            font-family: 'Baloo 2', sans-serif;
+            font-weight: 700;
+            font-size: 17px;
+            text-decoration: none;
+            padding: 16px 38px;
+            border-radius: 999px;
+            background: var(--rust);
+            color: var(--cream);
+            border: 3px solid var(--brown);
+            box-shadow: 5px 5px 0 var(--brown);
+            transition: var(--t);
+        }
+        .btn:hover {
+            transform: translate(-2px, -2px);
+            box-shadow: 8px 8px 0 var(--brown);
+        }
+        .related {
+            margin-top: 54px;
+        }
+        .related h2 {
+            font-size: 23px;
+            margin-bottom: 18px;
+        }
+        .related a {
+            display: block;
+            background: #fff;
+            border: 3px solid var(--brown);
+            border-radius: 16px;
+            padding: 16px 22px;
+            margin-bottom: 14px;
+            text-decoration: none;
+            font-family: 'Baloo 2', sans-serif;
+            font-weight: 700;
+            font-size: 16px;
+            color: var(--brown);
+            box-shadow: 5px 5px 0 var(--mustard);
+            transition: var(--t);
+        }
+        .related a:hover { transform: translate(-2px, -2px); box-shadow: 7px 7px 0 var(--rust); color: var(--rust); }
+        footer {
+            background: var(--brown);
+            color: var(--cream);
+            margin-top: 56px;
+            padding: 52px 0 28px;
+        }
+        .foot-grid {
+            display: grid;
+            grid-template-columns: 2fr 1fr 1fr 1fr;
+            gap: 34px;
+            margin-bottom: 34px;
+        }
+        .foot-col h4 {
+            font-family: 'Baloo 2', sans-serif;
+            font-size: 17px;
+            color: var(--mustard);
+            margin-bottom: 16px;
+        }
+        .foot-col p, .foot-col a {
+            color: #E4D3B4;
+            font-size: 14.5px;
+        }
+        .foot-col a {
+            display: block;
+            text-decoration: none;
+            margin-bottom: 9px;
+            transition: var(--t);
+        }
+        .foot-col a:hover { color: var(--mustard); }
+        .copyright {
+            text-align: center;
+            color: #C9B491;
+            font-size: 13px;
+            padding-top: 22px;
+            border-top: 1px solid rgba(247, 233, 203, .18);
+        }
+        @media(max-width:768px) {
+            article h1 {
+                font-size: 31px;
+            }
+            article h2 {
+                font-size: 24px;
+            }
+            .pros-cons {
+                grid-template-columns: 1fr;
+            }
+            .foot-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+            .nav-links {
+                display: none;
+            }
+        }
+        @media(max-width:560px) {
+            .foot-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+<div class="stripe"></div>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo"><span class="sun"></span>Sundial</a>
+        <nav class="nav-links">
+            <a href="../index.html#home">Home</a>
+            <a href="../index.html#reads">Reviews</a>
+            <a href="../index.html#about">About</a>
+            <a href="../index.html#privacy">Privacy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container">
+<article>
+    <span class="chip">Lifestyle</span>
+    <h1>MPB: buy, sell or trade is three different decisions</h1>
+    <p class="byline"><time datetime="2026-09-16">Published September 16, 2026</time></p>
+
+
+        <p>Most shops ask you one question: what do you want to buy. MPB asks three, and it puts them in its own title — buy, sell or trade. That changes the arithmetic of every visit. A listed item carries a price of its own, and the page shows a spread rather than a single figure: the items on it currently run from around $61 up to $1,239, with plenty in the low hundreds. Wide spreads on a marketplace are usually a sign that the number is attached to the individual listing rather than to a category, which means the only useful comparison is between two specific listings, not between two categories.</p>
+        <h2>Read the page as an inventory, not a catalogue</h2>
+        <p>The homepage is organised by recency. Just added is the first block, described as the hottest items to hit the platform, and it is the block that tells you how fast stock moves. If you are waiting for a particular item, that block is where you should look first, because a marketplace like this gets one of a thing, not a shelf of it. The habit worth building is a two-minute check of Just added before you search, since the listing you want may already be there at a better price than the one you were about to settle for.</p>
+        <h2>Buying: compare two listings, not two prices</h2>
+        <p>A spread from $61 to $1,239 on one page is not a range you can shop in. It is the shape of a catalogue in which a small accessory and a serious body sit side by side. Before you compare, reduce the comparison to the same thing: same model, same included parts, same condition description in the listing. The listings themselves carry what you need; the homepage does not. Sorting by price without opening the listings is the fastest way to conclude that a marketplace is expensive when it is only varied. The same logic applies to the accessories that come with an item: a body sold with a battery and a charger is not competing with a body sold alone, even when the two prices look close.</p>
+        <h2>Selling: the alternative to a part-exchange</h2>
+        <p>The sell route exists for people who have something to move, and it is the route that gets skipped because it involves a second process. Read it before you browse, not after. If you are buying and you own something comparable, the question is not what your item is worth on its own but what the gap between the two is. That gap is the real price of the upgrade. Buyers who check the sell route first regularly discover that the item they were about to buy is affordable because their old one covers most of it.</p>
+        <h2>Trading: one transaction instead of two</h2>
+        <p>A trade collapses two processes into one: you hand over an item and take another. The page offers it as a third route alongside buying and selling, and the argument for it is administrative rather than financial. You do not list, you do not wait for a buyer, and you do not ship twice. The argument against it is that you accept whatever the trade values your item at rather than testing the open market. On a $159 item that difference is noise; on a $984 one it is the whole decision, and it is worth pricing your own item separately before you accept a trade.</p>
+        <table>
+            <thead><tr><th>Route</th><th>What the page shows</th><th>What to check before choosing it</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Buy</td><td>Listings priced individually, from about $61 to $1,239</td><td>Open the listing: the price belongs to one item, not to a category</td></tr>
+            <tr>
+            <td>Sell</td><td>The second half of the buy, sell or trade promise</td><td>Get your own item valued before you pick the upgrade</td></tr>
+            <tr>
+            <td>Trade</td><td>A single transaction that replaces a purchase and a sale</td><td>Compare the trade value against what selling separately would net</td></tr>
+            <tr>
+            <td>Just added</td><td>The newest listings on the platform</td><td>Check it before searching; stock arrives one item at a time</td></tr>
+            <tr>
+            <td>Stories</td><td>News and reviews, separate from the catalogue</td><td>Read for background, never as a price signal</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=5c17e6DJ1w33JBTlpnxz7CPNaio7i4cDUCGjBkbiH6SmZBCi3akjoB6fXXYcLtjTuMPLLEPfPwkMD8TdSWQnhNvPIgVubntS9falYg_c_c&new=https%3A%2F%2Fmpb.com" target="_blank" rel="sponsored nofollow noopener">Shop Mpb</a>.</p>
+        <h2>The magazine is not the market</h2>
+        <p>Latest stories and the newsletter line that promises news and reviews are editorial, and they sit on the same page as the listings without being part of them. That is useful if you treat them as context — what is worth owning, what a model is for — and misleading if you let them set your budget. A review cannot tell you what a specific listing costs, and the listing cannot tell you whether the model suits you. Both halves are on the page because you need both, in that order: decide the model from the editorial, then price it from the listing. The newsletter is the same transaction — it keeps you informed about what is arriving, which matters on a platform where waiting a week for the right listing is often cheaper than buying the wrong one today.</p>
+        <h2>Six steps before you commit</h2>
+        <ul>
+            <li>Decide which of the three routes you are on: buy, sell or trade.</li>
+            <li>Check Just added before you search, because stock is one item deep.</li>
+            <li>Open the individual listing rather than trusting the price range on the homepage.</li>
+            <li>Match like with like: same model, same included parts, same stated condition.</li>
+            <li>Value your own item before accepting a trade figure on anything expensive.</li>
+            <li>Read the listed price and the included accessories together, since both move the total.</li>
+        </ul>
+        <blockquote><p>On a marketplace, the price is a property of the listing. Treat the homepage range as a map of the catalogue, not as a quote.</p></blockquote>
+        <h2>The sequence that saves the most</h2>
+        <p>Start with the route rather than the product. If you have gear to move, look at sell and trade first, because the figure you get changes what you can afford. Then check Just added, then open listings one at a time until you find the item that matches your model, your parts and your condition tolerance. Only then compare prices, and only between listings that describe the same thing. Done in that order, the three-way choice at the top of the page stops being marketing and becomes the thing that decides the number at the bottom.</p>
+        <div class="cta">
+            <p><a class="btn" href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=5c17e6DJ1w33JBTlpnxz7CPNaio7i4cDUCGjBkbiH6SmZBCi3akjoB6fXXYcLtjTuMPLLEPfPwkMD8TdSWQnhNvPIgVubntS9falYg_c_c&new=https%3A%2F%2Fmpb.com" target="_blank" rel="sponsored nofollow noopener">Shop MPB</a></p>
+        </div>
+        <p>Listings, prices and trade values change as items move through the platform; the figures shown on the individual listing at the time you order are the ones that apply.</p>
+        <p style="font-size:13px;color:#888;">Mpb 的內容與價格以官網即時顯示為準（<a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=5c17e6DJ1w33JBTlpnxz7CPNaio7i4cDUCGjBkbiH6SmZBCi3akjoB6fXXYcLtjTuMPLLEPfPwkMD8TdSWQnhNvPIgVubntS9falYg_c_c&new=https%3A%2F%2Fmpb.com" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+</article>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="foot-grid">
+            <div class="foot-col">
+                <h4>Sundial Reviews</h4>
+                <p>Warm, honest reviews for home, kitchen, style and beauty, written for readers in Europe and North America.</p>
+            </div>
+            <div class="foot-col">
+                <h4>Categories</h4>
+                <a href="../index.html#cats-sec">Kitchen &amp; Table</a>
+                <a href="../index.html#cats-sec">Home &amp; Living</a>
+                <a href="../index.html#cats-sec">Style</a>
+                <a href="../index.html#cats-sec">Beauty &amp; Tools</a>
+            </div>
+            <div class="foot-col">
+                <h4>Pages</h4>
+                <a href="../index.html#home">Home</a>
+                <a href="../index.html#reads">All Reviews</a>
+                <a href="../index.html#about">About Us</a>
+            </div>
+            <div class="foot-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="copyright">&copy; 2026 Sundial Reviews. All Rights Reserved.</div>
+    </div>
+</footer>
+</body>
+</html>

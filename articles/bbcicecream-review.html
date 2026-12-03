@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BBC ICECREAM US: Sizing the Pokémon Drop, Piece by Piece | Sundial Reviews</title>
+    <meta name="description" content="A $70 tee and a $190 hoodie in one drop are cut for different bodies. How to read the cut, the collab and the $200 shipping line before you size anything.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bungee&family=Baloo+2:wght@500;600;700;800&family=Karla:ital,wght@0,400;0,500;0,700;1,400&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        :root {
+            --cream: #F7E9CB;
+            --paper: #FCF5E4;
+            --rust: #C1552E;
+            --mustard: #E2A61C;
+            --teal: #2E7B78;
+            --brown: #432F1F;
+            --brown-soft: #6E5439;
+            --t: all .25s ease;
+        }
+        body {
+            font-family: 'Karla', sans-serif;
+            background: var(--paper);
+            color: var(--brown);
+            line-height: 1.75;
+        }
+        h1, h2 {
+            font-family: 'Bungee', cursive;
+            font-weight: 400;
+            line-height: 1.08;
+            letter-spacing: .5px;
+        }
+        h3, h4 {
+            font-family: 'Baloo 2', sans-serif;
+            font-weight: 700;
+            line-height: 1.2;
+        }
+        .container {
+            max-width: 1060px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+        .stripe {
+            background: repeating-linear-gradient(90deg, var(--rust) 0 22px, var(--mustard) 22px 44px, var(--teal) 44px 66px, var(--brown) 66px 88px);
+            height: 8px;
+        }
+        header {
+            background: var(--cream);
+            border-bottom: 3px solid var(--brown);
+            position: sticky;
+            top: 0;
+            z-index: 99;
+        }
+        .nav-wrap {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            height: 78px;
+        }
+        .logo {
+            font-family: 'Bungee', cursive;
+            font-size: 24px;
+            color: var(--rust);
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        .logo .sun {
+            width: 24px;
+            height: 24px;
+            border-radius: 50%;
+            background: repeating-conic-gradient(var(--mustard) 0deg 20deg, var(--rust) 20deg 40deg);
+            box-shadow: 0 0 0 3px var(--brown);
+        }
+        .nav-links a {
+            font-family: 'Baloo 2', sans-serif;
+            font-weight: 700;
+            font-size: 15px;
+            text-decoration: none;
+            margin-left: 22px;
+            color: var(--brown);
+            padding: 6px 14px;
+            border-radius: 999px;
+            transition: var(--t);
+        }
+        .nav-links a:hover { background: var(--mustard); }
+        article {
+            max-width: 780px;
+            margin: 48px auto 0;
+        }
+        .chip {
+            display: inline-block;
+            background: var(--brown);
+            color: var(--cream);
+            font-family: 'Baloo 2', sans-serif;
+            font-weight: 700;
+            font-size: 12.5px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            padding: 7px 16px;
+            border-radius: 999px;
+            margin-bottom: 20px;
+        }
+        article h1 {
+            font-size: 42px;
+            margin-bottom: 16px;
+        }
+        .byline {
+            font-family: 'Baloo 2', sans-serif;
+            font-weight: 700;
+            font-size: 13px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            color: var(--rust);
+            margin-bottom: 24px;
+        }
+        article p {
+            font-size: 17px;
+            color: var(--brown-soft);
+            margin-bottom: 20px;
+        }
+        article h2 {
+            font-size: 28px;
+            margin: 40px 0 14px;
+            color: var(--brown);
+        }
+        article strong {
+            color: var(--brown);
+        }
+        article a {
+            color: var(--rust-deep);
+            text-decoration: underline;
+            text-decoration-thickness: 2px;
+            text-underline-offset: 3px;
+        }
+        article a:hover {
+            color: var(--rust);
+        }
+        article ul {
+            margin: 0 0 20px 22px;
+        }
+        article li {
+            margin-bottom: 9px;
+            font-size: 16px;
+        }
+        .note {
+            background: var(--cream);
+            border: 3px solid var(--brown);
+            border-radius: 20px;
+            padding: 22px 26px;
+            margin: 28px 0;
+            box-shadow: 5px 5px 0 var(--mustard);
+        }
+        .note h4 {
+            font-size: 17px;
+            margin-bottom: 8px;
+            color: var(--rust);
+        }
+        .note p {
+            margin: 0;
+            font-size: 15.5px;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 26px 0;
+            background: #fff;
+            border: 3px solid var(--brown);
+            border-radius: 16px;
+            overflow: hidden;
+            box-shadow: 6px 6px 0 var(--brown);
+        }
+        th, td {
+            padding: 13px 16px;
+            text-align: left;
+            font-size: 15px;
+        }
+        th {
+            background: var(--mustard);
+            font-family: 'Baloo 2', sans-serif;
+            font-weight: 700;
+            color: var(--brown);
+        }
+        td {
+            border-top: 2px solid var(--cream);
+        }
+        .verdict {
+            background: var(--teal);
+            border: 3px solid var(--brown);
+            border-radius: 26px;
+            padding: 34px;
+            margin: 36px 0;
+            text-align: center;
+            box-shadow: 7px 7px 0 var(--brown);
+        }
+        .verdict h4 {
+            font-family: 'Baloo 2', sans-serif;
+            font-size: 14px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            color: var(--mustard);
+            margin-bottom: 6px;
+        }
+        .verdict .n {
+            font-family: 'Bungee', cursive;
+            font-size: 40px;
+            color: var(--cream);
+        }
+        .verdict p {
+            color: #D7E9E7;
+            margin: 14px 0 0;
+            font-size: 16px;
+        }
+        .pros-cons {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 22px;
+            margin: 36px 0;
+        }
+        .pros, .cons {
+            border: 3px solid var(--brown);
+            border-radius: 22px;
+            padding: 26px;
+            box-shadow: 5px 5px 0 var(--brown);
+        }
+        .pros { background: #E7F0DD; }
+        .cons { background: #FBE6D3; }
+        .pros h3, .cons h3 {
+            font-size: 19px;
+            margin-bottom: 14px;
+        }
+        .pros h3 { color: #3f6b28; }
+        .cons h3 { color: #a04e22; }
+        .pros li, .cons li {
+            margin-left: 18px;
+            font-size: 15px;
+            margin-bottom: 8px;
+        }
+        .cta {
+            background: var(--cream);
+            border: 3px solid var(--brown);
+            border-radius: 26px;
+            padding: 42px 32px;
+            margin: 46px 0;
+            text-align: center;
+            box-shadow: 8px 8px 0 var(--rust);
+        }
+        .cta h3 {
+            font-size: 27px;
+            margin-bottom: 10px;
+        }
+        .cta p {
+            color: var(--brown-soft);
+            font-size: 15px;
+            margin-bottom: 24px;
+        }
+        .btn {
+            display: inline-block;
+            font-family: 'Baloo 2', sans-serif;
+            font-weight: 700;
+            font-size: 17px;
+            text-decoration: none;
+            padding: 16px 38px;
+            border-radius: 999px;
+            background: var(--rust);
+            color: var(--cream);
+            border: 3px solid var(--brown);
+            box-shadow: 5px 5px 0 var(--brown);
+            transition: var(--t);
+        }
+        .btn:hover {
+            transform: translate(-2px, -2px);
+            box-shadow: 8px 8px 0 var(--brown);
+        }
+        .related {
+            margin-top: 54px;
+        }
+        .related h2 {
+            font-size: 23px;
+            margin-bottom: 18px;
+        }
+        .related a {
+            display: block;
+            background: #fff;
+            border: 3px solid var(--brown);
+            border-radius: 16px;
+            padding: 16px 22px;
+            margin-bottom: 14px;
+            text-decoration: none;
+            font-family: 'Baloo 2', sans-serif;
+            font-weight: 700;
+            font-size: 16px;
+            color: var(--brown);
+            box-shadow: 5px 5px 0 var(--mustard);
+            transition: var(--t);
+        }
+        .related a:hover { transform: translate(-2px, -2px); box-shadow: 7px 7px 0 var(--rust); color: var(--rust); }
+        footer {
+            background: var(--brown);
+            color: var(--cream);
+            margin-top: 56px;
+            padding: 52px 0 28px;
+        }
+        .foot-grid {
+            display: grid;
+            grid-template-columns: 2fr 1fr 1fr 1fr;
+            gap: 34px;
+            margin-bottom: 34px;
+        }
+        .foot-col h4 {
+            font-family: 'Baloo 2', sans-serif;
+            font-size: 17px;
+            color: var(--mustard);
+            margin-bottom: 16px;
+        }
+        .foot-col p, .foot-col a {
+            color: #E4D3B4;
+            font-size: 14.5px;
+        }
+        .foot-col a {
+            display: block;
+            text-decoration: none;
+            margin-bottom: 9px;
+            transition: var(--t);
+        }
+        .foot-col a:hover { color: var(--mustard); }
+        .copyright {
+            text-align: center;
+            color: #C9B491;
+            font-size: 13px;
+            padding-top: 22px;
+            border-top: 1px solid rgba(247, 233, 203, .18);
+        }
+        @media(max-width:768px) {
+            article h1 {
+                font-size: 31px;
+            }
+            article h2 {
+                font-size: 24px;
+            }
+            .pros-cons {
+                grid-template-columns: 1fr;
+            }
+            .foot-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+            .nav-links {
+                display: none;
+            }
+        }
+        @media(max-width:560px) {
+            .foot-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+<div class="stripe"></div>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo"><span class="sun"></span>Sundial</a>
+        <nav class="nav-links">
+            <a href="../index.html#home">Home</a>
+            <a href="../index.html#reads">Reviews</a>
+            <a href="../index.html#about">About</a>
+            <a href="../index.html#privacy">Privacy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container">
+<article>
+    <span class="chip">Fashion</span>
+    <h1>BBC ICECREAM US: Sizing the Pokémon Drop, Piece by Piece</h1>
+    <p class="byline"><time datetime="2026-11-16">Published November 16, 2026</time></p>
+
+
+        <p>The Pokémon pieces are what most people open the US store for, and they are the least useful place to start. A $70 Pikachu tee and a $190 Snorlax hoodie belong to the same drop and behave nothing alike on a body: one is printed cotton worn against skin, the other a fleece layer built to go over something else. Between them sit a $130 thermal top, a $125 sweatpant and a $300 B-15 bomber, and three pieces name their own cut in the title. Read the names before the graphics, and the sizes before the price.</p>
+        <h2>The Collab Is a Capsule, Not a Collection</h2>
+        <p>Three Pokémon pieces anchor the drop, and each one does a separate job. The Pikachu Thunder Tee at $70 is a printed T-shirt and nothing more elaborate than that. The Snorlax Full-Zip Hoodie at $190 is the heavy layer of the group. Charizard Evolutions arrives as a thermal top at $130 and a matching sweatpant at $125, and that pair is the interesting one, because a thermal top is built to sit against the body while the sweatpant is sized at the waist — two garments, two decisions, and no reason for them to share a size label.</p>
+        <h2>The Store Names the Cut in the Title</h2>
+        <p>Three pieces tell you their fit before you open the listing: the Flight Nylon Relaxed Fit Pant at $225, the Distressed Oversized Cargo Shorts at $270 and the B-15 Bomber Heritage Fit Jacket at $300. Those words are the most useful information on the page. Relaxed and oversized mean the garment already carries the room, so going up a size adds length more than width. Heritage fit means the opposite, and it is the one piece where you should check the shoulder and the body length instead of trusting a label you have worn elsewhere.</p>
+        <h2>The Drop, Piece by Piece</h2>
+        <p>Prices are as listed; tax and shipping are quoted at checkout.</p>
+        <table>
+            <thead><tr><th>Piece</th><th>Cut named on the page</th><th>Price</th><th>Size move</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Pikachu Thunder Tee</td><td>T-shirt</td><td>$70</td><td>Your usual size</td></tr>
+            <tr>
+            <td>Snorlax Full-Zip Hoodie</td><td>Full-zip layer</td><td>$190</td><td>Usual size; it goes over a tee</td></tr>
+            <tr>
+            <td>Charizard Evolutions Thermal Top</td><td>Thermal, base layer</td><td>$130</td><td>Usual size, worn against the body</td></tr>
+            <tr>
+            <td>Charizard Evolutions Sweatpant</td><td>Sweatpant</td><td>$125</td><td>Waist first, decided apart from the top</td></tr>
+            <tr>
+            <td>B-15 Bomber Heritage Fit Jacket</td><td>Heritage fit</td><td>$300</td><td>Measure shoulder and body length</td></tr>
+            <tr>
+            <td>Flight Nylon Relaxed Fit Pant</td><td>Relaxed fit</td><td>$225</td><td>Usual size; the cut supplies the room</td></tr>
+            <tr>
+            <td>Distressed Oversized Cargo Shorts</td><td>Oversized</td><td>$270</td><td>Usual size, not one up</td></tr>
+            <tr>
+            <td>Ripstop Double Scoop Denim Pants</td><td>Denim</td><td>$180</td><td>Waist first</td></tr>
+            <tr>
+            <td>Running Dog T-Shirt</td><td>T-shirt</td><td>$55</td><td>Usual size</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=fec37tlGBGtLEmEr49OHtzzRO_aOHlPRzxG8sCYPtMnnP8422BQzw47ZlZBzXKi2sSGx3CXKgbq0z2Vm2KUzEN88m5A9d6T5eYYvCVg_c_c&new=https%3A%2F%2Fwww.bbcicecream.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop Bbcicecream</a>.</p>
+        <p>Two conclusions follow. The cheap pieces — the Running Dog T-shirt at $55, the Pikachu and Icecream Racing Team tees at $70 — carry the least size risk, while the expensive ones are where the fit name in the title warns you not to guess. If you have never worn the label, order first where a mistake costs seventy dollars rather than three hundred.</p>
+        <h2>The Jacket Is Sized by What Goes Under It</h2>
+        <p>The <strong>B-15 Bomber</strong> at $300 earns its price through the number of outfits it can finish, and each one changes the size question. Over a plain tee with the $180 ripstop denim, it is the only heavy thing you are wearing and your usual size hangs as intended. Over the $190 Snorlax hoodie it has to swallow a second layer, so the hoodie decides the fit. Over the $130 thermal top and $125 sweatpant the layer underneath is thin, the bomber sits closest to the body, and the shoulder seam is what you check. Decide the layer before the jacket, because a bomber bought for the thinnest combination will not close over the thickest one.</p>
+        <h2>The $200 Line Is Two Items</h2>
+        <p>Free shipping applies to orders of $200 and over, with exclusions. That number is easier to mis-hit than it looks: the Pikachu tee at $70 plus the Charizard thermal at $130 arrives at exactly $200, while the Snorlax hoodie at $190 lands one note short of it. That single dollar of gap is how a basket acquires a T-shirt nobody wanted. Build the bag from pieces you would buy at full price and check the total at checkout, where tax, discounts and shipping are calculated, rather than adding something to reach a threshold.</p>
+        <h2>Rules That Hold Across the Whole Drop</h2>
+        <ul>
+            <li>Read the cut in the product name before the size chart: relaxed, oversized and heritage each mean a different move.</li>
+            <li>Buy the oversized pieces in your usual size; going up mostly adds length, and length changes every trouser you own.</li>
+            <li>Size the thermal top and the sweatpant separately — they meet at the waist, not at the label.</li>
+            <li>Measure the bomber across the shoulder and check where the hem lands, not just the chest.</li>
+            <li>Use a $55 or $70 tee as the low-risk test of how the label fits you before spending $300.</li>
+            <li>Do not add a second graphic piece to clear the shipping line; add something plain or pay the postage.</li>
+        </ul>
+        <h2>Where a First Order Goes Wrong</h2>
+        <p>Do not open with the bomber unless you know your shoulder measurement, because it is the piece hardest to wear around a wrong one. Do not start with the distressed oversized cargo shorts at $270 either: an oversized bottom changes the proportion of every top above it, and that is a decision to make once you own a tee that fits. Do not buy the thermal top expecting outerwear weight — it is the layer under the jacket, not the jacket. And do not add the Faux Fur Messenger Bag at $100 to a basket whose top already carries a graphic; the bag is at its best when the clothes are quiet.</p>
+        <blockquote><p>The cut is printed on the label, the price is printed on the page, and only the measurement is yours to supply.</p></blockquote>
+        <h2>The Basket, in Order</h2>
+        <p>Buy one $70 tee or the $55 Running Dog tee first and learn how the label sits on you. Take the Charizard thermal and sweatpant as two decisions rather than one outfit in one size. Choose the layer that will live under the bomber, then buy the bomber for that layer. Reach $200 with a plain piece if you were going to buy one anyway, set the shipping country before you look at the total, and confirm the bag at checkout rather than in the product grid.</p>
+        <div class="cta">
+            <p><a class="btn" href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=fec37tlGBGtLEmEr49OHtzzRO_aOHlPRzxG8sCYPtMnnP8422BQzw47ZlZBzXKi2sSGx3CXKgbq0z2Vm2KUzEN88m5A9d6T5eYYvCVg_c_c&new=https%3A%2F%2Fwww.bbcicecream.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop BBC ICECREAM</a></p>
+        </div>
+        <p>Prices, sizes and the current offer are listed per piece and change with the drop, so set the shipping country first and judge the bag at checkout rather than on the campaign page.</p>
+        <p style="font-size:13px;color:#888;">Bbcicecream 的內容與價格以官網即時顯示為準（<a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=fec37tlGBGtLEmEr49OHtzzRO_aOHlPRzxG8sCYPtMnnP8422BQzw47ZlZBzXKi2sSGx3CXKgbq0z2Vm2KUzEN88m5A9d6T5eYYvCVg_c_c&new=https%3A%2F%2Fwww.bbcicecream.com%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+</article>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="foot-grid">
+            <div class="foot-col">
+                <h4>Sundial Reviews</h4>
+                <p>Warm, honest reviews for home, kitchen, style and beauty, written for readers in Europe and North America.</p>
+            </div>
+            <div class="foot-col">
+                <h4>Categories</h4>
+                <a href="../index.html#cats-sec">Kitchen &amp; Table</a>
+                <a href="../index.html#cats-sec">Home &amp; Living</a>
+                <a href="../index.html#cats-sec">Style</a>
+                <a href="../index.html#cats-sec">Beauty &amp; Tools</a>
+            </div>
+            <div class="foot-col">
+                <h4>Pages</h4>
+                <a href="../index.html#home">Home</a>
+                <a href="../index.html#reads">All Reviews</a>
+                <a href="../index.html#about">About Us</a>
+            </div>
+            <div class="foot-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="copyright">&copy; 2026 Sundial Reviews. All Rights Reserved.</div>
+    </div>
+</footer>
+</body>
+</html>

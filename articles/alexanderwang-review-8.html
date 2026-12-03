@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alexander Wang: Read the Shape Families Before the Product Names | Sundial Reviews</title>
+    <meta name="description" content="One belt loop, three shape families. Which tailoring pieces to buy as a pair, why the cami unlocks the drape, and how to check a cropped hem before you order.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bungee&family=Baloo+2:wght@500;600;700;800&family=Karla:ital,wght@0,400;0,500;0,700;1,400&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        :root {
+            --cream: #F7E9CB;
+            --paper: #FCF5E4;
+            --rust: #C1552E;
+            --mustard: #E2A61C;
+            --teal: #2E7B78;
+            --brown: #432F1F;
+            --brown-soft: #6E5439;
+            --t: all .25s ease;
+        }
+        body {
+            font-family: 'Karla', sans-serif;
+            background: var(--paper);
+            color: var(--brown);
+            line-height: 1.75;
+        }
+        h1, h2 {
+            font-family: 'Bungee', cursive;
+            font-weight: 400;
+            line-height: 1.08;
+            letter-spacing: .5px;
+        }
+        h3, h4 {
+            font-family: 'Baloo 2', sans-serif;
+            font-weight: 700;
+            line-height: 1.2;
+        }
+        .container {
+            max-width: 1060px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+        .stripe {
+            background: repeating-linear-gradient(90deg, var(--rust) 0 22px, var(--mustard) 22px 44px, var(--teal) 44px 66px, var(--brown) 66px 88px);
+            height: 8px;
+        }
+        header {
+            background: var(--cream);
+            border-bottom: 3px solid var(--brown);
+            position: sticky;
+            top: 0;
+            z-index: 99;
+        }
+        .nav-wrap {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            height: 78px;
+        }
+        .logo {
+            font-family: 'Bungee', cursive;
+            font-size: 24px;
+            color: var(--rust);
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        .logo .sun {
+            width: 24px;
+            height: 24px;
+            border-radius: 50%;
+            background: repeating-conic-gradient(var(--mustard) 0deg 20deg, var(--rust) 20deg 40deg);
+            box-shadow: 0 0 0 3px var(--brown);
+        }
+        .nav-links a {
+            font-family: 'Baloo 2', sans-serif;
+            font-weight: 700;
+            font-size: 15px;
+            text-decoration: none;
+            margin-left: 22px;
+            color: var(--brown);
+            padding: 6px 14px;
+            border-radius: 999px;
+            transition: var(--t);
+        }
+        .nav-links a:hover { background: var(--mustard); }
+        article {
+            max-width: 780px;
+            margin: 48px auto 0;
+        }
+        .chip {
+            display: inline-block;
+            background: var(--brown);
+            color: var(--cream);
+            font-family: 'Baloo 2', sans-serif;
+            font-weight: 700;
+            font-size: 12.5px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            padding: 7px 16px;
+            border-radius: 999px;
+            margin-bottom: 20px;
+        }
+        article h1 {
+            font-size: 42px;
+            margin-bottom: 16px;
+        }
+        .byline {
+            font-family: 'Baloo 2', sans-serif;
+            font-weight: 700;
+            font-size: 13px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            color: var(--rust);
+            margin-bottom: 24px;
+        }
+        article p {
+            font-size: 17px;
+            color: var(--brown-soft);
+            margin-bottom: 20px;
+        }
+        article h2 {
+            font-size: 28px;
+            margin: 40px 0 14px;
+            color: var(--brown);
+        }
+        article strong {
+            color: var(--brown);
+        }
+        article a {
+            color: var(--rust-deep);
+            text-decoration: underline;
+            text-decoration-thickness: 2px;
+            text-underline-offset: 3px;
+        }
+        article a:hover {
+            color: var(--rust);
+        }
+        article ul {
+            margin: 0 0 20px 22px;
+        }
+        article li {
+            margin-bottom: 9px;
+            font-size: 16px;
+        }
+        .note {
+            background: var(--cream);
+            border: 3px solid var(--brown);
+            border-radius: 20px;
+            padding: 22px 26px;
+            margin: 28px 0;
+            box-shadow: 5px 5px 0 var(--mustard);
+        }
+        .note h4 {
+            font-size: 17px;
+            margin-bottom: 8px;
+            color: var(--rust);
+        }
+        .note p {
+            margin: 0;
+            font-size: 15.5px;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 26px 0;
+            background: #fff;
+            border: 3px solid var(--brown);
+            border-radius: 16px;
+            overflow: hidden;
+            box-shadow: 6px 6px 0 var(--brown);
+        }
+        th, td {
+            padding: 13px 16px;
+            text-align: left;
+            font-size: 15px;
+        }
+        th {
+            background: var(--mustard);
+            font-family: 'Baloo 2', sans-serif;
+            font-weight: 700;
+            color: var(--brown);
+        }
+        td {
+            border-top: 2px solid var(--cream);
+        }
+        .verdict {
+            background: var(--teal);
+            border: 3px solid var(--brown);
+            border-radius: 26px;
+            padding: 34px;
+            margin: 36px 0;
+            text-align: center;
+            box-shadow: 7px 7px 0 var(--brown);
+        }
+        .verdict h4 {
+            font-family: 'Baloo 2', sans-serif;
+            font-size: 14px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            color: var(--mustard);
+            margin-bottom: 6px;
+        }
+        .verdict .n {
+            font-family: 'Bungee', cursive;
+            font-size: 40px;
+            color: var(--cream);
+        }
+        .verdict p {
+            color: #D7E9E7;
+            margin: 14px 0 0;
+            font-size: 16px;
+        }
+        .pros-cons {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 22px;
+            margin: 36px 0;
+        }
+        .pros, .cons {
+            border: 3px solid var(--brown);
+            border-radius: 22px;
+            padding: 26px;
+            box-shadow: 5px 5px 0 var(--brown);
+        }
+        .pros { background: #E7F0DD; }
+        .cons { background: #FBE6D3; }
+        .pros h3, .cons h3 {
+            font-size: 19px;
+            margin-bottom: 14px;
+        }
+        .pros h3 { color: #3f6b28; }
+        .cons h3 { color: #a04e22; }
+        .pros li, .cons li {
+            margin-left: 18px;
+            font-size: 15px;
+            margin-bottom: 8px;
+        }
+        .cta {
+            background: var(--cream);
+            border: 3px solid var(--brown);
+            border-radius: 26px;
+            padding: 42px 32px;
+            margin: 46px 0;
+            text-align: center;
+            box-shadow: 8px 8px 0 var(--rust);
+        }
+        .cta h3 {
+            font-size: 27px;
+            margin-bottom: 10px;
+        }
+        .cta p {
+            color: var(--brown-soft);
+            font-size: 15px;
+            margin-bottom: 24px;
+        }
+        .btn {
+            display: inline-block;
+            font-family: 'Baloo 2', sans-serif;
+            font-weight: 700;
+            font-size: 17px;
+            text-decoration: none;
+            padding: 16px 38px;
+            border-radius: 999px;
+            background: var(--rust);
+            color: var(--cream);
+            border: 3px solid var(--brown);
+            box-shadow: 5px 5px 0 var(--brown);
+            transition: var(--t);
+        }
+        .btn:hover {
+            transform: translate(-2px, -2px);
+            box-shadow: 8px 8px 0 var(--brown);
+        }
+        .related {
+            margin-top: 54px;
+        }
+        .related h2 {
+            font-size: 23px;
+            margin-bottom: 18px;
+        }
+        .related a {
+            display: block;
+            background: #fff;
+            border: 3px solid var(--brown);
+            border-radius: 16px;
+            padding: 16px 22px;
+            margin-bottom: 14px;
+            text-decoration: none;
+            font-family: 'Baloo 2', sans-serif;
+            font-weight: 700;
+            font-size: 16px;
+            color: var(--brown);
+            box-shadow: 5px 5px 0 var(--mustard);
+            transition: var(--t);
+        }
+        .related a:hover { transform: translate(-2px, -2px); box-shadow: 7px 7px 0 var(--rust); color: var(--rust); }
+        footer {
+            background: var(--brown);
+            color: var(--cream);
+            margin-top: 56px;
+            padding: 52px 0 28px;
+        }
+        .foot-grid {
+            display: grid;
+            grid-template-columns: 2fr 1fr 1fr 1fr;
+            gap: 34px;
+            margin-bottom: 34px;
+        }
+        .foot-col h4 {
+            font-family: 'Baloo 2', sans-serif;
+            font-size: 17px;
+            color: var(--mustard);
+            margin-bottom: 16px;
+        }
+        .foot-col p, .foot-col a {
+            color: #E4D3B4;
+            font-size: 14.5px;
+        }
+        .foot-col a {
+            display: block;
+            text-decoration: none;
+            margin-bottom: 9px;
+            transition: var(--t);
+        }
+        .foot-col a:hover { color: var(--mustard); }
+        .copyright {
+            text-align: center;
+            color: #C9B491;
+            font-size: 13px;
+            padding-top: 22px;
+            border-top: 1px solid rgba(247, 233, 203, .18);
+        }
+        @media(max-width:768px) {
+            article h1 {
+                font-size: 31px;
+            }
+            article h2 {
+                font-size: 24px;
+            }
+            .pros-cons {
+                grid-template-columns: 1fr;
+            }
+            .foot-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+            .nav-links {
+                display: none;
+            }
+        }
+        @media(max-width:560px) {
+            .foot-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+<div class="stripe"></div>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo"><span class="sun"></span>Sundial</a>
+        <nav class="nav-links">
+            <a href="../index.html#home">Home</a>
+            <a href="../index.html#reads">Reviews</a>
+            <a href="../index.html#about">About</a>
+            <a href="../index.html#privacy">Privacy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container">
+<article>
+    <span class="chip">Lifestyle</span>
+    <h1>Alexander Wang: Read the Shape Families Before the Product Names</h1>
+    <p class="byline"><time datetime="2026-11-03">Published November 3, 2026</time></p>
+
+
+        <p>The crystal belt loop at Alexander Wang does not sit on one garment. It runs across a cropped blazer, a mini skort and a tailored trouser at the same time, which is the clearest signal on the site: this is a collection built as a set that you are expected to break apart. Read it that way and a long grid of product names becomes three families of shape. Read it as a list of individual pieces and you will buy one beautiful thing that needs a second to work at all.</p>
+        <h2>Three Silhouettes, Three Jobs</h2>
+        <p>Cropped tailoring is the first family, and its job is to move the waistline up. A cropped jacket over a mid-rise trouser or a low-slung skort changes where the body appears to divide, which is why the same person reads completely differently in the two combinations. Drape is the second family: a capelet shirt or an asymmetric midi dress is cut to fall from the shoulder rather than grip the figure, so the fabric draws the line instead of the seam. Volume is the third, and it works the opposite way: a brushed denim hoodie and a relaxed hotfix jean against each other, with nothing structured on top.</p>
+        <h2>The Belted Suit, Piece by Piece</h2>
+        <p>The belt-loop tailoring is the part most people buy as a set, and it is also where three pieces is usually one too many. The jacket and the trouser are the two that keep earning their place: the jacket separates cleanly over denim, and the trouser carries a plain knit or a thin cami. The mini skort is the piece with the shortest reach. It wants a particular evening and a particular pair of legs, and short of that it lives in the wardrobe. Start with two, then decide in a month whether the third was ever necessary.</p>
+        <h2>Draping Is a Layering Decision</h2>
+        <p>Drape only looks effortless when what sits underneath is thin. The capelet shirt is a layer, not a top: over the silk cami it reads as a sleeveless jacket, and worn alone it collapses into a shape that photographs badly. The cami is also what makes the draped midi dress work in a cold month, because the dress is cut to fall open at the shoulder. If only one piece from this family is coming home, make it the cami - it is the one that goes under everything else on the page.</p>
+        <h2>What Pairs With What</h2>
+        <table>
+            <thead><tr><th>Piece</th><th>Wear it with</th><th>Occasion</th><th>Skip it if</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Cropped blazer</td><td>Tailored pant or dark denim</td><td>Dinner, private view, party</td><td>You want a long line</td></tr>
+            <tr>
+            <td>Capelet shirt</td><td>Silk cami, slim trouser</td><td>Day turning into evening</td><td>You dislike shoulder volume</td></tr>
+            <tr>
+            <td>Mini skort</td><td>Same blazer, opaque tights</td><td>Night out, seated events</td><td>You will be walking far</td></tr>
+            <tr>
+            <td>Draped midi dress</td><td>Cami under, flat boot</td><td>Wedding guest, supper</td><td>You want structure</td></tr>
+            <tr>
+            <td>Denim hoodie</td><td>Relaxed jean, no jewellery</td><td>Weekend, travel</td><td>You are dressing up</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=33bc4XJDc7IfgKzyN4eijqXVXGUMCNwLWSTkojbF26HyBN6hJWijgW_abJSbXnCzpgOOKzhWIbhNQ1TH0_bh5w08ikAg21GmLLSD20tw_c_c&new=https%3A%2F%2Fwww.alexanderwang.com%2Fgb-en%2F" target="_blank" rel="sponsored nofollow noopener">Shop Alexanderwang</a>.</p>
+        <p>The pattern in that table is that every piece wants a partner from a different family. Tailoring wants something soft underneath or a flat shoe below. Drape wants something thin underneath and nothing structured above. Volume wants nothing at all. Once the pattern is visible the buying order writes itself: one tailored piece, one thin layer, one volume piece, and only then the dress for the evening that arrives with an invitation.</p>
+        <h2>Sizing, Hem and the Fitting Room</h2>
+        <p>Cropped jackets are the one place where sizing up is usually wrong, because the shoulder seam is what creates the proportion; a size too large drops the hem past the waist and the whole point disappears. Draped pieces are the opposite - they are cut generously, so the risk is buying too much fabric rather than too little. Four checks settle most of it:</p>
+        <ul>
+            <li>Try the jacket over the thickest knit you own, not over a T-shirt.</li>
+            <li>Measure the waist you want the belt to sit at, not the waist you have now.</li>
+            <li>Check the hem in a seated position: a cropped jacket rises as you sit.</li>
+            <li>Try the dress over the cami you actually intend to wear beneath it.</li>
+            <li>Walk ten steps in the skort before deciding; short hems travel upward.</li>
+        </ul>
+        <h2>One Piece Per Occasion</h2>
+        <p>A realistic split for this collection is one piece per occasion rather than one piece per trend: a tailored set for evenings that require a jacket, a draped layer for days that start at a desk and end at a table, a denim-or-knit piece for the weekend, and a dress for the events that come with an invitation. That is four purchases, and they cover a year of dressing without repeating a look - which is more than a wardrobe of five dresses usually manages.</p>
+        <h2>The Check Before You Order</h2>
+        <p>Two practical notes on the store itself. The signup prompt on the site offers free shipping on every order plus first access to new arrivals, so take it before the first order rather than after. And on a cropped or belted piece the size chart matters more than the letter on the label: these garments are fitted at the waist, and belt loops make alterations awkward and expensive.</p>
+        <blockquote><p>Cropped tailoring raises the waist, drape lowers the shoulder, volume hides both. Pick the line you want, then buy the two pieces that make it.</p></blockquote>
+        <h2>The Short Version</h2>
+        <p>Choose a shape family first, then the garment. Two pieces from the belt-loop tailoring beat three, the cami is the piece that unlocks everything else, and the denim is the one you will wear most often. Prices, sizes and delivery terms sit on each product page and move with the season, so confirm the current listing and the return window before you commit.</p>
+        <div class="cta">
+            <p><a class="btn" href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=33bc4XJDc7IfgKzyN4eijqXVXGUMCNwLWSTkojbF26HyBN6hJWijgW_abJSbXnCzpgOOKzhWIbhNQ1TH0_bh5w08ikAg21GmLLSD20tw_c_c&new=https%3A%2F%2Fwww.alexanderwang.com%2Fgb-en%2F" target="_blank" rel="sponsored nofollow noopener">Shop Alexander Wang</a></p>
+        </div>
+        <p>Stock, sizes and prices are listed per style rather than in one place, so check the product page - and the return window - before planning an outfit around a particular piece.</p>
+        <p style="font-size:13px;color:#888;">Alexanderwang 的內容與價格以官網即時顯示為準（<a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=33bc4XJDc7IfgKzyN4eijqXVXGUMCNwLWSTkojbF26HyBN6hJWijgW_abJSbXnCzpgOOKzhWIbhNQ1TH0_bh5w08ikAg21GmLLSD20tw_c_c&new=https%3A%2F%2Fwww.alexanderwang.com%2Fgb-en%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+</article>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="foot-grid">
+            <div class="foot-col">
+                <h4>Sundial Reviews</h4>
+                <p>Warm, honest reviews for home, kitchen, style and beauty, written for readers in Europe and North America.</p>
+            </div>
+            <div class="foot-col">
+                <h4>Categories</h4>
+                <a href="../index.html#cats-sec">Kitchen &amp; Table</a>
+                <a href="../index.html#cats-sec">Home &amp; Living</a>
+                <a href="../index.html#cats-sec">Style</a>
+                <a href="../index.html#cats-sec">Beauty &amp; Tools</a>
+            </div>
+            <div class="foot-col">
+                <h4>Pages</h4>
+                <a href="../index.html#home">Home</a>
+                <a href="../index.html#reads">All Reviews</a>
+                <a href="../index.html#about">About Us</a>
+            </div>
+            <div class="foot-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="copyright">&copy; 2026 Sundial Reviews. All Rights Reserved.</div>
+    </div>
+</footer>
+</body>
+</html>

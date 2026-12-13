@@ -1,0 +1,483 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Picture Organic Clothing : lire le nom avant le prix | Sundial Reviews</title>
+    <meta name="description" content="De la PARKER à 189,90 $ à la HURON GORE-TEX 3L à 689,90 $ : comment trier les vestes Picture, ce que le nom indique et quelle couche acheter en premier.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bungee&family=Baloo+2:wght@500;600;700;800&family=Karla:ital,wght@0,400;0,500;0,700;1,400&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        :root {
+            --cream: #F7E9CB;
+            --paper: #FCF5E4;
+            --rust: #C1552E;
+            --mustard: #E2A61C;
+            --teal: #2E7B78;
+            --brown: #432F1F;
+            --brown-soft: #6E5439;
+            --t: all .25s ease;
+        }
+        body {
+            font-family: 'Karla', sans-serif;
+            background: var(--paper);
+            color: var(--brown);
+            line-height: 1.75;
+        }
+        h1, h2 {
+            font-family: 'Bungee', cursive;
+            font-weight: 400;
+            line-height: 1.08;
+            letter-spacing: .5px;
+        }
+        h3, h4 {
+            font-family: 'Baloo 2', sans-serif;
+            font-weight: 700;
+            line-height: 1.2;
+        }
+        .container {
+            max-width: 1060px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+        .stripe {
+            background: repeating-linear-gradient(90deg, var(--rust) 0 22px, var(--mustard) 22px 44px, var(--teal) 44px 66px, var(--brown) 66px 88px);
+            height: 8px;
+        }
+        header {
+            background: var(--cream);
+            border-bottom: 3px solid var(--brown);
+            position: sticky;
+            top: 0;
+            z-index: 99;
+        }
+        .nav-wrap {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            height: 78px;
+        }
+        .logo {
+            font-family: 'Bungee', cursive;
+            font-size: 24px;
+            color: var(--rust);
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        .logo .sun {
+            width: 24px;
+            height: 24px;
+            border-radius: 50%;
+            background: repeating-conic-gradient(var(--mustard) 0deg 20deg, var(--rust) 20deg 40deg);
+            box-shadow: 0 0 0 3px var(--brown);
+        }
+        .nav-links a {
+            font-family: 'Baloo 2', sans-serif;
+            font-weight: 700;
+            font-size: 15px;
+            text-decoration: none;
+            margin-left: 22px;
+            color: var(--brown);
+            padding: 6px 14px;
+            border-radius: 999px;
+            transition: var(--t);
+        }
+        .nav-links a:hover { background: var(--mustard); }
+        article {
+            max-width: 780px;
+            margin: 48px auto 0;
+        }
+        .chip {
+            display: inline-block;
+            background: var(--brown);
+            color: var(--cream);
+            font-family: 'Baloo 2', sans-serif;
+            font-weight: 700;
+            font-size: 12.5px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            padding: 7px 16px;
+            border-radius: 999px;
+            margin-bottom: 20px;
+        }
+        article h1 {
+            font-size: 42px;
+            margin-bottom: 16px;
+        }
+        .byline {
+            font-family: 'Baloo 2', sans-serif;
+            font-weight: 700;
+            font-size: 13px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            color: var(--rust);
+            margin-bottom: 24px;
+        }
+        article p {
+            font-size: 17px;
+            color: var(--brown-soft);
+            margin-bottom: 20px;
+        }
+        article h2 {
+            font-size: 28px;
+            margin: 40px 0 14px;
+            color: var(--brown);
+        }
+        article strong {
+            color: var(--brown);
+        }
+        article a {
+            color: var(--rust-deep);
+            text-decoration: underline;
+            text-decoration-thickness: 2px;
+            text-underline-offset: 3px;
+        }
+        article a:hover {
+            color: var(--rust);
+        }
+        article ul {
+            margin: 0 0 20px 22px;
+        }
+        article li {
+            margin-bottom: 9px;
+            font-size: 16px;
+        }
+        .note {
+            background: var(--cream);
+            border: 3px solid var(--brown);
+            border-radius: 20px;
+            padding: 22px 26px;
+            margin: 28px 0;
+            box-shadow: 5px 5px 0 var(--mustard);
+        }
+        .note h4 {
+            font-size: 17px;
+            margin-bottom: 8px;
+            color: var(--rust);
+        }
+        .note p {
+            margin: 0;
+            font-size: 15.5px;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 26px 0;
+            background: #fff;
+            border: 3px solid var(--brown);
+            border-radius: 16px;
+            overflow: hidden;
+            box-shadow: 6px 6px 0 var(--brown);
+        }
+        th, td {
+            padding: 13px 16px;
+            text-align: left;
+            font-size: 15px;
+        }
+        th {
+            background: var(--mustard);
+            font-family: 'Baloo 2', sans-serif;
+            font-weight: 700;
+            color: var(--brown);
+        }
+        td {
+            border-top: 2px solid var(--cream);
+        }
+        .verdict {
+            background: var(--teal);
+            border: 3px solid var(--brown);
+            border-radius: 26px;
+            padding: 34px;
+            margin: 36px 0;
+            text-align: center;
+            box-shadow: 7px 7px 0 var(--brown);
+        }
+        .verdict h4 {
+            font-family: 'Baloo 2', sans-serif;
+            font-size: 14px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            color: var(--mustard);
+            margin-bottom: 6px;
+        }
+        .verdict .n {
+            font-family: 'Bungee', cursive;
+            font-size: 40px;
+            color: var(--cream);
+        }
+        .verdict p {
+            color: #D7E9E7;
+            margin: 14px 0 0;
+            font-size: 16px;
+        }
+        .pros-cons {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 22px;
+            margin: 36px 0;
+        }
+        .pros, .cons {
+            border: 3px solid var(--brown);
+            border-radius: 22px;
+            padding: 26px;
+            box-shadow: 5px 5px 0 var(--brown);
+        }
+        .pros { background: #E7F0DD; }
+        .cons { background: #FBE6D3; }
+        .pros h3, .cons h3 {
+            font-size: 19px;
+            margin-bottom: 14px;
+        }
+        .pros h3 { color: #3f6b28; }
+        .cons h3 { color: #a04e22; }
+        .pros li, .cons li {
+            margin-left: 18px;
+            font-size: 15px;
+            margin-bottom: 8px;
+        }
+        .cta {
+            background: var(--cream);
+            border: 3px solid var(--brown);
+            border-radius: 26px;
+            padding: 42px 32px;
+            margin: 46px 0;
+            text-align: center;
+            box-shadow: 8px 8px 0 var(--rust);
+        }
+        .cta h3 {
+            font-size: 27px;
+            margin-bottom: 10px;
+        }
+        .cta p {
+            color: var(--brown-soft);
+            font-size: 15px;
+            margin-bottom: 24px;
+        }
+        .btn {
+            display: inline-block;
+            font-family: 'Baloo 2', sans-serif;
+            font-weight: 700;
+            font-size: 17px;
+            text-decoration: none;
+            padding: 16px 38px;
+            border-radius: 999px;
+            background: var(--rust);
+            color: var(--cream);
+            border: 3px solid var(--brown);
+            box-shadow: 5px 5px 0 var(--brown);
+            transition: var(--t);
+        }
+        .btn:hover {
+            transform: translate(-2px, -2px);
+            box-shadow: 8px 8px 0 var(--brown);
+        }
+        .related {
+            margin-top: 54px;
+        }
+        .related h2 {
+            font-size: 23px;
+            margin-bottom: 18px;
+        }
+        .related a {
+            display: block;
+            background: #fff;
+            border: 3px solid var(--brown);
+            border-radius: 16px;
+            padding: 16px 22px;
+            margin-bottom: 14px;
+            text-decoration: none;
+            font-family: 'Baloo 2', sans-serif;
+            font-weight: 700;
+            font-size: 16px;
+            color: var(--brown);
+            box-shadow: 5px 5px 0 var(--mustard);
+            transition: var(--t);
+        }
+        .related a:hover { transform: translate(-2px, -2px); box-shadow: 7px 7px 0 var(--rust); color: var(--rust); }
+        footer {
+            background: var(--brown);
+            color: var(--cream);
+            margin-top: 56px;
+            padding: 52px 0 28px;
+        }
+        .foot-grid {
+            display: grid;
+            grid-template-columns: 2fr 1fr 1fr 1fr;
+            gap: 34px;
+            margin-bottom: 34px;
+        }
+        .foot-col h4 {
+            font-family: 'Baloo 2', sans-serif;
+            font-size: 17px;
+            color: var(--mustard);
+            margin-bottom: 16px;
+        }
+        .foot-col p, .foot-col a {
+            color: #E4D3B4;
+            font-size: 14.5px;
+        }
+        .foot-col a {
+            display: block;
+            text-decoration: none;
+            margin-bottom: 9px;
+            transition: var(--t);
+        }
+        .foot-col a:hover { color: var(--mustard); }
+        .copyright {
+            text-align: center;
+            color: #C9B491;
+            font-size: 13px;
+            padding-top: 22px;
+            border-top: 1px solid rgba(247, 233, 203, .18);
+        }
+        @media(max-width:768px) {
+            article h1 {
+                font-size: 31px;
+            }
+            article h2 {
+                font-size: 24px;
+            }
+            .pros-cons {
+                grid-template-columns: 1fr;
+            }
+            .foot-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+            .nav-links {
+                display: none;
+            }
+        }
+        @media(max-width:560px) {
+            .foot-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+<div class="stripe"></div>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo"><span class="sun"></span>Sundial</a>
+        <nav class="nav-links">
+            <a href="../index.html#home">Home</a>
+            <a href="../index.html#reads">Reviews</a>
+            <a href="../index.html#about">About</a>
+            <a href="../index.html#privacy">Privacy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container">
+<article>
+    <span class="chip">Fashion</span>
+    <h1>Picture Organic Clothing : lire le nom avant le prix</h1>
+    <p class="byline"><time datetime="2026-10-27">Published October 27, 2026</time></p>
+
+
+        <p>Entre la PARKER à <strong>189,90 $</strong> et la HURON GORE-TEX 3L à <strong>689,90 $</strong>, il y a cinq cents dollars d'écart, et cet écart ne raconte pas la même histoire selon la pièce. Trier les vestes par ce que leur nom annonce — membrane, isolation, couche intermédiaire — donne un ordre d'achat plus utile que l'ordre d'affichage de la collection, parce qu'une veste à 249,90 $ peut être la bonne réponse là où une veste à 439,90 $ ne l'est pas.</p>
+        <h2>Ce que le nom indique, et ce qu'il ne dit pas</h2>
+        <p>Dans cette liste, seuls quatre mots portent une information technique : <strong>GORE-TEX</strong>, <strong>3L</strong> pour la version trois couches, <strong>PUFFER</strong> pour une pièce isolante, et <strong>1/4</strong> pour une couche intermédiaire à zip court. Tout le reste est un nom de modèle — ORIZEN, FELNOR, NITRIC, GOODS, OROKOON — sans membrane annoncée dans le titre. Ce n'est pas un défaut de la veste, c'est une limite de la liste : la fiche produit est le seul endroit où le type de membrane et l'isolation sont réellement écrits.</p>
+        <h2>Les vestes, du moins cher au plus cher</h2>
+        <table>
+            <thead><tr><th>Veste</th><th>Ce que le nom indique</th><th>Prix</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>PARKER JKT</td><td>nom de modèle seul</td><td>189,90 $</td></tr>
+            <tr>
+            <td>BASEMENT JACKET</td><td>nom de modèle seul</td><td>229,90 $</td></tr>
+            <tr>
+            <td>STORN JKT</td><td>nom de modèle seul</td><td>239,90 $</td></tr>
+            <tr>
+            <td>GLENK JKT</td><td>nom de modèle seul</td><td>249,90 $</td></tr>
+            <tr>
+            <td>ORIZEN JKT</td><td>nom de modèle seul</td><td>259,90 $</td></tr>
+            <tr>
+            <td>KLYNE 1/4 JKT</td><td>couche intermédiaire, zip court</td><td>259,90 $</td></tr>
+            <tr>
+            <td>PUFFER GRDT JKT</td><td>puffer, donc isolant</td><td>279,90 $</td></tr>
+            <tr>
+            <td>NITRIC JKT</td><td>nom de modèle seul</td><td>289,90 $</td></tr>
+            <tr>
+            <td>FELNOR JKT</td><td>nom de modèle seul</td><td>339,90 $</td></tr>
+            <tr>
+            <td>PICTURE OBJECT JKT</td><td>nom de modèle seul</td><td>369,90 $</td></tr>
+            <tr>
+            <td>OROKOON JKT</td><td>nom de modèle seul</td><td>389,90 $</td></tr>
+            <tr>
+            <td>GOODS JKT</td><td>nom de modèle seul</td><td>439,90 $</td></tr>
+            <tr>
+            <td>MERASSEN M GORE TEX JKT</td><td>membrane GORE-TEX</td><td>549,90 $</td></tr>
+            <tr>
+            <td>HURON GORE-TEX 3L JKT</td><td>GORE-TEX trois couches</td><td>689,90 $</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=131801O28i_arJYvkpsnzPf8c8hYz2CiO_bzu5JZlPcwpBxlv0IJ_bb87T_a5sWhn7DeBYJwNJ5r00NhpavK7umlRxRImIEmutsOJJ_bAZQ_c_c&new=https%3A%2F%2Fpicture-organic-clothing.com" target="_blank" rel="sponsored nofollow noopener">Shop Picture Organic Clothing</a>.</p>
+        <h2>Les 140 $ entre deux membranes</h2>
+        <p>La MERASSEN à <strong>549,90 $</strong> et la HURON à <strong>689,90 $</strong> portent toutes les deux GORE-TEX dans leur nom ; la seconde ajoute <strong>3L</strong>. L'écart est de 140 $, et c'est la seule paire que le nom permet de comparer directement. La question à poser avant de payer n'est pas « laquelle est la meilleure » mais « qu'est-ce que la version trois couches change pour la façon dont je porte la veste » — une réponse qui se lit sur la fiche, pas dans le tableau.</p>
+        <h2>La couche intermédiaire est le meilleur rapport</h2>
+        <p>La KLYNE 1/4 est à <strong>259,90 $</strong>, exactement le prix de l'ORIZEN, et elle ne fait pas le même travail : une couche intermédiaire prolonge la saison d'une veste que vous possédez déjà, alors qu'une veste de plus s'ajoute à celles que vous ne portez pas. Si vous avez déjà une membrane, c'est la pièce qui change le plus votre hiver pour le moins d'argent. Si vous n'avez rien, elle ne remplace pas une veste imperméable, et l'ordre s'inverse.</p>
+        <h2>Le puffer répond à une autre question</h2>
+        <p>La PUFFER GRDT à <strong>279,90 $</strong> est la seule pièce dont le nom annonce l'isolation, et c'est le piège classique : on achète un puffer en croyant acheter une protection contre la pluie. Chaleur et imperméabilité sont deux achats différents ; décidez lequel des deux vous manque avant de regarder le prix. Entre la PARKER à 189,90 $ et le puffer à 279,90 $, l'écart de 90 $ correspond à cette différence, pas à une différence de qualité.</p>
+        <p>Un détail de nommage aide à se repérer : la MERASSEN porte un <strong>M</strong> dans son intitulé, ce qui indique en général une coupe homme sur ce type de catalogue — à confirmer sur la fiche, comme le tableau de mesures. Quatorze vestes encadrées entre 189,90 $ et 689,90 $, sans trou de gamme, signifient que la question n'est jamais de trouver moins cher, mais de savoir quelle couche manque au moment où vous commandez.</p>
+        <h2>Devise, livraison et collection</h2>
+        <p>Deux points pratiques, tirés de la page : les prix sont affichés en dollars et la livraison offerte annoncée concerne les États-Unis, à partir de <strong>150 $</strong> de commande. Si vous commandez depuis la France, vérifiez la devise et les frais réels avant de valider, plutôt que de comparer des dollars à un budget en euros. La page annonce par ailleurs la collection automne-hiver 2026-2027, avec un slogan qui résume bien le catalogue : la saison change, pas les pièces. Le seuil de 150 $ correspond d'ailleurs à une veste d'entrée de gamme : une seule PARKER suffit à le franchir, ce qui rend la livraison offerte facile à atteindre sans ajouter d'accessoire.</p>
+        <h2>Avant de commander</h2>
+        <ul>
+            <li>Lisez le nom avant le prix : GORE-TEX, 3L, PUFFER et 1/4 sont les quatre seules indications techniques de la liste.</li>
+            <li>Écrivez ce que vous possédez déjà — une membrane, une doudoune, une couche intermédiaire — et achetez ce qui manque, pas ce qui est le plus cher.</li>
+            <li>Avant de payer 689,90 $, comparez avec la MERASSEN à 549,90 $ et lisez la fiche pour savoir ce que la version trois couches apporte.</li>
+            <li>Vérifiez la devise et les frais de livraison : les prix sont en dollars et l'offre de livraison gratuite annoncée vaut pour les États-Unis à partir de 150 $.</li>
+            <li>Ne prenez pas un puffer pour une veste de pluie : l'isolation et la membrane sont deux achats distincts.</li>
+        </ul>
+        <blockquote><p>Une veste ne s'achète pas au prix mais à la couche qui manque dans le placard.</p></blockquote>
+        <h2>L'ordre d'achat</h2>
+        <p>Si vous partez de zéro : une membrane d'abord, et la MERASSEN à 549,90 $ ou la HURON à 689,90 $ sont les deux seules entrées clairement étiquetées comme telles. Si vous avez déjà une veste imperméable : la KLYNE 1/4 à 259,90 $ avant tout le reste. Si vous avez froid mais que vous êtes déjà couvert : la PUFFER GRDT à 279,90 $, et la PARKER à 189,90 $ comme première veste si le budget est la contrainte principale.</p>
+        <div class="cta">
+            <p><a class="btn" href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=131801O28i_arJYvkpsnzPf8c8hYz2CiO_bzu5JZlPcwpBxlv0IJ_bb87T_a5sWhn7DeBYJwNJ5r00NhpavK7umlRxRImIEmutsOJJ_bAZQ_c_c&new=https%3A%2F%2Fpicture-organic-clothing.com" target="_blank" rel="sponsored nofollow noopener">Voir la boutique Picture Organic Clothing</a></p>
+        </div>
+        <p>La collection est large et les prix montent par paliers de dix dollars entre 229,90 $ et 289,90 $, ce qui rend la comparaison facile une fois la couche choisie. Commencez par la couche, terminez par la couleur : c'est l'ordre qui évite d'acheter deux vestes pour le même usage. Les modèles sans indication de membrane ne sont pas forcément moins techniques pour autant : l'information est sur la fiche, pas dans le nom.</p>
+        <p style="font-size:13px;color:#888;">Picture Organic Clothing 的內容與價格以官網即時顯示為準（<a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=131801O28i_arJYvkpsnzPf8c8hYz2CiO_bzu5JZlPcwpBxlv0IJ_bb87T_a5sWhn7DeBYJwNJ5r00NhpavK7umlRxRImIEmutsOJJ_bAZQ_c_c&new=https%3A%2F%2Fpicture-organic-clothing.com" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+</article>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="foot-grid">
+            <div class="foot-col">
+                <h4>Sundial Reviews</h4>
+                <p>Warm, honest reviews for home, kitchen, style and beauty, written for readers in Europe and North America.</p>
+            </div>
+            <div class="foot-col">
+                <h4>Categories</h4>
+                <a href="../index.html#cats-sec">Kitchen &amp; Table</a>
+                <a href="../index.html#cats-sec">Home &amp; Living</a>
+                <a href="../index.html#cats-sec">Style</a>
+                <a href="../index.html#cats-sec">Beauty &amp; Tools</a>
+            </div>
+            <div class="foot-col">
+                <h4>Pages</h4>
+                <a href="../index.html#home">Home</a>
+                <a href="../index.html#reads">All Reviews</a>
+                <a href="../index.html#about">About Us</a>
+            </div>
+            <div class="foot-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="copyright">&copy; 2026 Sundial Reviews. All Rights Reserved.</div>
+    </div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CarParts.com: How to Buy the Right Replacement Part | Sundial Reviews</title>
+    <meta name="description" content="How to shop CarParts.com by assembly rather than part name: the categories that cover most repairs, when a kit beats a single part, and how returns work.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bungee&family=Baloo+2:wght@500;600;700;800&family=Karla:ital,wght@0,400;0,500;0,700;1,400&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        :root {
+            --cream: #F7E9CB;
+            --paper: #FCF5E4;
+            --rust: #C1552E;
+            --mustard: #E2A61C;
+            --teal: #2E7B78;
+            --brown: #432F1F;
+            --brown-soft: #6E5439;
+            --t: all .25s ease;
+        }
+        body {
+            font-family: 'Karla', sans-serif;
+            background: var(--paper);
+            color: var(--brown);
+            line-height: 1.75;
+        }
+        h1, h2 {
+            font-family: 'Bungee', cursive;
+            font-weight: 400;
+            line-height: 1.08;
+            letter-spacing: .5px;
+        }
+        h3, h4 {
+            font-family: 'Baloo 2', sans-serif;
+            font-weight: 700;
+            line-height: 1.2;
+        }
+        .container {
+            max-width: 1060px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+        .stripe {
+            background: repeating-linear-gradient(90deg, var(--rust) 0 22px, var(--mustard) 22px 44px, var(--teal) 44px 66px, var(--brown) 66px 88px);
+            height: 8px;
+        }
+        header {
+            background: var(--cream);
+            border-bottom: 3px solid var(--brown);
+            position: sticky;
+            top: 0;
+            z-index: 99;
+        }
+        .nav-wrap {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            height: 78px;
+        }
+        .logo {
+            font-family: 'Bungee', cursive;
+            font-size: 24px;
+            color: var(--rust);
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        .logo .sun {
+            width: 24px;
+            height: 24px;
+            border-radius: 50%;
+            background: repeating-conic-gradient(var(--mustard) 0deg 20deg, var(--rust) 20deg 40deg);
+            box-shadow: 0 0 0 3px var(--brown);
+        }
+        .nav-links a {
+            font-family: 'Baloo 2', sans-serif;
+            font-weight: 700;
+            font-size: 15px;
+            text-decoration: none;
+            margin-left: 22px;
+            color: var(--brown);
+            padding: 6px 14px;
+            border-radius: 999px;
+            transition: var(--t);
+        }
+        .nav-links a:hover { background: var(--mustard); }
+        article {
+            max-width: 780px;
+            margin: 48px auto 0;
+        }
+        .chip {
+            display: inline-block;
+            background: var(--brown);
+            color: var(--cream);
+            font-family: 'Baloo 2', sans-serif;
+            font-weight: 700;
+            font-size: 12.5px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            padding: 7px 16px;
+            border-radius: 999px;
+            margin-bottom: 20px;
+        }
+        article h1 {
+            font-size: 42px;
+            margin-bottom: 16px;
+        }
+        .byline {
+            font-family: 'Baloo 2', sans-serif;
+            font-weight: 700;
+            font-size: 13px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            color: var(--rust);
+            margin-bottom: 24px;
+        }
+        article p {
+            font-size: 17px;
+            color: var(--brown-soft);
+            margin-bottom: 20px;
+        }
+        article h2 {
+            font-size: 28px;
+            margin: 40px 0 14px;
+            color: var(--brown);
+        }
+        article strong {
+            color: var(--brown);
+        }
+        article a {
+            color: var(--rust-deep);
+            text-decoration: underline;
+            text-decoration-thickness: 2px;
+            text-underline-offset: 3px;
+        }
+        article a:hover {
+            color: var(--rust);
+        }
+        article ul {
+            margin: 0 0 20px 22px;
+        }
+        article li {
+            margin-bottom: 9px;
+            font-size: 16px;
+        }
+        .note {
+            background: var(--cream);
+            border: 3px solid var(--brown);
+            border-radius: 20px;
+            padding: 22px 26px;
+            margin: 28px 0;
+            box-shadow: 5px 5px 0 var(--mustard);
+        }
+        .note h4 {
+            font-size: 17px;
+            margin-bottom: 8px;
+            color: var(--rust);
+        }
+        .note p {
+            margin: 0;
+            font-size: 15.5px;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 26px 0;
+            background: #fff;
+            border: 3px solid var(--brown);
+            border-radius: 16px;
+            overflow: hidden;
+            box-shadow: 6px 6px 0 var(--brown);
+        }
+        th, td {
+            padding: 13px 16px;
+            text-align: left;
+            font-size: 15px;
+        }
+        th {
+            background: var(--mustard);
+            font-family: 'Baloo 2', sans-serif;
+            font-weight: 700;
+            color: var(--brown);
+        }
+        td {
+            border-top: 2px solid var(--cream);
+        }
+        .verdict {
+            background: var(--teal);
+            border: 3px solid var(--brown);
+            border-radius: 26px;
+            padding: 34px;
+            margin: 36px 0;
+            text-align: center;
+            box-shadow: 7px 7px 0 var(--brown);
+        }
+        .verdict h4 {
+            font-family: 'Baloo 2', sans-serif;
+            font-size: 14px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            color: var(--mustard);
+            margin-bottom: 6px;
+        }
+        .verdict .n {
+            font-family: 'Bungee', cursive;
+            font-size: 40px;
+            color: var(--cream);
+        }
+        .verdict p {
+            color: #D7E9E7;
+            margin: 14px 0 0;
+            font-size: 16px;
+        }
+        .pros-cons {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 22px;
+            margin: 36px 0;
+        }
+        .pros, .cons {
+            border: 3px solid var(--brown);
+            border-radius: 22px;
+            padding: 26px;
+            box-shadow: 5px 5px 0 var(--brown);
+        }
+        .pros { background: #E7F0DD; }
+        .cons { background: #FBE6D3; }
+        .pros h3, .cons h3 {
+            font-size: 19px;
+            margin-bottom: 14px;
+        }
+        .pros h3 { color: #3f6b28; }
+        .cons h3 { color: #a04e22; }
+        .pros li, .cons li {
+            margin-left: 18px;
+            font-size: 15px;
+            margin-bottom: 8px;
+        }
+        .cta {
+            background: var(--cream);
+            border: 3px solid var(--brown);
+            border-radius: 26px;
+            padding: 42px 32px;
+            margin: 46px 0;
+            text-align: center;
+            box-shadow: 8px 8px 0 var(--rust);
+        }
+        .cta h3 {
+            font-size: 27px;
+            margin-bottom: 10px;
+        }
+        .cta p {
+            color: var(--brown-soft);
+            font-size: 15px;
+            margin-bottom: 24px;
+        }
+        .btn {
+            display: inline-block;
+            font-family: 'Baloo 2', sans-serif;
+            font-weight: 700;
+            font-size: 17px;
+            text-decoration: none;
+            padding: 16px 38px;
+            border-radius: 999px;
+            background: var(--rust);
+            color: var(--cream);
+            border: 3px solid var(--brown);
+            box-shadow: 5px 5px 0 var(--brown);
+            transition: var(--t);
+        }
+        .btn:hover {
+            transform: translate(-2px, -2px);
+            box-shadow: 8px 8px 0 var(--brown);
+        }
+        .related {
+            margin-top: 54px;
+        }
+        .related h2 {
+            font-size: 23px;
+            margin-bottom: 18px;
+        }
+        .related a {
+            display: block;
+            background: #fff;
+            border: 3px solid var(--brown);
+            border-radius: 16px;
+            padding: 16px 22px;
+            margin-bottom: 14px;
+            text-decoration: none;
+            font-family: 'Baloo 2', sans-serif;
+            font-weight: 700;
+            font-size: 16px;
+            color: var(--brown);
+            box-shadow: 5px 5px 0 var(--mustard);
+            transition: var(--t);
+        }
+        .related a:hover { transform: translate(-2px, -2px); box-shadow: 7px 7px 0 var(--rust); color: var(--rust); }
+        footer {
+            background: var(--brown);
+            color: var(--cream);
+            margin-top: 56px;
+            padding: 52px 0 28px;
+        }
+        .foot-grid {
+            display: grid;
+            grid-template-columns: 2fr 1fr 1fr 1fr;
+            gap: 34px;
+            margin-bottom: 34px;
+        }
+        .foot-col h4 {
+            font-family: 'Baloo 2', sans-serif;
+            font-size: 17px;
+            color: var(--mustard);
+            margin-bottom: 16px;
+        }
+        .foot-col p, .foot-col a {
+            color: #E4D3B4;
+            font-size: 14.5px;
+        }
+        .foot-col a {
+            display: block;
+            text-decoration: none;
+            margin-bottom: 9px;
+            transition: var(--t);
+        }
+        .foot-col a:hover { color: var(--mustard); }
+        .copyright {
+            text-align: center;
+            color: #C9B491;
+            font-size: 13px;
+            padding-top: 22px;
+            border-top: 1px solid rgba(247, 233, 203, .18);
+        }
+        @media(max-width:768px) {
+            article h1 {
+                font-size: 31px;
+            }
+            article h2 {
+                font-size: 24px;
+            }
+            .pros-cons {
+                grid-template-columns: 1fr;
+            }
+            .foot-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+            .nav-links {
+                display: none;
+            }
+        }
+        @media(max-width:560px) {
+            .foot-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+<div class="stripe"></div>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo"><span class="sun"></span>Sundial</a>
+        <nav class="nav-links">
+            <a href="../index.html#home">Home</a>
+            <a href="../index.html#reads">Reviews</a>
+            <a href="../index.html#about">About</a>
+            <a href="../index.html#privacy">Privacy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container">
+<article>
+    <span class="chip">Auto Parts</span>
+    <h1>CarParts.com: How to Buy the Right Replacement Part</h1>
+    <p class="byline"><time datetime="2026-09-17">Published September 17, 2026</time></p>
+
+
+        <p>CarParts.com is organised the way a repair actually happens: by the assembly that failed, not by the manufacturer that made it. The homepage leads with bumper covers, headlights, mirrors, brake disc and pad kits, radiators, tail lights, grille assemblies, shocks and struts, control arms and catalytic converters, and then drops into maintenance and car care for the things that wear out on schedule rather than all at once. That structure is the whole shopping method. You do not go looking for a part number; you go looking for the corner of the car that is broken, and you narrow from there until one listing matches your vehicle.</p>
+        <h2>Buy by assembly, not by part name</h2>
+        <p>The difference matters most on body parts. A front-end hit usually needs a bumper cover, a grille, a headlight and sometimes a mirror, and those are four separate categories on this site rather than one bumper section. Shopping them together is what stops the second order and the second shipping charge. Mechanical repairs work the other way: a brake job is one decision, because a disc and pad kit is sold as a set, while a suspension refresh is several decisions, because shocks and struts and control arms wear at different rates and are listed separately. Decide before you search whether you are replacing one failed part or refreshing a system, and the category list stops looking like a menu.</p>
+        <h2>The categories that cover most repairs</h2>
+        <table>
+            <thead><tr><th>Category</th><th>What it covers</th><th>When you need it</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Bumper covers, grilles, mirrors</td><td>Front-end panels and housings</td><td>After an impact or a cracked housing</td></tr>
+            <tr>
+            <td>Headlights and tail lights</td><td>Lamp assemblies, not bulbs</td><td>When the lens is cracked or fogged</td></tr>
+            <tr>
+            <td>Brake disc and pad kits</td><td>Discs and pads as one set per axle</td><td>When the pedal pulses or the pads wear</td></tr>
+            <tr>
+            <td>Radiators and cooling parts</td><td>The cooling stack and its hoses</td><td>When the gauge climbs or coolant vanishes</td></tr>
+            <tr>
+            <td>Shocks, struts and control arms</td><td>Suspension and steering geometry</td><td>When the car floats or tyres wear unevenly</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=62b2tqUVDWf53cuNrvZIZw_aGoGc3_bScifjfxAXe98yDBpBCwn6GeYTzzjMB5XWPD_bZMT1JfplgCmkfspaS5Cu59bZThQUqKvCqHAgQ_c_c&new=https%3A%2F%2Fwww.carparts.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop Carparts</a>.</p>
+        <p>Read that table as a diagnostic order rather than a shopping list. A pulsing pedal is a brake kit, not a caliper; a car that floats over a crest is a strut, not an alignment; a lens full of condensation is an assembly, not a bulb. Getting the diagnosis right before you order is worth more than any discount on the site, because the wrong part costs a return, a second wait and a second fitting charge. Write down the symptom, the corner of the car and when it appears, then search once.</p>
+        <h2>Kits versus single parts</h2>
+        <p>Where the store sells a kit, buy the kit. Brake discs and pads are the obvious case: they wear together, a pad that is bedded to an old disc will not bed the same way to a new one, and a kit removes the risk of ordering two parts that do not match. The same logic applies to suspension work done in pairs, since a new strut on one side and a worn one on the other changes how the car sits and steers. Single parts make sense when only one component has failed and the rest has measurable life left, which is usually true of a mirror, a lamp or a single control arm.</p>
+        <h2>What the membership actually adds</h2>
+        <ul>
+            <li>CarParts+ Gold advertises free shipping on more than a million parts, 60-day returns and other member terms.</li>
+            <li>The store's credit card offers 3% cashback rewards on CarParts.com purchases, with a prequalification step that the site says does not affect your credit score.</li>
+            <li>Shipping protection is offered at checkout as an add-on, so it is a choice rather than something built into the price.</li>
+            <li>Seasonal promotions, such as the holiday gifting campaign on the homepage, change what is discounted without changing what is stocked.</li>
+        </ul>
+        <p>Membership only pays if you buy more than once in a year. The free-shipping element is the one that changes the maths on a heavy part, because a bumper cover or a radiator is bulky and the shipping line is where a cheap part stops being cheap. The 60-day return window is the more useful benefit if you are diagnosing a fault yourself, since it gives you time to fit a part, find that the noise is still there, and send it back rather than write it off. If you are buying one mirror and you are confident about the fit, skip the membership and pay the shipping.</p>
+        <blockquote><p>Diagnose first, order second, and buy the pair or the kit when the part wears in pairs.</p></blockquote>
+        <h2>Fitment and returns</h2>
+        <p>Every listing is a part for a specific vehicle, and the commonest reason a return happens is that the buyer ordered for the model rather than for the exact year, trim and engine. Check those three details against the listing before you pay, and compare the shape of the part in the photograph with the part on your car, because facelift models often share a name and nothing else. Test-fit body panels before you paint or seal them, and keep the packaging until the part is on and the car has been driven. A part that has been modified, painted or fitted is much harder to return than one that is still in its box.</p>
+        <h2>What to skip</h2>
+        <p>Skip cosmetic upgrades while a mechanical fault is unresolved. Skip buying a single shock or strut when the opposite side is original, and skip a pad-only order if the discs are scored. Skip the shipping protection on a small, cheap, low-risk part and consider it on anything bulky or fragile. Skip the seasonal promotions unless the item you already needed is in them, because a discount on a part you cannot use is not a saving. And skip ordering two candidate parts to return one, since the return window is generous but the shipping is not free in both directions.</p>
+        <h2>The short version</h2>
+        <p>Start from the symptom, find the assembly, and buy the set when the components wear together. Confirm the part against your exact year, trim and engine rather than the model name, and treat the membership as a shipping and returns decision rather than a discount. CarParts.com sets prices per part and per vehicle, so the listing is the only price that counts.</p>
+        <div class="cta">
+            <p><a class="btn" href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=62b2tqUVDWf53cuNrvZIZw_aGoGc3_bScifjfxAXe98yDBpBCwn6GeYTzzjMB5XWPD_bZMT1JfplgCmkfspaS5Cu59bZThQUqKvCqHAgQ_c_c&new=https%3A%2F%2Fwww.carparts.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop CarParts.com</a></p>
+        </div>
+        <p>Parts shopping is mostly diagnosis, and the store is laid out to support that: assemblies first, kits where they exist, and a returns window long enough to correct a mistake. Check fitment against your own vehicle and read the live listing before you pay.</p>
+        <p style="font-size:13px;color:#888;">Carparts 的內容與價格以官網即時顯示為準（<a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=62b2tqUVDWf53cuNrvZIZw_aGoGc3_bScifjfxAXe98yDBpBCwn6GeYTzzjMB5XWPD_bZMT1JfplgCmkfspaS5Cu59bZThQUqKvCqHAgQ_c_c&new=https%3A%2F%2Fwww.carparts.com%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+</article>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="foot-grid">
+            <div class="foot-col">
+                <h4>Sundial Reviews</h4>
+                <p>Warm, honest reviews for home, kitchen, style and beauty, written for readers in Europe and North America.</p>
+            </div>
+            <div class="foot-col">
+                <h4>Categories</h4>
+                <a href="../index.html#cats-sec">Kitchen &amp; Table</a>
+                <a href="../index.html#cats-sec">Home &amp; Living</a>
+                <a href="../index.html#cats-sec">Style</a>
+                <a href="../index.html#cats-sec">Beauty &amp; Tools</a>
+            </div>
+            <div class="foot-col">
+                <h4>Pages</h4>
+                <a href="../index.html#home">Home</a>
+                <a href="../index.html#reads">All Reviews</a>
+                <a href="../index.html#about">About Us</a>
+            </div>
+            <div class="foot-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="copyright">&copy; 2026 Sundial Reviews. All Rights Reserved.</div>
+    </div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bike Athletic: Which Vintage Piece to Buy First | Sundial Reviews</title>
+    <meta name="description" content="A practical guide to the Bike Athletic range: what the vintage jock, jersey and long john actually do, how the 3-4-5 multi-buy works, and what to skip.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bungee&family=Baloo+2:wght@500;600;700;800&family=Karla:ital,wght@0,400;0,500;0,700;1,400&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        :root {
+            --cream: #F7E9CB;
+            --paper: #FCF5E4;
+            --rust: #C1552E;
+            --mustard: #E2A61C;
+            --teal: #2E7B78;
+            --brown: #432F1F;
+            --brown-soft: #6E5439;
+            --t: all .25s ease;
+        }
+        body {
+            font-family: 'Karla', sans-serif;
+            background: var(--paper);
+            color: var(--brown);
+            line-height: 1.75;
+        }
+        h1, h2 {
+            font-family: 'Bungee', cursive;
+            font-weight: 400;
+            line-height: 1.08;
+            letter-spacing: .5px;
+        }
+        h3, h4 {
+            font-family: 'Baloo 2', sans-serif;
+            font-weight: 700;
+            line-height: 1.2;
+        }
+        .container {
+            max-width: 1060px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+        .stripe {
+            background: repeating-linear-gradient(90deg, var(--rust) 0 22px, var(--mustard) 22px 44px, var(--teal) 44px 66px, var(--brown) 66px 88px);
+            height: 8px;
+        }
+        header {
+            background: var(--cream);
+            border-bottom: 3px solid var(--brown);
+            position: sticky;
+            top: 0;
+            z-index: 99;
+        }
+        .nav-wrap {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            height: 78px;
+        }
+        .logo {
+            font-family: 'Bungee', cursive;
+            font-size: 24px;
+            color: var(--rust);
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        .logo .sun {
+            width: 24px;
+            height: 24px;
+            border-radius: 50%;
+            background: repeating-conic-gradient(var(--mustard) 0deg 20deg, var(--rust) 20deg 40deg);
+            box-shadow: 0 0 0 3px var(--brown);
+        }
+        .nav-links a {
+            font-family: 'Baloo 2', sans-serif;
+            font-weight: 700;
+            font-size: 15px;
+            text-decoration: none;
+            margin-left: 22px;
+            color: var(--brown);
+            padding: 6px 14px;
+            border-radius: 999px;
+            transition: var(--t);
+        }
+        .nav-links a:hover { background: var(--mustard); }
+        article {
+            max-width: 780px;
+            margin: 48px auto 0;
+        }
+        .chip {
+            display: inline-block;
+            background: var(--brown);
+            color: var(--cream);
+            font-family: 'Baloo 2', sans-serif;
+            font-weight: 700;
+            font-size: 12.5px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            padding: 7px 16px;
+            border-radius: 999px;
+            margin-bottom: 20px;
+        }
+        article h1 {
+            font-size: 42px;
+            margin-bottom: 16px;
+        }
+        .byline {
+            font-family: 'Baloo 2', sans-serif;
+            font-weight: 700;
+            font-size: 13px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            color: var(--rust);
+            margin-bottom: 24px;
+        }
+        article p {
+            font-size: 17px;
+            color: var(--brown-soft);
+            margin-bottom: 20px;
+        }
+        article h2 {
+            font-size: 28px;
+            margin: 40px 0 14px;
+            color: var(--brown);
+        }
+        article strong {
+            color: var(--brown);
+        }
+        article a {
+            color: var(--rust-deep);
+            text-decoration: underline;
+            text-decoration-thickness: 2px;
+            text-underline-offset: 3px;
+        }
+        article a:hover {
+            color: var(--rust);
+        }
+        article ul {
+            margin: 0 0 20px 22px;
+        }
+        article li {
+            margin-bottom: 9px;
+            font-size: 16px;
+        }
+        .note {
+            background: var(--cream);
+            border: 3px solid var(--brown);
+            border-radius: 20px;
+            padding: 22px 26px;
+            margin: 28px 0;
+            box-shadow: 5px 5px 0 var(--mustard);
+        }
+        .note h4 {
+            font-size: 17px;
+            margin-bottom: 8px;
+            color: var(--rust);
+        }
+        .note p {
+            margin: 0;
+            font-size: 15.5px;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 26px 0;
+            background: #fff;
+            border: 3px solid var(--brown);
+            border-radius: 16px;
+            overflow: hidden;
+            box-shadow: 6px 6px 0 var(--brown);
+        }
+        th, td {
+            padding: 13px 16px;
+            text-align: left;
+            font-size: 15px;
+        }
+        th {
+            background: var(--mustard);
+            font-family: 'Baloo 2', sans-serif;
+            font-weight: 700;
+            color: var(--brown);
+        }
+        td {
+            border-top: 2px solid var(--cream);
+        }
+        .verdict {
+            background: var(--teal);
+            border: 3px solid var(--brown);
+            border-radius: 26px;
+            padding: 34px;
+            margin: 36px 0;
+            text-align: center;
+            box-shadow: 7px 7px 0 var(--brown);
+        }
+        .verdict h4 {
+            font-family: 'Baloo 2', sans-serif;
+            font-size: 14px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            color: var(--mustard);
+            margin-bottom: 6px;
+        }
+        .verdict .n {
+            font-family: 'Bungee', cursive;
+            font-size: 40px;
+            color: var(--cream);
+        }
+        .verdict p {
+            color: #D7E9E7;
+            margin: 14px 0 0;
+            font-size: 16px;
+        }
+        .pros-cons {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 22px;
+            margin: 36px 0;
+        }
+        .pros, .cons {
+            border: 3px solid var(--brown);
+            border-radius: 22px;
+            padding: 26px;
+            box-shadow: 5px 5px 0 var(--brown);
+        }
+        .pros { background: #E7F0DD; }
+        .cons { background: #FBE6D3; }
+        .pros h3, .cons h3 {
+            font-size: 19px;
+            margin-bottom: 14px;
+        }
+        .pros h3 { color: #3f6b28; }
+        .cons h3 { color: #a04e22; }
+        .pros li, .cons li {
+            margin-left: 18px;
+            font-size: 15px;
+            margin-bottom: 8px;
+        }
+        .cta {
+            background: var(--cream);
+            border: 3px solid var(--brown);
+            border-radius: 26px;
+            padding: 42px 32px;
+            margin: 46px 0;
+            text-align: center;
+            box-shadow: 8px 8px 0 var(--rust);
+        }
+        .cta h3 {
+            font-size: 27px;
+            margin-bottom: 10px;
+        }
+        .cta p {
+            color: var(--brown-soft);
+            font-size: 15px;
+            margin-bottom: 24px;
+        }
+        .btn {
+            display: inline-block;
+            font-family: 'Baloo 2', sans-serif;
+            font-weight: 700;
+            font-size: 17px;
+            text-decoration: none;
+            padding: 16px 38px;
+            border-radius: 999px;
+            background: var(--rust);
+            color: var(--cream);
+            border: 3px solid var(--brown);
+            box-shadow: 5px 5px 0 var(--brown);
+            transition: var(--t);
+        }
+        .btn:hover {
+            transform: translate(-2px, -2px);
+            box-shadow: 8px 8px 0 var(--brown);
+        }
+        .related {
+            margin-top: 54px;
+        }
+        .related h2 {
+            font-size: 23px;
+            margin-bottom: 18px;
+        }
+        .related a {
+            display: block;
+            background: #fff;
+            border: 3px solid var(--brown);
+            border-radius: 16px;
+            padding: 16px 22px;
+            margin-bottom: 14px;
+            text-decoration: none;
+            font-family: 'Baloo 2', sans-serif;
+            font-weight: 700;
+            font-size: 16px;
+            color: var(--brown);
+            box-shadow: 5px 5px 0 var(--mustard);
+            transition: var(--t);
+        }
+        .related a:hover { transform: translate(-2px, -2px); box-shadow: 7px 7px 0 var(--rust); color: var(--rust); }
+        footer {
+            background: var(--brown);
+            color: var(--cream);
+            margin-top: 56px;
+            padding: 52px 0 28px;
+        }
+        .foot-grid {
+            display: grid;
+            grid-template-columns: 2fr 1fr 1fr 1fr;
+            gap: 34px;
+            margin-bottom: 34px;
+        }
+        .foot-col h4 {
+            font-family: 'Baloo 2', sans-serif;
+            font-size: 17px;
+            color: var(--mustard);
+            margin-bottom: 16px;
+        }
+        .foot-col p, .foot-col a {
+            color: #E4D3B4;
+            font-size: 14.5px;
+        }
+        .foot-col a {
+            display: block;
+            text-decoration: none;
+            margin-bottom: 9px;
+            transition: var(--t);
+        }
+        .foot-col a:hover { color: var(--mustard); }
+        .copyright {
+            text-align: center;
+            color: #C9B491;
+            font-size: 13px;
+            padding-top: 22px;
+            border-top: 1px solid rgba(247, 233, 203, .18);
+        }
+        @media(max-width:768px) {
+            article h1 {
+                font-size: 31px;
+            }
+            article h2 {
+                font-size: 24px;
+            }
+            .pros-cons {
+                grid-template-columns: 1fr;
+            }
+            .foot-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+            .nav-links {
+                display: none;
+            }
+        }
+        @media(max-width:560px) {
+            .foot-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+<div class="stripe"></div>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo"><span class="sun"></span>Sundial</a>
+        <nav class="nav-links">
+            <a href="../index.html#home">Home</a>
+            <a href="../index.html#reads">Reviews</a>
+            <a href="../index.html#about">About</a>
+            <a href="../index.html#privacy">Privacy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container">
+<article>
+    <span class="chip">Cycling</span>
+    <h1>Bike Athletic: Which Vintage Piece to Buy First</h1>
+    <p class="byline"><time datetime="2026-11-18">Published November 18, 2026</time></p>
+
+
+        <p>Bike Athletic still makes the gear most sportswear brands quietly dropped: a lace-up long john, a sleeveless practice jersey, a jockstrap you tighten with laces, and a thick ribbed crew sock. The catalogue is short enough to read in one sitting, the colours are plain, and almost every item is built to be bought in threes and fours rather than singly. That last detail is the whole store. The pricing on this site rewards buying more of one family, not buying one of everything, so the sensible way to shop is to find the single piece you will wear and then decide how deep to go.</p>
+        <h2>What the shop actually stocks</h2>
+        <p>The range splits into two halves. On the practice side there is the Sleeveless Practice Jersey, the Short Sleeve Practice Jersey, the Vintage Lace-up Long Johns and the Vintage Crew Socks. On the underwear side the Vintage Lace-up Jockstrap, the 1980s Vintage Jockstrap and the Peek-a-boo Jock Short sit together under a jocks-and-underwear heading that also carries the buying tiers. That is the entire store: two jerseys, one base layer, one sock, and a small family of jocks. There is no footwear, no outerwear and no training equipment, so if you arrived looking for shoes you are on the wrong site, and knowing that saves you a scroll. The narrowness is the point: nothing here is a compromise between sportswear and fashion.</p>
+        <h2>Three pieces worth starting with</h2>
+        <table>
+            <thead><tr><th>Piece</th><th>What it is for</th><th>Price on the page</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Vintage Lace-up Long Johns</td><td>The base layer the rest of the range is cut around.</td><td>$48</td></tr>
+            <tr>
+            <td>Sleeveless Practice Jersey</td><td>The piece most people end up wearing off the field too.</td><td>$34</td></tr>
+            <tr>
+            <td>Vintage Crew Socks</td><td>The cheapest honest test of fit and fabric.</td><td>$12</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=fe97rGdSM03djOfGedHsD4rNkoFe5drbLIeIlUbhnFFAjkmZPblhQfglPP4iKw3W4et1SWJp7FB2CP3erNcPGLMM9jB8Pe5RXLumvA_c_c&new=https%3A%2F%2Fwww.bikeathletic.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop Bikeathletic</a>.</p>
+        <p>Buy the long johns if you want the item that explains the brand, the jersey if you want something you will reach for weekly, and the socks if you are only curious. All three are cut in the same vintage register, so once you know how one of them sits on you, the sizing on the others stops being guesswork. If you are ordering for a season rather than a single session, the jersey and the socks are the two that survive the most washes, and the long johns are the one that justifies its price on the coldest weeks only.</p>
+        <h2>How the multi-buy actually works</h2>
+        <ul>
+            <li>Jocks and underwear are tiered: three pieces take 20% off, four take 25%, five or more take 30%.</li>
+            <li>The tiers apply to full-price items only, so a reduced piece will not lift you into the next level.</li>
+            <li>U.S. shipping is free on all orders with the code on the site, so there is no threshold to chase.</li>
+            <li>The tier is counted within the family, so three jocks make the efficient basket — not one of everything.</li>
+        </ul>
+        <p>Do the arithmetic before you check out. Three full-price pieces already earn 20%, and the fourth adds five more points for one extra item. That is the sweet spot for a first order, because it gets you the real discount without committing to a fifth piece in a size you have never worn. Buying five to reach 30% only makes sense when you already know the fit and you are restocking a jock you wear several times a week. If you are new, buy two, wear them for a fortnight, and come back for the rest once you know whether the cut suits you.</p>
+        <h2>Fit, fabric and the vintage cut</h2>
+        <p>These are not modern compression garments and should not be sized like them. The long johns lace up, which means the fit is adjustable rather than elasticated, and the jocks are built the way they were in the era the designs come from: a wide waistband, a pouch that sits forward, and straps that carry the support instead of a stretch panel. Order the size you actually wear in sportswear and expect a closer, shorter cut than a contemporary base layer. The socks are the exception, since a ribbed crew forgives half a size either way, and they are the safest first purchase if you are buying for someone else.</p>
+        <blockquote><p>Order the size you actually wear, not the size you plan to wear after a good season.</p></blockquote>
+        <h2>If it is a gift</h2>
+        <p>The store leans into gifting with a gift card it presents as the gift that keeps on giving, and for this range that is the honest answer rather than a cop-out. Jocks, long johns and jerseys are fit-sensitive in a way socks are not, and a size guessed wrong is a size the recipient has to exchange. If you want to give an actual object instead, give the crew socks and pair them with the card, or buy the jersey one size up and let them wear it loose. Do not buy two jock styles as a present for someone whose fit you do not know.</p>
+        <h2>What to skip</h2>
+        <p>Skip the gift card unless you genuinely do not know the size, because it turns a simple purchase into a decision someone else has to make later, and this range is cheap enough that guessing is usually the better trade. Skip the borderline colourways on a first order: the plain black and the classic white are the ones that get worn past the second wash. Skip stocking up to reach the top tier in a product you have never tried, because the extra five points on five pieces is worth less than the cost of five things that do not fit. And skip buying a second jersey style in the same order — sleeveless and short sleeve do the same job.</p>
+        <h2>The short version</h2>
+        <p>Start with one piece at full price, learn how the vintage cut sits on you, then come back and use the 3, 4 and 5 tiers on the family you already trust. Use the free-shipping code rather than chasing a spend threshold, and remember that the tier discount is a reason to buy more of what works, not a reason to experiment. Prices, codes and stock are set by the store and do change, so confirm the current listing before you order, and treat the tiers as a restocking tool rather than a first-purchase incentive.</p>
+        <div class="cta">
+            <p><a class="btn" href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=fe97rGdSM03djOfGedHsD4rNkoFe5drbLIeIlUbhnFFAjkmZPblhQfglPP4iKw3W4et1SWJp7FB2CP3erNcPGLMM9jB8Pe5RXLumvA_c_c&new=https%3A%2F%2Fwww.bikeathletic.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop Bike Athletic</a></p>
+        </div>
+        <p>A short catalogue, a clear multi-buy ladder and a fit that rewards ordering your real size — that is the whole decision. Check the live listing for price and availability, then buy the piece you will actually wear this season rather than the one that looks best in a photograph.</p>
+        <p style="font-size:13px;color:#888;">Bikeathletic 的內容與價格以官網即時顯示為準（<a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=fe97rGdSM03djOfGedHsD4rNkoFe5drbLIeIlUbhnFFAjkmZPblhQfglPP4iKw3W4et1SWJp7FB2CP3erNcPGLMM9jB8Pe5RXLumvA_c_c&new=https%3A%2F%2Fwww.bikeathletic.com%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+</article>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="foot-grid">
+            <div class="foot-col">
+                <h4>Sundial Reviews</h4>
+                <p>Warm, honest reviews for home, kitchen, style and beauty, written for readers in Europe and North America.</p>
+            </div>
+            <div class="foot-col">
+                <h4>Categories</h4>
+                <a href="../index.html#cats-sec">Kitchen &amp; Table</a>
+                <a href="../index.html#cats-sec">Home &amp; Living</a>
+                <a href="../index.html#cats-sec">Style</a>
+                <a href="../index.html#cats-sec">Beauty &amp; Tools</a>
+            </div>
+            <div class="foot-col">
+                <h4>Pages</h4>
+                <a href="../index.html#home">Home</a>
+                <a href="../index.html#reads">All Reviews</a>
+                <a href="../index.html#about">About Us</a>
+            </div>
+            <div class="foot-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="copyright">&copy; 2026 Sundial Reviews. All Rights Reserved.</div>
+    </div>
+</footer>
+</body>
+</html>

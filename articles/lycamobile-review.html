@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lycamobile France: choose data, not minutes | Sundial Reviews</title>
+    <meta name="description" content="The three Lycamobile France plans differ by data and roaming, not by calls. What 7.99, 8.99 and 11.99 euros buy, and which settings to change first.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bungee&family=Baloo+2:wght@500;600;700;800&family=Karla:ital,wght@0,400;0,500;0,700;1,400&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        :root {
+            --cream: #F7E9CB;
+            --paper: #FCF5E4;
+            --rust: #C1552E;
+            --mustard: #E2A61C;
+            --teal: #2E7B78;
+            --brown: #432F1F;
+            --brown-soft: #6E5439;
+            --t: all .25s ease;
+        }
+        body {
+            font-family: 'Karla', sans-serif;
+            background: var(--paper);
+            color: var(--brown);
+            line-height: 1.75;
+        }
+        h1, h2 {
+            font-family: 'Bungee', cursive;
+            font-weight: 400;
+            line-height: 1.08;
+            letter-spacing: .5px;
+        }
+        h3, h4 {
+            font-family: 'Baloo 2', sans-serif;
+            font-weight: 700;
+            line-height: 1.2;
+        }
+        .container {
+            max-width: 1060px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+        .stripe {
+            background: repeating-linear-gradient(90deg, var(--rust) 0 22px, var(--mustard) 22px 44px, var(--teal) 44px 66px, var(--brown) 66px 88px);
+            height: 8px;
+        }
+        header {
+            background: var(--cream);
+            border-bottom: 3px solid var(--brown);
+            position: sticky;
+            top: 0;
+            z-index: 99;
+        }
+        .nav-wrap {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            height: 78px;
+        }
+        .logo {
+            font-family: 'Bungee', cursive;
+            font-size: 24px;
+            color: var(--rust);
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        .logo .sun {
+            width: 24px;
+            height: 24px;
+            border-radius: 50%;
+            background: repeating-conic-gradient(var(--mustard) 0deg 20deg, var(--rust) 20deg 40deg);
+            box-shadow: 0 0 0 3px var(--brown);
+        }
+        .nav-links a {
+            font-family: 'Baloo 2', sans-serif;
+            font-weight: 700;
+            font-size: 15px;
+            text-decoration: none;
+            margin-left: 22px;
+            color: var(--brown);
+            padding: 6px 14px;
+            border-radius: 999px;
+            transition: var(--t);
+        }
+        .nav-links a:hover { background: var(--mustard); }
+        article {
+            max-width: 780px;
+            margin: 48px auto 0;
+        }
+        .chip {
+            display: inline-block;
+            background: var(--brown);
+            color: var(--cream);
+            font-family: 'Baloo 2', sans-serif;
+            font-weight: 700;
+            font-size: 12.5px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            padding: 7px 16px;
+            border-radius: 999px;
+            margin-bottom: 20px;
+        }
+        article h1 {
+            font-size: 42px;
+            margin-bottom: 16px;
+        }
+        .byline {
+            font-family: 'Baloo 2', sans-serif;
+            font-weight: 700;
+            font-size: 13px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            color: var(--rust);
+            margin-bottom: 24px;
+        }
+        article p {
+            font-size: 17px;
+            color: var(--brown-soft);
+            margin-bottom: 20px;
+        }
+        article h2 {
+            font-size: 28px;
+            margin: 40px 0 14px;
+            color: var(--brown);
+        }
+        article strong {
+            color: var(--brown);
+        }
+        article a {
+            color: var(--rust-deep);
+            text-decoration: underline;
+            text-decoration-thickness: 2px;
+            text-underline-offset: 3px;
+        }
+        article a:hover {
+            color: var(--rust);
+        }
+        article ul {
+            margin: 0 0 20px 22px;
+        }
+        article li {
+            margin-bottom: 9px;
+            font-size: 16px;
+        }
+        .note {
+            background: var(--cream);
+            border: 3px solid var(--brown);
+            border-radius: 20px;
+            padding: 22px 26px;
+            margin: 28px 0;
+            box-shadow: 5px 5px 0 var(--mustard);
+        }
+        .note h4 {
+            font-size: 17px;
+            margin-bottom: 8px;
+            color: var(--rust);
+        }
+        .note p {
+            margin: 0;
+            font-size: 15.5px;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 26px 0;
+            background: #fff;
+            border: 3px solid var(--brown);
+            border-radius: 16px;
+            overflow: hidden;
+            box-shadow: 6px 6px 0 var(--brown);
+        }
+        th, td {
+            padding: 13px 16px;
+            text-align: left;
+            font-size: 15px;
+        }
+        th {
+            background: var(--mustard);
+            font-family: 'Baloo 2', sans-serif;
+            font-weight: 700;
+            color: var(--brown);
+        }
+        td {
+            border-top: 2px solid var(--cream);
+        }
+        .verdict {
+            background: var(--teal);
+            border: 3px solid var(--brown);
+            border-radius: 26px;
+            padding: 34px;
+            margin: 36px 0;
+            text-align: center;
+            box-shadow: 7px 7px 0 var(--brown);
+        }
+        .verdict h4 {
+            font-family: 'Baloo 2', sans-serif;
+            font-size: 14px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            color: var(--mustard);
+            margin-bottom: 6px;
+        }
+        .verdict .n {
+            font-family: 'Bungee', cursive;
+            font-size: 40px;
+            color: var(--cream);
+        }
+        .verdict p {
+            color: #D7E9E7;
+            margin: 14px 0 0;
+            font-size: 16px;
+        }
+        .pros-cons {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 22px;
+            margin: 36px 0;
+        }
+        .pros, .cons {
+            border: 3px solid var(--brown);
+            border-radius: 22px;
+            padding: 26px;
+            box-shadow: 5px 5px 0 var(--brown);
+        }
+        .pros { background: #E7F0DD; }
+        .cons { background: #FBE6D3; }
+        .pros h3, .cons h3 {
+            font-size: 19px;
+            margin-bottom: 14px;
+        }
+        .pros h3 { color: #3f6b28; }
+        .cons h3 { color: #a04e22; }
+        .pros li, .cons li {
+            margin-left: 18px;
+            font-size: 15px;
+            margin-bottom: 8px;
+        }
+        .cta {
+            background: var(--cream);
+            border: 3px solid var(--brown);
+            border-radius: 26px;
+            padding: 42px 32px;
+            margin: 46px 0;
+            text-align: center;
+            box-shadow: 8px 8px 0 var(--rust);
+        }
+        .cta h3 {
+            font-size: 27px;
+            margin-bottom: 10px;
+        }
+        .cta p {
+            color: var(--brown-soft);
+            font-size: 15px;
+            margin-bottom: 24px;
+        }
+        .btn {
+            display: inline-block;
+            font-family: 'Baloo 2', sans-serif;
+            font-weight: 700;
+            font-size: 17px;
+            text-decoration: none;
+            padding: 16px 38px;
+            border-radius: 999px;
+            background: var(--rust);
+            color: var(--cream);
+            border: 3px solid var(--brown);
+            box-shadow: 5px 5px 0 var(--brown);
+            transition: var(--t);
+        }
+        .btn:hover {
+            transform: translate(-2px, -2px);
+            box-shadow: 8px 8px 0 var(--brown);
+        }
+        .related {
+            margin-top: 54px;
+        }
+        .related h2 {
+            font-size: 23px;
+            margin-bottom: 18px;
+        }
+        .related a {
+            display: block;
+            background: #fff;
+            border: 3px solid var(--brown);
+            border-radius: 16px;
+            padding: 16px 22px;
+            margin-bottom: 14px;
+            text-decoration: none;
+            font-family: 'Baloo 2', sans-serif;
+            font-weight: 700;
+            font-size: 16px;
+            color: var(--brown);
+            box-shadow: 5px 5px 0 var(--mustard);
+            transition: var(--t);
+        }
+        .related a:hover { transform: translate(-2px, -2px); box-shadow: 7px 7px 0 var(--rust); color: var(--rust); }
+        footer {
+            background: var(--brown);
+            color: var(--cream);
+            margin-top: 56px;
+            padding: 52px 0 28px;
+        }
+        .foot-grid {
+            display: grid;
+            grid-template-columns: 2fr 1fr 1fr 1fr;
+            gap: 34px;
+            margin-bottom: 34px;
+        }
+        .foot-col h4 {
+            font-family: 'Baloo 2', sans-serif;
+            font-size: 17px;
+            color: var(--mustard);
+            margin-bottom: 16px;
+        }
+        .foot-col p, .foot-col a {
+            color: #E4D3B4;
+            font-size: 14.5px;
+        }
+        .foot-col a {
+            display: block;
+            text-decoration: none;
+            margin-bottom: 9px;
+            transition: var(--t);
+        }
+        .foot-col a:hover { color: var(--mustard); }
+        .copyright {
+            text-align: center;
+            color: #C9B491;
+            font-size: 13px;
+            padding-top: 22px;
+            border-top: 1px solid rgba(247, 233, 203, .18);
+        }
+        @media(max-width:768px) {
+            article h1 {
+                font-size: 31px;
+            }
+            article h2 {
+                font-size: 24px;
+            }
+            .pros-cons {
+                grid-template-columns: 1fr;
+            }
+            .foot-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+            .nav-links {
+                display: none;
+            }
+        }
+        @media(max-width:560px) {
+            .foot-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+<div class="stripe"></div>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo"><span class="sun"></span>Sundial</a>
+        <nav class="nav-links">
+            <a href="../index.html#home">Home</a>
+            <a href="../index.html#reads">Reviews</a>
+            <a href="../index.html#about">About</a>
+            <a href="../index.html#privacy">Privacy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container">
+<article>
+    <span class="chip">Lifestyle</span>
+    <h1>Lycamobile France: choose data, not minutes</h1>
+    <p class="byline"><time datetime="2026-10-25">Published October 25, 2026</time></p>
+
+
+        <p>If you are an English speaker living in France, the mobile decision is usually presented as a choice between brands. It is really a choice between data allowances, because every plan on this site includes <strong>unlimited calls and texts inside France</strong>. Lycamobile is a small operator running on Bouygues Telecom’s network, with no commitment and no cancellation fee, and the site sells three monthly plans that differ almost entirely in how much data they hand you and how much of it travels with you.</p>
+        <h2>Three plans, one real difference</h2>
+        <p>The 60 GB plan costs 7.99 euros per 30 days. The 200 GB plan is listed at 9.99 euros and billed at 8.99 euros per 30 days. The 350 GB plan, Lyca M, is 11.99 euros per 30 days. All three include unlimited national calls and SMS, all three include 5G, and all three include a free SIM or eSIM with free activation. The gap between the cheapest and the most expensive is four euros a month, which is the price of one coffee, and it buys nearly six times the data.</p>
+        <table>
+            <thead><tr><th>Plan</th><th>Price per 30 days</th><th>Data and roaming</th><th>Who it fits</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>60 GB</td><td>7.99 euros</td><td>60 GB in France, 11 GB usable in the EU, Ukraine and Moldova</td><td>A phone used for messaging, maps and calls</td></tr>
+            <tr>
+            <td>200 GB</td><td>8.99 euros</td><td>200 GB in France, 14 GB roaming</td><td>A phone used for video and streaming</td></tr>
+            <tr>
+            <td>Lyca M, 350 GB</td><td>11.99 euros</td><td>350 GB in France, 19 GB roaming, unlimited international calls to 51 destinations</td><td>A household that uses a hotspot, or calls abroad</td></tr>
+            <tr>
+            <td>PCS bundle, 300 GB</td><td>14.99 euros</td><td>300 GB 5G plus a payment card</td><td>Someone who wants the card as well as the data</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=76e6ciQnsp0Ig6rGK75Qi1E_bCejHaJEZaCJIQUuTuybk0HiKRWZursyfQdt665LvtitOQbDcq9g20bbF21jM9sP0JxDmGHtO1eC08Q_c_c&new=https%3A%2F%2Fwww.lycamobile.fr%2Ffr%2F" target="_blank" rel="sponsored nofollow noopener">Shop Lycamobile</a>.</p>
+        <h2>The roaming allowance is the number to check</h2>
+        <p>The headline data applies in mainland France. The roaming line is the smaller number beside it: <strong>11 GB</strong> on the cheapest plan, <strong>14 GB</strong> on the middle one, <strong>19 GB</strong> on Lyca M, usable in the EU, Ukraine and Moldova. If you cross a border once a month for a weekend, the cheapest plan is fine. If you work from a laptop tethered to the phone while travelling, 11 GB disappears in a few days, and the honest calculation is that a plan upgrade costs less than the out-of-bundle data. Read the roaming line before the big number, because the big number does not travel.</p>
+        <h2>Keeping your number: the RIO route</h2>
+        <p>Porting an existing French number is free and takes three steps using your RIO code, the identifier your current operator must give you. Ask the old operator for it, keep the line active until the transfer completes, and do not cancel the old contract first: a cancelled line cannot be ported. The site describes the process as free conservation of your number, which is accurate, but the timing is on you. Transfer at the start of a billing period rather than the end, so you are not paying two operators for a month you used once.</p>
+        <h2>eSIM is one device, decided at purchase</h2>
+        <p>The eSIM is free and activates by QR code as soon as the order is placed, which is genuinely convenient if you are arriving in France with a phone that supports it. The limit is stated plainly on the site: an eSIM is tied to one device, and a second phone or a connected watch needs a second eSIM. That rules out swapping the plan between a work phone and a personal one. If you change phones often, take the physical SIM, which moves.</p>
+        <h2>Auto-renew is the only setting that costs money</h2>
+        <p>These are prepaid monthly plans, and auto-renew is on unless you turn it off. The site is specific: disable renewal at most 24 hours before the plan expires. Miss that window and the plan renews, which is fine if you intended it and annoying if you were leaving the country. Set a reminder for the day before, or pay month by month deliberately. This is the single setting that turns a cheap plan into a subscription you forgot about.</p>
+        <h2>Registration is mandatory, so do it on day one</h2>
+        <p>French prepaid SIMs must be registered, and the store states it as an obligation rather than an option. Register the SIM or eSIM as soon as it arrives, using the registration page on the site, because an unregistered line can be suspended. It takes a few minutes. The same page also handles top-ups if you need credit outside the plan.</p>
+        <h2>What to skip</h2>
+        <p>Skip the 10 euro Pass National S unless you buy in a shop: the site says that plan is sold only through resellers, so it will not appear in the online basket. Skip the 1 euro promotional offers if you need a stable number. Skip the largest plan if your phone is your only device and you do not travel: 350 GB in France is more than a phone can use. And skip keeping two operators running in parallel longer than the port requires.</p>
+        <h2>Five checks before you order</h2>
+        <ul>
+            <li>Choose by the roaming allowance, not only by the French data figure.</li>
+            <li>Decide eSIM or physical SIM before checkout, because the eSIM cannot move.</li>
+            <li>Ask your current operator for the RIO code and keep the line live until the port finishes.</li>
+            <li>Put a reminder in the calendar for the day before the plan expires.</li>
+            <li>Register the SIM or eSIM the day it arrives, as French rules require.</li>
+        </ul>
+        <blockquote><p>On a prepaid plan, the cheapest thing you can do is remember the renewal date.</p></blockquote>
+        <h2>The order to buy in</h2>
+        <p>Start with the 60 GB plan if the phone is for calls, maps and messages, and move up only after a month shows you what you actually use. Take the physical SIM unless you are arriving with an eSIM-capable phone and no intention of changing it. Port the number at the start of a cycle, register the line immediately, and set the renewal reminder before the first month ends. That sequence costs nothing and avoids every avoidable charge on this site.</p>
+        <div class="cta">
+            <p><a class="btn" href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=76e6ciQnsp0Ig6rGK75Qi1E_bCejHaJEZaCJIQUuTuybk0HiKRWZursyfQdt665LvtitOQbDcq9g20bbF21jM9sP0JxDmGHtO1eC08Q_c_c&new=https%3A%2F%2Fwww.lycamobile.fr%2Ffr%2F" target="_blank" rel="sponsored nofollow noopener">Compare Lycamobile France plans</a></p>
+        </div>
+        <p>Lycamobile is not trying to be the best network in France; it is trying to be the cheapest way onto a good one, and on that measure the three plans are clear. Data is the variable, roaming is the trap, and the settings around renewal and registration are where money is lost. Choose the allowance you will use, port your number properly, and the monthly bill stays the number on the page.</p>
+        <p style="font-size:13px;color:#888;">Lycamobile 的內容與價格以官網即時顯示為準（<a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=76e6ciQnsp0Ig6rGK75Qi1E_bCejHaJEZaCJIQUuTuybk0HiKRWZursyfQdt665LvtitOQbDcq9g20bbF21jM9sP0JxDmGHtO1eC08Q_c_c&new=https%3A%2F%2Fwww.lycamobile.fr%2Ffr%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+</article>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="foot-grid">
+            <div class="foot-col">
+                <h4>Sundial Reviews</h4>
+                <p>Warm, honest reviews for home, kitchen, style and beauty, written for readers in Europe and North America.</p>
+            </div>
+            <div class="foot-col">
+                <h4>Categories</h4>
+                <a href="../index.html#cats-sec">Kitchen &amp; Table</a>
+                <a href="../index.html#cats-sec">Home &amp; Living</a>
+                <a href="../index.html#cats-sec">Style</a>
+                <a href="../index.html#cats-sec">Beauty &amp; Tools</a>
+            </div>
+            <div class="foot-col">
+                <h4>Pages</h4>
+                <a href="../index.html#home">Home</a>
+                <a href="../index.html#reads">All Reviews</a>
+                <a href="../index.html#about">About Us</a>
+            </div>
+            <div class="foot-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="copyright">&copy; 2026 Sundial Reviews. All Rights Reserved.</div>
+    </div>
+</footer>
+</body>
+</html>

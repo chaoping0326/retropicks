@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hårklinikken: How to Start Without Buying the Whole Shelf | Sundial Reviews</title>
+    <meta name="description" content="Hair care explained: the personalised Extract, the drug-free Hair Supplement, which shampoo to add and how the subscription discount changes the maths.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bungee&family=Baloo+2:wght@500;600;700;800&family=Karla:ital,wght@0,400;0,500;0,700;1,400&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        :root {
+            --cream: #F7E9CB;
+            --paper: #FCF5E4;
+            --rust: #C1552E;
+            --mustard: #E2A61C;
+            --teal: #2E7B78;
+            --brown: #432F1F;
+            --brown-soft: #6E5439;
+            --t: all .25s ease;
+        }
+        body {
+            font-family: 'Karla', sans-serif;
+            background: var(--paper);
+            color: var(--brown);
+            line-height: 1.75;
+        }
+        h1, h2 {
+            font-family: 'Bungee', cursive;
+            font-weight: 400;
+            line-height: 1.08;
+            letter-spacing: .5px;
+        }
+        h3, h4 {
+            font-family: 'Baloo 2', sans-serif;
+            font-weight: 700;
+            line-height: 1.2;
+        }
+        .container {
+            max-width: 1060px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+        .stripe {
+            background: repeating-linear-gradient(90deg, var(--rust) 0 22px, var(--mustard) 22px 44px, var(--teal) 44px 66px, var(--brown) 66px 88px);
+            height: 8px;
+        }
+        header {
+            background: var(--cream);
+            border-bottom: 3px solid var(--brown);
+            position: sticky;
+            top: 0;
+            z-index: 99;
+        }
+        .nav-wrap {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            height: 78px;
+        }
+        .logo {
+            font-family: 'Bungee', cursive;
+            font-size: 24px;
+            color: var(--rust);
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        .logo .sun {
+            width: 24px;
+            height: 24px;
+            border-radius: 50%;
+            background: repeating-conic-gradient(var(--mustard) 0deg 20deg, var(--rust) 20deg 40deg);
+            box-shadow: 0 0 0 3px var(--brown);
+        }
+        .nav-links a {
+            font-family: 'Baloo 2', sans-serif;
+            font-weight: 700;
+            font-size: 15px;
+            text-decoration: none;
+            margin-left: 22px;
+            color: var(--brown);
+            padding: 6px 14px;
+            border-radius: 999px;
+            transition: var(--t);
+        }
+        .nav-links a:hover { background: var(--mustard); }
+        article {
+            max-width: 780px;
+            margin: 48px auto 0;
+        }
+        .chip {
+            display: inline-block;
+            background: var(--brown);
+            color: var(--cream);
+            font-family: 'Baloo 2', sans-serif;
+            font-weight: 700;
+            font-size: 12.5px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            padding: 7px 16px;
+            border-radius: 999px;
+            margin-bottom: 20px;
+        }
+        article h1 {
+            font-size: 42px;
+            margin-bottom: 16px;
+        }
+        .byline {
+            font-family: 'Baloo 2', sans-serif;
+            font-weight: 700;
+            font-size: 13px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            color: var(--rust);
+            margin-bottom: 24px;
+        }
+        article p {
+            font-size: 17px;
+            color: var(--brown-soft);
+            margin-bottom: 20px;
+        }
+        article h2 {
+            font-size: 28px;
+            margin: 40px 0 14px;
+            color: var(--brown);
+        }
+        article strong {
+            color: var(--brown);
+        }
+        article a {
+            color: var(--rust-deep);
+            text-decoration: underline;
+            text-decoration-thickness: 2px;
+            text-underline-offset: 3px;
+        }
+        article a:hover {
+            color: var(--rust);
+        }
+        article ul {
+            margin: 0 0 20px 22px;
+        }
+        article li {
+            margin-bottom: 9px;
+            font-size: 16px;
+        }
+        .note {
+            background: var(--cream);
+            border: 3px solid var(--brown);
+            border-radius: 20px;
+            padding: 22px 26px;
+            margin: 28px 0;
+            box-shadow: 5px 5px 0 var(--mustard);
+        }
+        .note h4 {
+            font-size: 17px;
+            margin-bottom: 8px;
+            color: var(--rust);
+        }
+        .note p {
+            margin: 0;
+            font-size: 15.5px;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 26px 0;
+            background: #fff;
+            border: 3px solid var(--brown);
+            border-radius: 16px;
+            overflow: hidden;
+            box-shadow: 6px 6px 0 var(--brown);
+        }
+        th, td {
+            padding: 13px 16px;
+            text-align: left;
+            font-size: 15px;
+        }
+        th {
+            background: var(--mustard);
+            font-family: 'Baloo 2', sans-serif;
+            font-weight: 700;
+            color: var(--brown);
+        }
+        td {
+            border-top: 2px solid var(--cream);
+        }
+        .verdict {
+            background: var(--teal);
+            border: 3px solid var(--brown);
+            border-radius: 26px;
+            padding: 34px;
+            margin: 36px 0;
+            text-align: center;
+            box-shadow: 7px 7px 0 var(--brown);
+        }
+        .verdict h4 {
+            font-family: 'Baloo 2', sans-serif;
+            font-size: 14px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            color: var(--mustard);
+            margin-bottom: 6px;
+        }
+        .verdict .n {
+            font-family: 'Bungee', cursive;
+            font-size: 40px;
+            color: var(--cream);
+        }
+        .verdict p {
+            color: #D7E9E7;
+            margin: 14px 0 0;
+            font-size: 16px;
+        }
+        .pros-cons {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 22px;
+            margin: 36px 0;
+        }
+        .pros, .cons {
+            border: 3px solid var(--brown);
+            border-radius: 22px;
+            padding: 26px;
+            box-shadow: 5px 5px 0 var(--brown);
+        }
+        .pros { background: #E7F0DD; }
+        .cons { background: #FBE6D3; }
+        .pros h3, .cons h3 {
+            font-size: 19px;
+            margin-bottom: 14px;
+        }
+        .pros h3 { color: #3f6b28; }
+        .cons h3 { color: #a04e22; }
+        .pros li, .cons li {
+            margin-left: 18px;
+            font-size: 15px;
+            margin-bottom: 8px;
+        }
+        .cta {
+            background: var(--cream);
+            border: 3px solid var(--brown);
+            border-radius: 26px;
+            padding: 42px 32px;
+            margin: 46px 0;
+            text-align: center;
+            box-shadow: 8px 8px 0 var(--rust);
+        }
+        .cta h3 {
+            font-size: 27px;
+            margin-bottom: 10px;
+        }
+        .cta p {
+            color: var(--brown-soft);
+            font-size: 15px;
+            margin-bottom: 24px;
+        }
+        .btn {
+            display: inline-block;
+            font-family: 'Baloo 2', sans-serif;
+            font-weight: 700;
+            font-size: 17px;
+            text-decoration: none;
+            padding: 16px 38px;
+            border-radius: 999px;
+            background: var(--rust);
+            color: var(--cream);
+            border: 3px solid var(--brown);
+            box-shadow: 5px 5px 0 var(--brown);
+            transition: var(--t);
+        }
+        .btn:hover {
+            transform: translate(-2px, -2px);
+            box-shadow: 8px 8px 0 var(--brown);
+        }
+        .related {
+            margin-top: 54px;
+        }
+        .related h2 {
+            font-size: 23px;
+            margin-bottom: 18px;
+        }
+        .related a {
+            display: block;
+            background: #fff;
+            border: 3px solid var(--brown);
+            border-radius: 16px;
+            padding: 16px 22px;
+            margin-bottom: 14px;
+            text-decoration: none;
+            font-family: 'Baloo 2', sans-serif;
+            font-weight: 700;
+            font-size: 16px;
+            color: var(--brown);
+            box-shadow: 5px 5px 0 var(--mustard);
+            transition: var(--t);
+        }
+        .related a:hover { transform: translate(-2px, -2px); box-shadow: 7px 7px 0 var(--rust); color: var(--rust); }
+        footer {
+            background: var(--brown);
+            color: var(--cream);
+            margin-top: 56px;
+            padding: 52px 0 28px;
+        }
+        .foot-grid {
+            display: grid;
+            grid-template-columns: 2fr 1fr 1fr 1fr;
+            gap: 34px;
+            margin-bottom: 34px;
+        }
+        .foot-col h4 {
+            font-family: 'Baloo 2', sans-serif;
+            font-size: 17px;
+            color: var(--mustard);
+            margin-bottom: 16px;
+        }
+        .foot-col p, .foot-col a {
+            color: #E4D3B4;
+            font-size: 14.5px;
+        }
+        .foot-col a {
+            display: block;
+            text-decoration: none;
+            margin-bottom: 9px;
+            transition: var(--t);
+        }
+        .foot-col a:hover { color: var(--mustard); }
+        .copyright {
+            text-align: center;
+            color: #C9B491;
+            font-size: 13px;
+            padding-top: 22px;
+            border-top: 1px solid rgba(247, 233, 203, .18);
+        }
+        @media(max-width:768px) {
+            article h1 {
+                font-size: 31px;
+            }
+            article h2 {
+                font-size: 24px;
+            }
+            .pros-cons {
+                grid-template-columns: 1fr;
+            }
+            .foot-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+            .nav-links {
+                display: none;
+            }
+        }
+        @media(max-width:560px) {
+            .foot-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+<div class="stripe"></div>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo"><span class="sun"></span>Sundial</a>
+        <nav class="nav-links">
+            <a href="../index.html#home">Home</a>
+            <a href="../index.html#reads">Reviews</a>
+            <a href="../index.html#about">About</a>
+            <a href="../index.html#privacy">Privacy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container">
+<article>
+    <span class="chip">Hair Care</span>
+    <h1>Hårklinikken: How to Start Without Buying the Whole Shelf</h1>
+    <p class="byline"><time datetime="2026-10-05">Published October 5, 2026</time></p>
+
+
+        <p>Thinning hair is the one beauty concern where buying more products usually makes the problem harder to read. Add a serum, a shampoo, a supplement and a mask at the same time and you have no idea which one is working. Hårklinikken builds its whole range around a single premise, that strong hair starts with the scalp, and the range is structured so that one product carries the work while the rest support it. That structure is the key to buying here sensibly.</p>
+        <h2>The assessment comes before the cart</h2>
+        <p>The shop's own entry point is a hair assessment, and the reason is written into the product: the Extract is formulated by the brand's hair specialists to meet an individual's requirements, bottle by bottle. The site quotes its founder and lead researcher saying that no two scalps or heads of hair are the same, so each Extract is continually adapted to your biology. Take that literally. A personalised product only makes sense if the personalisation happens first, which means the assessment, or a consultation at one of the clinics in Los Angeles and New York, is step one rather than an optional extra.</p>
+        <h2>Extract is the core. Everything else supports it.</h2>
+        <p>The range divides cleanly into the thing that does the work and the things that make the work possible. The Hair Gain Extract is the core; the HXC-4 Extract Serum is the newer, science-forward addition; shampoos, conditioners, masks and styling exist to keep the scalp in a condition where the Extract can do its job. If you only buy one thing, buy the core and a shampoo that suits your scalp. If you buy five things at once, you will not be able to tell which one changed anything.</p>
+        <h2>What the shampoo is actually for</h2>
+        <p>A scalp-first routine lives or dies on cleansing. The shampoos are grouped into a hair cleansing collection rather than split by hair type alone, because the target is the scalp: residue, oil and build-up left behind change how anything applied afterwards behaves. Pair the shampoo with a conditioner or mask from the hydration collection if your hair is dry or long, and keep styling to the minimum while you are assessing results. Adding a mask and a styling product in week one muddies the picture.</p>
+        <h2>The supplement, and how to read its claims</h2>
+        <table>
+            <thead><tr><th>What the shop states</th><th>What it means when you buy</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Over 10 years in the making</td><td>a long development cycle, not a seasonal launch</td></tr>
+            <tr>
+            <td>Drug-free</td><td>no prescription ingredient in the formula</td></tr>
+            <tr>
+            <td>Clinically proven ingredients</td><td>individual ingredients have evidence, not the finished product alone</td></tr>
+            <tr>
+            <td>Responsible biotin formulation</td><td>biotin dosed with an eye on interactions and testing</td></tr>
+            <tr>
+            <td>Supports hormone balance and gut health</td><td>positioned as an internal trigger story, not a scalp-only fix</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=4c012zARH3tGcLaeadOj0ilvfsHhx9qgJNXoxgEfffmmc9niBsHt_azbniQ2wHyQ1WT_bOsDG0Qy3FLSzReIMPN_adtX7FdRmayfR_bTKA_c_c&new=https%3A%2F%2Fwww.harklinikken.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop Harklinikken</a>.</p>
+        <p>The supplement is the part of the range that people buy first and understand last. It is designed to support hair health, strength and density from within, which is a different claim from the topical Extract, and the two are meant to run together rather than as alternatives. If you are already taking a multivitamin with biotin, check the total before adding another source rather than stacking blindly.</p>
+        <h2>What the testing actually showed</h2>
+        <p>The site reports a 120-day third-party consumer study of 36 people using the Hair Gain Extract and Stabilizing Scalp Shampoo: 97 per cent agreed their hairline looked fuller and their hair appeared healthier, 100 per cent perceived an improvement in hair health and an increase in scalp coverage, and 94 per cent agreed their hair felt thicker and was growing faster. Thirty-six people over four months is a small study, and it is self-reported, so treat those numbers as encouraging rather than conclusive. What they do tell you is the timeline: this is a four-month decision, not a four-week one.</p>
+        <h2>The order that makes the most sense</h2>
+        <ul>
+            <li>Do the hair assessment or book a consultation before choosing a regimen.</li>
+            <li>Start with the Extract plus one shampoo suited to your scalp, nothing else.</li>
+            <li>Add the supplement if you want an internal component, and audit any existing biotin first.</li>
+            <li>Photograph your hairline and part in the same light on day one, because memory is unreliable.</li>
+            <li>Give it the length of the study, around 120 days, before judging results.</li>
+        </ul>
+        <p>That order is deliberately slow. The most common expensive mistake here is buying a full regimen plus gift sets in month one, running out of the core product in month three, and concluding nothing worked when the routine was never consistent enough to show anything.</p>
+        <h2>Subscription versus one-off</h2>
+        <p>The shop advertises 15 per cent off when you subscribe on the hair growth collection. For a product you are meant to use daily for months, a subscription is the difference between finishing the trial and abandoning it halfway, and the discount is really a discount on consistency. Subscribe to the core product you have already tested, and buy the supporting items one-off until you know your routine.</p>
+        <h2>What to skip</h2>
+        <p>Skip the gift sets unless you are buying for someone who already uses the range; a regimen chosen for someone else's scalp is a guess. Skip a second serum while the first is unopened. Skip styling products in the first month. And skip judging anything by week three, when shedding cycles and seasonal variation can still dominate what you see in the mirror.</p>
+        <h2>The honest summary</h2>
+        <blockquote><p>No two scalps or heads of hair are the same.</p></blockquote>
+        <p>The founder's line is also the buying instruction. Personalisation is the product here, so the sensible order is assessment, then core, then support, then patience. Everything else in the catalogue is an addition to that sequence rather than a shortcut past it.</p>
+        <div class="cta">
+            <p><a class="btn" href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=4c012zARH3tGcLaeadOj0ilvfsHhx9qgJNXoxgEfffmmc9niBsHt_azbniQ2wHyQ1WT_bOsDG0Qy3FLSzReIMPN_adtX7FdRmayfR_bTKA_c_c&new=https%3A%2F%2Fwww.harklinikken.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop Hårklinikken</a></p>
+        </div>
+        <p>Start with the assessment, buy the Extract and one shampoo, and put the rest of the shelf on a list for month four. By then you will know whether the routine is working, and you will be spending on evidence instead of hope.</p>
+        <p style="font-size:13px;color:#888;">Harklinikken 的內容與價格以官網即時顯示為準（<a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=4c012zARH3tGcLaeadOj0ilvfsHhx9qgJNXoxgEfffmmc9niBsHt_azbniQ2wHyQ1WT_bOsDG0Qy3FLSzReIMPN_adtX7FdRmayfR_bTKA_c_c&new=https%3A%2F%2Fwww.harklinikken.com%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+</article>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="foot-grid">
+            <div class="foot-col">
+                <h4>Sundial Reviews</h4>
+                <p>Warm, honest reviews for home, kitchen, style and beauty, written for readers in Europe and North America.</p>
+            </div>
+            <div class="foot-col">
+                <h4>Categories</h4>
+                <a href="../index.html#cats-sec">Kitchen &amp; Table</a>
+                <a href="../index.html#cats-sec">Home &amp; Living</a>
+                <a href="../index.html#cats-sec">Style</a>
+                <a href="../index.html#cats-sec">Beauty &amp; Tools</a>
+            </div>
+            <div class="foot-col">
+                <h4>Pages</h4>
+                <a href="../index.html#home">Home</a>
+                <a href="../index.html#reads">All Reviews</a>
+                <a href="../index.html#about">About Us</a>
+            </div>
+            <div class="foot-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="copyright">&copy; 2026 Sundial Reviews. All Rights Reserved.</div>
+    </div>
+</footer>
+</body>
+</html>

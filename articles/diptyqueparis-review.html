@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Diptyque holiday gifting: a ladder from $55 to $1,100 | Sundial Reviews</title>
+    <meta name="description" content="Diptyque's holiday edit runs from a $55 Sapin room spray to a $1,100 Baies candle. How to pick by budget, and which pieces need a classic candle already.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bungee&family=Baloo+2:wght@500;600;700;800&family=Karla:ital,wght@0,400;0,500;0,700;1,400&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        :root {
+            --cream: #F7E9CB;
+            --paper: #FCF5E4;
+            --rust: #C1552E;
+            --mustard: #E2A61C;
+            --teal: #2E7B78;
+            --brown: #432F1F;
+            --brown-soft: #6E5439;
+            --t: all .25s ease;
+        }
+        body {
+            font-family: 'Karla', sans-serif;
+            background: var(--paper);
+            color: var(--brown);
+            line-height: 1.75;
+        }
+        h1, h2 {
+            font-family: 'Bungee', cursive;
+            font-weight: 400;
+            line-height: 1.08;
+            letter-spacing: .5px;
+        }
+        h3, h4 {
+            font-family: 'Baloo 2', sans-serif;
+            font-weight: 700;
+            line-height: 1.2;
+        }
+        .container {
+            max-width: 1060px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+        .stripe {
+            background: repeating-linear-gradient(90deg, var(--rust) 0 22px, var(--mustard) 22px 44px, var(--teal) 44px 66px, var(--brown) 66px 88px);
+            height: 8px;
+        }
+        header {
+            background: var(--cream);
+            border-bottom: 3px solid var(--brown);
+            position: sticky;
+            top: 0;
+            z-index: 99;
+        }
+        .nav-wrap {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            height: 78px;
+        }
+        .logo {
+            font-family: 'Bungee', cursive;
+            font-size: 24px;
+            color: var(--rust);
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        .logo .sun {
+            width: 24px;
+            height: 24px;
+            border-radius: 50%;
+            background: repeating-conic-gradient(var(--mustard) 0deg 20deg, var(--rust) 20deg 40deg);
+            box-shadow: 0 0 0 3px var(--brown);
+        }
+        .nav-links a {
+            font-family: 'Baloo 2', sans-serif;
+            font-weight: 700;
+            font-size: 15px;
+            text-decoration: none;
+            margin-left: 22px;
+            color: var(--brown);
+            padding: 6px 14px;
+            border-radius: 999px;
+            transition: var(--t);
+        }
+        .nav-links a:hover { background: var(--mustard); }
+        article {
+            max-width: 780px;
+            margin: 48px auto 0;
+        }
+        .chip {
+            display: inline-block;
+            background: var(--brown);
+            color: var(--cream);
+            font-family: 'Baloo 2', sans-serif;
+            font-weight: 700;
+            font-size: 12.5px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            padding: 7px 16px;
+            border-radius: 999px;
+            margin-bottom: 20px;
+        }
+        article h1 {
+            font-size: 42px;
+            margin-bottom: 16px;
+        }
+        .byline {
+            font-family: 'Baloo 2', sans-serif;
+            font-weight: 700;
+            font-size: 13px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            color: var(--rust);
+            margin-bottom: 24px;
+        }
+        article p {
+            font-size: 17px;
+            color: var(--brown-soft);
+            margin-bottom: 20px;
+        }
+        article h2 {
+            font-size: 28px;
+            margin: 40px 0 14px;
+            color: var(--brown);
+        }
+        article strong {
+            color: var(--brown);
+        }
+        article a {
+            color: var(--rust-deep);
+            text-decoration: underline;
+            text-decoration-thickness: 2px;
+            text-underline-offset: 3px;
+        }
+        article a:hover {
+            color: var(--rust);
+        }
+        article ul {
+            margin: 0 0 20px 22px;
+        }
+        article li {
+            margin-bottom: 9px;
+            font-size: 16px;
+        }
+        .note {
+            background: var(--cream);
+            border: 3px solid var(--brown);
+            border-radius: 20px;
+            padding: 22px 26px;
+            margin: 28px 0;
+            box-shadow: 5px 5px 0 var(--mustard);
+        }
+        .note h4 {
+            font-size: 17px;
+            margin-bottom: 8px;
+            color: var(--rust);
+        }
+        .note p {
+            margin: 0;
+            font-size: 15.5px;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 26px 0;
+            background: #fff;
+            border: 3px solid var(--brown);
+            border-radius: 16px;
+            overflow: hidden;
+            box-shadow: 6px 6px 0 var(--brown);
+        }
+        th, td {
+            padding: 13px 16px;
+            text-align: left;
+            font-size: 15px;
+        }
+        th {
+            background: var(--mustard);
+            font-family: 'Baloo 2', sans-serif;
+            font-weight: 700;
+            color: var(--brown);
+        }
+        td {
+            border-top: 2px solid var(--cream);
+        }
+        .verdict {
+            background: var(--teal);
+            border: 3px solid var(--brown);
+            border-radius: 26px;
+            padding: 34px;
+            margin: 36px 0;
+            text-align: center;
+            box-shadow: 7px 7px 0 var(--brown);
+        }
+        .verdict h4 {
+            font-family: 'Baloo 2', sans-serif;
+            font-size: 14px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            color: var(--mustard);
+            margin-bottom: 6px;
+        }
+        .verdict .n {
+            font-family: 'Bungee', cursive;
+            font-size: 40px;
+            color: var(--cream);
+        }
+        .verdict p {
+            color: #D7E9E7;
+            margin: 14px 0 0;
+            font-size: 16px;
+        }
+        .pros-cons {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 22px;
+            margin: 36px 0;
+        }
+        .pros, .cons {
+            border: 3px solid var(--brown);
+            border-radius: 22px;
+            padding: 26px;
+            box-shadow: 5px 5px 0 var(--brown);
+        }
+        .pros { background: #E7F0DD; }
+        .cons { background: #FBE6D3; }
+        .pros h3, .cons h3 {
+            font-size: 19px;
+            margin-bottom: 14px;
+        }
+        .pros h3 { color: #3f6b28; }
+        .cons h3 { color: #a04e22; }
+        .pros li, .cons li {
+            margin-left: 18px;
+            font-size: 15px;
+            margin-bottom: 8px;
+        }
+        .cta {
+            background: var(--cream);
+            border: 3px solid var(--brown);
+            border-radius: 26px;
+            padding: 42px 32px;
+            margin: 46px 0;
+            text-align: center;
+            box-shadow: 8px 8px 0 var(--rust);
+        }
+        .cta h3 {
+            font-size: 27px;
+            margin-bottom: 10px;
+        }
+        .cta p {
+            color: var(--brown-soft);
+            font-size: 15px;
+            margin-bottom: 24px;
+        }
+        .btn {
+            display: inline-block;
+            font-family: 'Baloo 2', sans-serif;
+            font-weight: 700;
+            font-size: 17px;
+            text-decoration: none;
+            padding: 16px 38px;
+            border-radius: 999px;
+            background: var(--rust);
+            color: var(--cream);
+            border: 3px solid var(--brown);
+            box-shadow: 5px 5px 0 var(--brown);
+            transition: var(--t);
+        }
+        .btn:hover {
+            transform: translate(-2px, -2px);
+            box-shadow: 8px 8px 0 var(--brown);
+        }
+        .related {
+            margin-top: 54px;
+        }
+        .related h2 {
+            font-size: 23px;
+            margin-bottom: 18px;
+        }
+        .related a {
+            display: block;
+            background: #fff;
+            border: 3px solid var(--brown);
+            border-radius: 16px;
+            padding: 16px 22px;
+            margin-bottom: 14px;
+            text-decoration: none;
+            font-family: 'Baloo 2', sans-serif;
+            font-weight: 700;
+            font-size: 16px;
+            color: var(--brown);
+            box-shadow: 5px 5px 0 var(--mustard);
+            transition: var(--t);
+        }
+        .related a:hover { transform: translate(-2px, -2px); box-shadow: 7px 7px 0 var(--rust); color: var(--rust); }
+        footer {
+            background: var(--brown);
+            color: var(--cream);
+            margin-top: 56px;
+            padding: 52px 0 28px;
+        }
+        .foot-grid {
+            display: grid;
+            grid-template-columns: 2fr 1fr 1fr 1fr;
+            gap: 34px;
+            margin-bottom: 34px;
+        }
+        .foot-col h4 {
+            font-family: 'Baloo 2', sans-serif;
+            font-size: 17px;
+            color: var(--mustard);
+            margin-bottom: 16px;
+        }
+        .foot-col p, .foot-col a {
+            color: #E4D3B4;
+            font-size: 14.5px;
+        }
+        .foot-col a {
+            display: block;
+            text-decoration: none;
+            margin-bottom: 9px;
+            transition: var(--t);
+        }
+        .foot-col a:hover { color: var(--mustard); }
+        .copyright {
+            text-align: center;
+            color: #C9B491;
+            font-size: 13px;
+            padding-top: 22px;
+            border-top: 1px solid rgba(247, 233, 203, .18);
+        }
+        @media(max-width:768px) {
+            article h1 {
+                font-size: 31px;
+            }
+            article h2 {
+                font-size: 24px;
+            }
+            .pros-cons {
+                grid-template-columns: 1fr;
+            }
+            .foot-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+            .nav-links {
+                display: none;
+            }
+        }
+        @media(max-width:560px) {
+            .foot-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+<div class="stripe"></div>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo"><span class="sun"></span>Sundial</a>
+        <nav class="nav-links">
+            <a href="../index.html#home">Home</a>
+            <a href="../index.html#reads">Reviews</a>
+            <a href="../index.html#about">About</a>
+            <a href="../index.html#privacy">Privacy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container">
+<article>
+    <span class="chip">Home Fragrance</span>
+    <h1>Diptyque holiday gifting: a ladder from $55 to $1,100</h1>
+    <p class="byline"><time datetime="2026-10-19">Published October 19, 2026</time></p>
+
+
+        <p>Holiday shopping at a fragrance house goes wrong when the gift is chosen by price and not by the room it will sit in. Diptyque's festive edit is unusually easy to read in that respect, because almost everything on it belongs to the Sapin (Pine Tree) story and the prices climb in small, honest steps: $55, $72, $94, $115, $120, $125, $170, $260, and one outlier at $1,100. Nine price points, one scent family, and a set of accessories that only work if the recipient already owns a candle.</p>
+        <h2>The $55 choice: flame or no flame</h2>
+        <p>Two Sapin pieces sit at $55: the small candle and the room spray. They are the entry to the whole collection and they cost the same, so the decision is entirely about how the person lives. A candle is a ritual — it needs a surface, a match and a moment — and the small size is the sensible way to try a scent before committing to the classic size at $94. A room spray is instant and needs nothing: a hallway, a car, a hotel room, a flat where nobody remembers to blow a candle out. If you do not know which person you are buying for, the spray is the safer gift.</p>
+        <h2>Two accessories that assume you own the candle</h2>
+        <p>The Holiday Carousel at $115 and the Holiday Lantern at $125 both carry the same qualifier on the page: <em>for classic candle</em>. That phrase is the most useful line in the whole edit, because it means neither is a standalone gift. Give someone the carousel without the $94 Sapin classic candle underneath and you have handed them a beautiful object they cannot use. Bought together, the candle and the carousel come to $209 for a centrepiece that only appears in December. The lantern and the candle come to $219. Both are second purchases, not first ones.</p>
+        <table>
+            <thead><tr><th>Piece</th><th>Price</th><th>Good for</th><th>Caution</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Sapin small candle</td><td>$55</td><td>Trying the scent, small rooms</td><td>Short burn, needs a surface</td></tr>
+            <tr>
+            <td>Sapin room spray</td><td>$55</td><td>Hallways, cars, no-flame homes</td><td>No ritual, no glow</td></tr>
+            <tr>
+            <td>Sapin classic candle</td><td>$94</td><td>The centrepiece the accessories need</td><td>Buy it first, not last</td></tr>
+            <tr>
+            <td>Holiday Carousel</td><td>$115</td><td>A table that already has the candle</td><td>Requires the classic candle</td></tr>
+            <tr>
+            <td>Holiday Lantern</td><td>$125</td><td>Winter evenings, a shelf</td><td>Requires the classic candle</td></tr>
+            <tr>
+            <td>Set of 5 eaux de parfum</td><td>$170</td><td>A fragrance wardrobe in one box</td><td>Samples, not full bottles</td></tr>
+            <tr>
+            <td>Holiday eau de parfum</td><td>$260</td><td>A signature scent, one person</td><td>Buy only if the note suits them</td></tr>
+            <tr>
+            <td>Baies giant candle</td><td>$1,100</td><td>A statement, a large room</td><td>Not a first Diptyque purchase</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=8640X9rxa3JIYpIMBpmm04vKEK9X9PejxdAyOo5ZFXDCShlePic4B_bW0rhdp4xNFz_auLmwiDBau2dU7_alQcsGALmgScTF40SWbq6Sw_c_c&new=https%3A%2F%2Fams.diptyqueparis.com%2Fen-ca%2F" target="_blank" rel="sponsored nofollow noopener">Shop Diptyqueparis</a>.</p>
+        <h2>Three holiday eaux de parfum, one price</h2>
+        <p>The Orphéon, Do Son and Eau Rose holiday editions all sit at $260, which removes price as a tie-breaker and leaves the scent as the only decision. That is the point at which a gift becomes a guess, so it is worth being honest: a $260 bottle chosen for someone whose taste you are inferring is the riskiest item on the page, and the $170 set of five eaux de parfum exists precisely so you do not have to guess. If the recipient already wears one of the three, the holiday edition is a defensible upgrade. If not, the set is the intelligent purchase and the bottle is the one you buy after they have chosen.</p>
+        <p>The same logic applies to the candle sets. The Holiday Edition set of five miniature candles is $120 and the surprise set of three miniature candles is $72. Five minis for $120 works out at $24 each, three for $72 at $24 each — the same rate, so the choice is variety, not value. And neither box contains a classic candle, which matters if the recipient is also being given the carousel or the lantern. The sets are for discovery; the single candle is for the room.</p>
+        <h2>What a $1,100 candle is for</h2>
+        <p>The Baies giant candle at $1,100 is the piece that starts arguments, and the page does not pretend otherwise: it is the largest figure in the edit by a factor of four. It is not a gift for someone who has never owned a Diptyque candle, and it is not a gift for a room with a low ceiling. It is a statement for a large space, a hallway, a dining table at a wedding, or the person who already owns everything smaller. The giant size is the only piece here about scale rather than scent — and scale is visible before you buy, unlike a note.</p>
+        <h2>Five checks before you order</h2>
+        <ul>
+            <li>Match the gift to the room: a spray for a hallway, a candle for a table, a giant size only for a large space.</li>
+            <li>Buy the classic candle before the carousel or the lantern, or the gift does not work on Christmas morning.</li>
+            <li>Use the sets for discovery and the bottles for people whose scent you already know.</li>
+            <li>Watch the delivery deadline on the page: complimentary 3-day delivery with code FREESHIP requires ordering by Nov. 20 at 10 AM EST to arrive before Thanksgiving.</li>
+            <li>Check that free UPS ground shipping on all orders applies to your address before you pay for speed you do not need.</li>
+        </ul>
+        <blockquote><p>The expensive mistake in a fragrance gift is not the bottle; it is the carousel that arrives without a candle.</p></blockquote>
+        <h2>Shipping, deadlines and the return page</h2>
+        <p>Two shipping lines sit side by side on the page, and they are worth reading twice. One promises complimentary 3-day delivery on orders placed by Nov. 20 at 10 AM EST with the code FREESHIP, which is a dated promise aimed at the Thanksgiving table. The other states free UPS ground shipping on all orders, with no code at all. Read together, the code is about speed, not about waiving a charge: if the gift is not needed before Thanksgiving, ground is the simpler route. The page also links a “Return an item” page under customer service; for a gift bought on someone else's behalf, that page matters more than the delivery date.</p>
+        <div class="cta">
+            <p><a class="btn" href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=8640X9rxa3JIYpIMBpmm04vKEK9X9PejxdAyOo5ZFXDCShlePic4B_bW0rhdp4xNFz_auLmwiDBau2dU7_alQcsGALmgScTF40SWbq6Sw_c_c&new=https%3A%2F%2Fams.diptyqueparis.com%2Fen-ca%2F" target="_blank" rel="sponsored nofollow noopener">Shop Diptyque holiday</a></p>
+        </div>
+        <p>The edit sorts itself into three baskets. Under $100: a Sapin small candle or room spray at $55, or the wax oval at $72, plus a set of three miniature candles at $72. Around $200: the classic candle at $94 with the carousel at $115. Above that: the $260 holiday eau de parfum for someone who already wears the scent, and the giant candle only for a room that deserves it. Pick the basket by the room and the deadline, and the nine price points collapse into one obvious answer.</p>
+        <p style="font-size:13px;color:#888;">Diptyqueparis 的內容與價格以官網即時顯示為準（<a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=8640X9rxa3JIYpIMBpmm04vKEK9X9PejxdAyOo5ZFXDCShlePic4B_bW0rhdp4xNFz_auLmwiDBau2dU7_alQcsGALmgScTF40SWbq6Sw_c_c&new=https%3A%2F%2Fams.diptyqueparis.com%2Fen-ca%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+</article>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="foot-grid">
+            <div class="foot-col">
+                <h4>Sundial Reviews</h4>
+                <p>Warm, honest reviews for home, kitchen, style and beauty, written for readers in Europe and North America.</p>
+            </div>
+            <div class="foot-col">
+                <h4>Categories</h4>
+                <a href="../index.html#cats-sec">Kitchen &amp; Table</a>
+                <a href="../index.html#cats-sec">Home &amp; Living</a>
+                <a href="../index.html#cats-sec">Style</a>
+                <a href="../index.html#cats-sec">Beauty &amp; Tools</a>
+            </div>
+            <div class="foot-col">
+                <h4>Pages</h4>
+                <a href="../index.html#home">Home</a>
+                <a href="../index.html#reads">All Reviews</a>
+                <a href="../index.html#about">About Us</a>
+            </div>
+            <div class="foot-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="copyright">&copy; 2026 Sundial Reviews. All Rights Reserved.</div>
+    </div>
+</footer>
+</body>
+</html>

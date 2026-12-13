@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Little English: holiday jammies that survive the season | Sundial Reviews</title>
+    <meta name="description" content="Why Little English pyjamas cost $60, which print families sell out first, how the $31 set differs, and how to size for a child who grows before New Year.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bungee&family=Baloo+2:wght@500;600;700;800&family=Karla:ital,wght@0,400;0,500;0,700;1,400&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        :root {
+            --cream: #F7E9CB;
+            --paper: #FCF5E4;
+            --rust: #C1552E;
+            --mustard: #E2A61C;
+            --teal: #2E7B78;
+            --brown: #432F1F;
+            --brown-soft: #6E5439;
+            --t: all .25s ease;
+        }
+        body {
+            font-family: 'Karla', sans-serif;
+            background: var(--paper);
+            color: var(--brown);
+            line-height: 1.75;
+        }
+        h1, h2 {
+            font-family: 'Bungee', cursive;
+            font-weight: 400;
+            line-height: 1.08;
+            letter-spacing: .5px;
+        }
+        h3, h4 {
+            font-family: 'Baloo 2', sans-serif;
+            font-weight: 700;
+            line-height: 1.2;
+        }
+        .container {
+            max-width: 1060px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+        .stripe {
+            background: repeating-linear-gradient(90deg, var(--rust) 0 22px, var(--mustard) 22px 44px, var(--teal) 44px 66px, var(--brown) 66px 88px);
+            height: 8px;
+        }
+        header {
+            background: var(--cream);
+            border-bottom: 3px solid var(--brown);
+            position: sticky;
+            top: 0;
+            z-index: 99;
+        }
+        .nav-wrap {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            height: 78px;
+        }
+        .logo {
+            font-family: 'Bungee', cursive;
+            font-size: 24px;
+            color: var(--rust);
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        .logo .sun {
+            width: 24px;
+            height: 24px;
+            border-radius: 50%;
+            background: repeating-conic-gradient(var(--mustard) 0deg 20deg, var(--rust) 20deg 40deg);
+            box-shadow: 0 0 0 3px var(--brown);
+        }
+        .nav-links a {
+            font-family: 'Baloo 2', sans-serif;
+            font-weight: 700;
+            font-size: 15px;
+            text-decoration: none;
+            margin-left: 22px;
+            color: var(--brown);
+            padding: 6px 14px;
+            border-radius: 999px;
+            transition: var(--t);
+        }
+        .nav-links a:hover { background: var(--mustard); }
+        article {
+            max-width: 780px;
+            margin: 48px auto 0;
+        }
+        .chip {
+            display: inline-block;
+            background: var(--brown);
+            color: var(--cream);
+            font-family: 'Baloo 2', sans-serif;
+            font-weight: 700;
+            font-size: 12.5px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            padding: 7px 16px;
+            border-radius: 999px;
+            margin-bottom: 20px;
+        }
+        article h1 {
+            font-size: 42px;
+            margin-bottom: 16px;
+        }
+        .byline {
+            font-family: 'Baloo 2', sans-serif;
+            font-weight: 700;
+            font-size: 13px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            color: var(--rust);
+            margin-bottom: 24px;
+        }
+        article p {
+            font-size: 17px;
+            color: var(--brown-soft);
+            margin-bottom: 20px;
+        }
+        article h2 {
+            font-size: 28px;
+            margin: 40px 0 14px;
+            color: var(--brown);
+        }
+        article strong {
+            color: var(--brown);
+        }
+        article a {
+            color: var(--rust-deep);
+            text-decoration: underline;
+            text-decoration-thickness: 2px;
+            text-underline-offset: 3px;
+        }
+        article a:hover {
+            color: var(--rust);
+        }
+        article ul {
+            margin: 0 0 20px 22px;
+        }
+        article li {
+            margin-bottom: 9px;
+            font-size: 16px;
+        }
+        .note {
+            background: var(--cream);
+            border: 3px solid var(--brown);
+            border-radius: 20px;
+            padding: 22px 26px;
+            margin: 28px 0;
+            box-shadow: 5px 5px 0 var(--mustard);
+        }
+        .note h4 {
+            font-size: 17px;
+            margin-bottom: 8px;
+            color: var(--rust);
+        }
+        .note p {
+            margin: 0;
+            font-size: 15.5px;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 26px 0;
+            background: #fff;
+            border: 3px solid var(--brown);
+            border-radius: 16px;
+            overflow: hidden;
+            box-shadow: 6px 6px 0 var(--brown);
+        }
+        th, td {
+            padding: 13px 16px;
+            text-align: left;
+            font-size: 15px;
+        }
+        th {
+            background: var(--mustard);
+            font-family: 'Baloo 2', sans-serif;
+            font-weight: 700;
+            color: var(--brown);
+        }
+        td {
+            border-top: 2px solid var(--cream);
+        }
+        .verdict {
+            background: var(--teal);
+            border: 3px solid var(--brown);
+            border-radius: 26px;
+            padding: 34px;
+            margin: 36px 0;
+            text-align: center;
+            box-shadow: 7px 7px 0 var(--brown);
+        }
+        .verdict h4 {
+            font-family: 'Baloo 2', sans-serif;
+            font-size: 14px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            color: var(--mustard);
+            margin-bottom: 6px;
+        }
+        .verdict .n {
+            font-family: 'Bungee', cursive;
+            font-size: 40px;
+            color: var(--cream);
+        }
+        .verdict p {
+            color: #D7E9E7;
+            margin: 14px 0 0;
+            font-size: 16px;
+        }
+        .pros-cons {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 22px;
+            margin: 36px 0;
+        }
+        .pros, .cons {
+            border: 3px solid var(--brown);
+            border-radius: 22px;
+            padding: 26px;
+            box-shadow: 5px 5px 0 var(--brown);
+        }
+        .pros { background: #E7F0DD; }
+        .cons { background: #FBE6D3; }
+        .pros h3, .cons h3 {
+            font-size: 19px;
+            margin-bottom: 14px;
+        }
+        .pros h3 { color: #3f6b28; }
+        .cons h3 { color: #a04e22; }
+        .pros li, .cons li {
+            margin-left: 18px;
+            font-size: 15px;
+            margin-bottom: 8px;
+        }
+        .cta {
+            background: var(--cream);
+            border: 3px solid var(--brown);
+            border-radius: 26px;
+            padding: 42px 32px;
+            margin: 46px 0;
+            text-align: center;
+            box-shadow: 8px 8px 0 var(--rust);
+        }
+        .cta h3 {
+            font-size: 27px;
+            margin-bottom: 10px;
+        }
+        .cta p {
+            color: var(--brown-soft);
+            font-size: 15px;
+            margin-bottom: 24px;
+        }
+        .btn {
+            display: inline-block;
+            font-family: 'Baloo 2', sans-serif;
+            font-weight: 700;
+            font-size: 17px;
+            text-decoration: none;
+            padding: 16px 38px;
+            border-radius: 999px;
+            background: var(--rust);
+            color: var(--cream);
+            border: 3px solid var(--brown);
+            box-shadow: 5px 5px 0 var(--brown);
+            transition: var(--t);
+        }
+        .btn:hover {
+            transform: translate(-2px, -2px);
+            box-shadow: 8px 8px 0 var(--brown);
+        }
+        .related {
+            margin-top: 54px;
+        }
+        .related h2 {
+            font-size: 23px;
+            margin-bottom: 18px;
+        }
+        .related a {
+            display: block;
+            background: #fff;
+            border: 3px solid var(--brown);
+            border-radius: 16px;
+            padding: 16px 22px;
+            margin-bottom: 14px;
+            text-decoration: none;
+            font-family: 'Baloo 2', sans-serif;
+            font-weight: 700;
+            font-size: 16px;
+            color: var(--brown);
+            box-shadow: 5px 5px 0 var(--mustard);
+            transition: var(--t);
+        }
+        .related a:hover { transform: translate(-2px, -2px); box-shadow: 7px 7px 0 var(--rust); color: var(--rust); }
+        footer {
+            background: var(--brown);
+            color: var(--cream);
+            margin-top: 56px;
+            padding: 52px 0 28px;
+        }
+        .foot-grid {
+            display: grid;
+            grid-template-columns: 2fr 1fr 1fr 1fr;
+            gap: 34px;
+            margin-bottom: 34px;
+        }
+        .foot-col h4 {
+            font-family: 'Baloo 2', sans-serif;
+            font-size: 17px;
+            color: var(--mustard);
+            margin-bottom: 16px;
+        }
+        .foot-col p, .foot-col a {
+            color: #E4D3B4;
+            font-size: 14.5px;
+        }
+        .foot-col a {
+            display: block;
+            text-decoration: none;
+            margin-bottom: 9px;
+            transition: var(--t);
+        }
+        .foot-col a:hover { color: var(--mustard); }
+        .copyright {
+            text-align: center;
+            color: #C9B491;
+            font-size: 13px;
+            padding-top: 22px;
+            border-top: 1px solid rgba(247, 233, 203, .18);
+        }
+        @media(max-width:768px) {
+            article h1 {
+                font-size: 31px;
+            }
+            article h2 {
+                font-size: 24px;
+            }
+            .pros-cons {
+                grid-template-columns: 1fr;
+            }
+            .foot-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+            .nav-links {
+                display: none;
+            }
+        }
+        @media(max-width:560px) {
+            .foot-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+<div class="stripe"></div>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo"><span class="sun"></span>Sundial</a>
+        <nav class="nav-links">
+            <a href="../index.html#home">Home</a>
+            <a href="../index.html#reads">Reviews</a>
+            <a href="../index.html#about">About</a>
+            <a href="../index.html#privacy">Privacy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container">
+<article>
+    <span class="chip">Kidswear</span>
+    <h1>Little English: holiday jammies that survive the season</h1>
+    <p class="byline"><time datetime="2026-12-06">Published December 6, 2026</time></p>
+
+
+        <p>Every December there is a photograph of three children in matching pyjamas by a tree, and every January there is a drawer of pyjamas that no longer fit. Little English is a store built for that photograph and, unusually, for the years after it: the prints are traditional, the cotton is soft enough that children keep wearing the pyjamas after the holiday is over, and the price is high enough that you should think once before buying three sets in a panic on the eighteenth.</p>
+        <h2>Why a children’s pyjama costs $60</h2>
+        <p>A $20 set from a supermarket is made to be outgrown by spring. The Little English classic sets sit at $60.00 to $64.00, and the difference is in the cloth: a fine, soft cotton that survives repeated washing, seams that do not twist, and a print that is screened rather than printed onto a shiny synthetic. Parents describe machine washing and drying these pieces and finding them unchanged, which is the only test that matters for children’s sleepwear. You are paying for the fourth winter rather than the first.</p>
+        <h2>Nightgown or pyjama set: decide by the child</h2>
+        <p>The range splits roughly into nightgowns and two-piece sets, and the choice should be made by the child rather than by the photograph. A nightgown suits a child who dislikes a waistband and sleeps warm; it also runs longer, so a size up lasts a season more. A set suits a child who sleeps cold or who wants to wear the top with something else. The <strong>Classic Pajama Set</strong> and the <strong>Classic Nightgown</strong> carry the same prints, so siblings can match without wearing the same garment, which is usually the thing that prevents an argument.</p>
+        <table>
+            <thead><tr><th>Print and style</th><th>Price on the page</th><th>The reason to pick it</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Classic Nightgown, Mistletoe Tartan</td><td>$60.00</td><td>The traditional Christmas print, in a gown</td></tr>
+            <tr>
+            <td>Classic Pajama Set, Mistletoe Tartan</td><td>$60.00</td><td>Same print, for a child who wants a set</td></tr>
+            <tr>
+            <td>Classic Pajama Set, Red Gingham</td><td>$64.00</td><td>Reads as Christmas without a motif</td></tr>
+            <tr>
+            <td>Classic Pajama Set, Holiday Trains</td><td>$64.00</td><td>The print small children ask for by name</td></tr>
+            <tr>
+            <td>Classic Pajama Set, Highlands Tartan</td><td>$60.00</td><td>Tartan that works again in January</td></tr>
+            <tr>
+            <td>Printed Jammies, Vintage Christmas</td><td>$64.00</td><td>A busy print, best bought as one set</td></tr>
+            <tr>
+            <td>Short Sleeve Ruffled Jammies, Pink Whales</td><td>$64.00</td><td>Warm sleepers, or a southern winter</td></tr>
+            <tr>
+            <td>Classic Pajama Set, Wagoneer</td><td>$31.00</td><td>A sale set, in a limited size run</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=1b6d8cJH0N5_bUpsEIYCY6OgiDmwxitqtPsLlKMO0jEb6DgmBX2_a945efsQ8Tud_bd_b1e4LGdIPL89mqRD3yRZBRceTbPwngr3OVh5RA_c_c&new=https%3A%2F%2Fwww.littleenglish.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop Littleenglish</a>.</p>
+        <h2>Buy the siblings’ sets in one order</h2>
+        <p>The single most common regret with holiday pyjamas is ordering one child’s size, finding it fits well, and discovering the other sizes have gone. Because the prints are seasonal, a restock is not guaranteed. If two children are to match, order both sets at once, in the sizes you think they will be, and accept that one may be slightly large. A slightly large pyjama is a pyjama that still fits in February, which is the better error.</p>
+        <h2>The $31 set and the limits of a sale</h2>
+        <p>The Wagoneer classic set at $31.00 is roughly half the price of the rest of the range, and it is worth taking only if the print suits the child and the size is right. A discounted set in the wrong size is not a saving; it is a return. Before adding it, check what you would have paid for a set you actually wanted, because the gap between $31 and $60 is small next to the cost of a pyjama nobody wears.</p>
+        <h2>Smocking, embroidery and the hand-me-down test</h2>
+        <p>Little English comes out of a Southern tradition of smocked children’s clothing, and that heritage shows in the details: hand embroidery, collars that hold their shape, and pieces designed to be passed down. The practical consequence is that these clothes are worth keeping. Before you buy an embroidered piece, ask whether a second child will wear it, because a decorative detail is what makes a hand-me-down awkward to pass on. A plain set in a classic print travels between siblings; an embroidered one stays in one wardrobe.</p>
+        <h2>Sizing for a child who grows in February</h2>
+        <p>Children’s sleepwear is bought in November for a December photograph, and children grow in between. Buy for the size the child is now, not the size you hope they will be, and expect the set to be worn through to spring. If the child is between sizes, take the larger one on a nightgown, which is forgiving, and stay with the current size on a set. Sizing up two sizes produces a garment that looks like a hand-me-down on the night it is opened.</p>
+        <h2>What to skip</h2>
+        <p>Skip the second matching set for the photograph if the first will not be worn in January. Skip the ruffle if the child has ever refused a ruffle, because no amount of matching fixes a garment a child will not put on. And skip the last-week order: the store itself posts holiday shipping deadlines, and a pyjama that arrives on the twenty-fourth is a pyjama for next year.</p>
+        <h2>Five checks before you pay</h2>
+        <ul>
+            <li>Pick the garment by the child’s preference: gown, set, ruffle or plain.</li>
+            <li>Order every sibling’s size in the same basket, before the print sells out.</li>
+            <li>Take the current size on a set and consider one size up on a gown.</li>
+            <li>Check whether the print will still be worn in January, not only on the day.</li>
+            <li>Treat a $31 sale set as a purchase only if the size is certain.</li>
+        </ul>
+        <blockquote><p>The best holiday pyjama is the one still being worn in March, with the print faded and the knees soft.</p></blockquote>
+        <h2>The order to buy in</h2>
+        <p>Start with one classic set or gown in a traditional print, in the child’s true size, and let them wear it once before you commit to a second. Add the siblings in the same order rather than later. If the family matches every year, buy the plainest print in the range, because tartan and gingham survive being photographed next to a busier print. Then leave the sale set and the embroidered piece for a second look, when you know what the household actually reaches for.</p>
+        <div class="cta">
+            <p><a class="btn" href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=1b6d8cJH0N5_bUpsEIYCY6OgiDmwxitqtPsLlKMO0jEb6DgmBX2_a945efsQ8Tud_bd_b1e4LGdIPL89mqRD3yRZBRceTbPwngr3OVh5RA_c_c&new=https%3A%2F%2Fwww.littleenglish.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop Little English holiday jammies</a></p>
+        </div>
+        <p>Little English is a small, print-led children’s brand with prices that reflect the cloth rather than the marketing, and its strength is that the clothes look like children’s clothes. Buy one set that fits, buy it early, and buy the same print again next year in a larger size. That is a duller strategy than a matching Christmas order, and it is the one that ends with pyjamas that are actually worn.</p>
+        <p style="font-size:13px;color:#888;">Littleenglish 的內容與價格以官網即時顯示為準（<a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=1b6d8cJH0N5_bUpsEIYCY6OgiDmwxitqtPsLlKMO0jEb6DgmBX2_a945efsQ8Tud_bd_b1e4LGdIPL89mqRD3yRZBRceTbPwngr3OVh5RA_c_c&new=https%3A%2F%2Fwww.littleenglish.com%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+</article>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="foot-grid">
+            <div class="foot-col">
+                <h4>Sundial Reviews</h4>
+                <p>Warm, honest reviews for home, kitchen, style and beauty, written for readers in Europe and North America.</p>
+            </div>
+            <div class="foot-col">
+                <h4>Categories</h4>
+                <a href="../index.html#cats-sec">Kitchen &amp; Table</a>
+                <a href="../index.html#cats-sec">Home &amp; Living</a>
+                <a href="../index.html#cats-sec">Style</a>
+                <a href="../index.html#cats-sec">Beauty &amp; Tools</a>
+            </div>
+            <div class="foot-col">
+                <h4>Pages</h4>
+                <a href="../index.html#home">Home</a>
+                <a href="../index.html#reads">All Reviews</a>
+                <a href="../index.html#about">About Us</a>
+            </div>
+            <div class="foot-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="copyright">&copy; 2026 Sundial Reviews. All Rights Reserved.</div>
+    </div>
+</footer>
+</body>
+</html>

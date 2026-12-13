@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EveryDrop filters: number, colour and the six-month clock | Sundial Reviews</title>
+    <meta name="description" content="Filter A through 6, Triple Filtration and the NSF/ANSI footnotes, plus how the subscription discount and the US-only checkout change what you should buy.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bungee&family=Baloo+2:wght@500;600;700;800&family=Karla:ital,wght@0,400;0,500;0,700;1,400&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        :root {
+            --cream: #F7E9CB;
+            --paper: #FCF5E4;
+            --rust: #C1552E;
+            --mustard: #E2A61C;
+            --teal: #2E7B78;
+            --brown: #432F1F;
+            --brown-soft: #6E5439;
+            --t: all .25s ease;
+        }
+        body {
+            font-family: 'Karla', sans-serif;
+            background: var(--paper);
+            color: var(--brown);
+            line-height: 1.75;
+        }
+        h1, h2 {
+            font-family: 'Bungee', cursive;
+            font-weight: 400;
+            line-height: 1.08;
+            letter-spacing: .5px;
+        }
+        h3, h4 {
+            font-family: 'Baloo 2', sans-serif;
+            font-weight: 700;
+            line-height: 1.2;
+        }
+        .container {
+            max-width: 1060px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+        .stripe {
+            background: repeating-linear-gradient(90deg, var(--rust) 0 22px, var(--mustard) 22px 44px, var(--teal) 44px 66px, var(--brown) 66px 88px);
+            height: 8px;
+        }
+        header {
+            background: var(--cream);
+            border-bottom: 3px solid var(--brown);
+            position: sticky;
+            top: 0;
+            z-index: 99;
+        }
+        .nav-wrap {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            height: 78px;
+        }
+        .logo {
+            font-family: 'Bungee', cursive;
+            font-size: 24px;
+            color: var(--rust);
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        .logo .sun {
+            width: 24px;
+            height: 24px;
+            border-radius: 50%;
+            background: repeating-conic-gradient(var(--mustard) 0deg 20deg, var(--rust) 20deg 40deg);
+            box-shadow: 0 0 0 3px var(--brown);
+        }
+        .nav-links a {
+            font-family: 'Baloo 2', sans-serif;
+            font-weight: 700;
+            font-size: 15px;
+            text-decoration: none;
+            margin-left: 22px;
+            color: var(--brown);
+            padding: 6px 14px;
+            border-radius: 999px;
+            transition: var(--t);
+        }
+        .nav-links a:hover { background: var(--mustard); }
+        article {
+            max-width: 780px;
+            margin: 48px auto 0;
+        }
+        .chip {
+            display: inline-block;
+            background: var(--brown);
+            color: var(--cream);
+            font-family: 'Baloo 2', sans-serif;
+            font-weight: 700;
+            font-size: 12.5px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            padding: 7px 16px;
+            border-radius: 999px;
+            margin-bottom: 20px;
+        }
+        article h1 {
+            font-size: 42px;
+            margin-bottom: 16px;
+        }
+        .byline {
+            font-family: 'Baloo 2', sans-serif;
+            font-weight: 700;
+            font-size: 13px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            color: var(--rust);
+            margin-bottom: 24px;
+        }
+        article p {
+            font-size: 17px;
+            color: var(--brown-soft);
+            margin-bottom: 20px;
+        }
+        article h2 {
+            font-size: 28px;
+            margin: 40px 0 14px;
+            color: var(--brown);
+        }
+        article strong {
+            color: var(--brown);
+        }
+        article a {
+            color: var(--rust-deep);
+            text-decoration: underline;
+            text-decoration-thickness: 2px;
+            text-underline-offset: 3px;
+        }
+        article a:hover {
+            color: var(--rust);
+        }
+        article ul {
+            margin: 0 0 20px 22px;
+        }
+        article li {
+            margin-bottom: 9px;
+            font-size: 16px;
+        }
+        .note {
+            background: var(--cream);
+            border: 3px solid var(--brown);
+            border-radius: 20px;
+            padding: 22px 26px;
+            margin: 28px 0;
+            box-shadow: 5px 5px 0 var(--mustard);
+        }
+        .note h4 {
+            font-size: 17px;
+            margin-bottom: 8px;
+            color: var(--rust);
+        }
+        .note p {
+            margin: 0;
+            font-size: 15.5px;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 26px 0;
+            background: #fff;
+            border: 3px solid var(--brown);
+            border-radius: 16px;
+            overflow: hidden;
+            box-shadow: 6px 6px 0 var(--brown);
+        }
+        th, td {
+            padding: 13px 16px;
+            text-align: left;
+            font-size: 15px;
+        }
+        th {
+            background: var(--mustard);
+            font-family: 'Baloo 2', sans-serif;
+            font-weight: 700;
+            color: var(--brown);
+        }
+        td {
+            border-top: 2px solid var(--cream);
+        }
+        .verdict {
+            background: var(--teal);
+            border: 3px solid var(--brown);
+            border-radius: 26px;
+            padding: 34px;
+            margin: 36px 0;
+            text-align: center;
+            box-shadow: 7px 7px 0 var(--brown);
+        }
+        .verdict h4 {
+            font-family: 'Baloo 2', sans-serif;
+            font-size: 14px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            color: var(--mustard);
+            margin-bottom: 6px;
+        }
+        .verdict .n {
+            font-family: 'Bungee', cursive;
+            font-size: 40px;
+            color: var(--cream);
+        }
+        .verdict p {
+            color: #D7E9E7;
+            margin: 14px 0 0;
+            font-size: 16px;
+        }
+        .pros-cons {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 22px;
+            margin: 36px 0;
+        }
+        .pros, .cons {
+            border: 3px solid var(--brown);
+            border-radius: 22px;
+            padding: 26px;
+            box-shadow: 5px 5px 0 var(--brown);
+        }
+        .pros { background: #E7F0DD; }
+        .cons { background: #FBE6D3; }
+        .pros h3, .cons h3 {
+            font-size: 19px;
+            margin-bottom: 14px;
+        }
+        .pros h3 { color: #3f6b28; }
+        .cons h3 { color: #a04e22; }
+        .pros li, .cons li {
+            margin-left: 18px;
+            font-size: 15px;
+            margin-bottom: 8px;
+        }
+        .cta {
+            background: var(--cream);
+            border: 3px solid var(--brown);
+            border-radius: 26px;
+            padding: 42px 32px;
+            margin: 46px 0;
+            text-align: center;
+            box-shadow: 8px 8px 0 var(--rust);
+        }
+        .cta h3 {
+            font-size: 27px;
+            margin-bottom: 10px;
+        }
+        .cta p {
+            color: var(--brown-soft);
+            font-size: 15px;
+            margin-bottom: 24px;
+        }
+        .btn {
+            display: inline-block;
+            font-family: 'Baloo 2', sans-serif;
+            font-weight: 700;
+            font-size: 17px;
+            text-decoration: none;
+            padding: 16px 38px;
+            border-radius: 999px;
+            background: var(--rust);
+            color: var(--cream);
+            border: 3px solid var(--brown);
+            box-shadow: 5px 5px 0 var(--brown);
+            transition: var(--t);
+        }
+        .btn:hover {
+            transform: translate(-2px, -2px);
+            box-shadow: 8px 8px 0 var(--brown);
+        }
+        .related {
+            margin-top: 54px;
+        }
+        .related h2 {
+            font-size: 23px;
+            margin-bottom: 18px;
+        }
+        .related a {
+            display: block;
+            background: #fff;
+            border: 3px solid var(--brown);
+            border-radius: 16px;
+            padding: 16px 22px;
+            margin-bottom: 14px;
+            text-decoration: none;
+            font-family: 'Baloo 2', sans-serif;
+            font-weight: 700;
+            font-size: 16px;
+            color: var(--brown);
+            box-shadow: 5px 5px 0 var(--mustard);
+            transition: var(--t);
+        }
+        .related a:hover { transform: translate(-2px, -2px); box-shadow: 7px 7px 0 var(--rust); color: var(--rust); }
+        footer {
+            background: var(--brown);
+            color: var(--cream);
+            margin-top: 56px;
+            padding: 52px 0 28px;
+        }
+        .foot-grid {
+            display: grid;
+            grid-template-columns: 2fr 1fr 1fr 1fr;
+            gap: 34px;
+            margin-bottom: 34px;
+        }
+        .foot-col h4 {
+            font-family: 'Baloo 2', sans-serif;
+            font-size: 17px;
+            color: var(--mustard);
+            margin-bottom: 16px;
+        }
+        .foot-col p, .foot-col a {
+            color: #E4D3B4;
+            font-size: 14.5px;
+        }
+        .foot-col a {
+            display: block;
+            text-decoration: none;
+            margin-bottom: 9px;
+            transition: var(--t);
+        }
+        .foot-col a:hover { color: var(--mustard); }
+        .copyright {
+            text-align: center;
+            color: #C9B491;
+            font-size: 13px;
+            padding-top: 22px;
+            border-top: 1px solid rgba(247, 233, 203, .18);
+        }
+        @media(max-width:768px) {
+            article h1 {
+                font-size: 31px;
+            }
+            article h2 {
+                font-size: 24px;
+            }
+            .pros-cons {
+                grid-template-columns: 1fr;
+            }
+            .foot-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+            .nav-links {
+                display: none;
+            }
+        }
+        @media(max-width:560px) {
+            .foot-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+<div class="stripe"></div>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo"><span class="sun"></span>Sundial</a>
+        <nav class="nav-links">
+            <a href="../index.html#home">Home</a>
+            <a href="../index.html#reads">Reviews</a>
+            <a href="../index.html#about">About</a>
+            <a href="../index.html#privacy">Privacy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container">
+<article>
+    <span class="chip">Water Filters</span>
+    <h1>EveryDrop filters: number, colour and the six-month clock</h1>
+    <p class="byline"><time datetime="2026-09-25">Published September 25, 2026</time></p>
+
+
+        <p>EveryDrop names its filters with a number and a colour, and that naming is the most useful thing on the page. Filter A is blue, Filter 1 is purple, Filter 2 is orange, Filter 3 is aqua, Filter 4 is green, Filter 5 is pink and Filter 6 is navy. If your fridge manual says one of those, you are done in a minute. If it does not, the number is the only detail worth searching for, and the brand badge on the fridge door will not help you find it.</p>
+        <h2>The number is the compatibility, not the brand</h2>
+        <p>EveryDrop is the official filter for <strong>Whirlpool, Maytag, KitchenAid, JennAir and Amana</strong>, and the page says so plainly. That is a statement about which fridges these cartridges are built for, not a claim that any of them fits every model from those brands. The support tool for that question is the <strong>Filter Finder</strong>, which asks for the refrigerator details and returns the matching number. Use it before you browse, because the catalogue is organised by filter number and browsing it without one is how people order twice.</p>
+        <h2>Triple Filtration, stage by stage</h2>
+        <p>The technology section is more specific than most water-filter marketing, and it is worth reading in order. The core is activated carbon, and the three stages are arranged outside in. Knowing which stage does what tells you why a filter that is fine for chlorine can still be the wrong choice for a household worried about lead, and why the claim list varies between cartridges.</p>
+        <table>
+            <thead><tr><th>Stage</th><th>What it catches</th><th>Why it matters</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Particle filtration</td><td>Sediment and asbestos</td><td>Protects the later stages from clogging</td></tr>
+            <tr>
+            <td>Micro filtration</td><td>Microplastics and waterborne parasites</td><td>The stage behind the 99% microplastics claim</td></tr>
+            <tr>
+            <td>Absorption filtration</td><td>Heavy metals and chlorine</td><td>Taste, odour and the metals people actually ask about</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=2eeevYsMTDKm2pRfmlojnB4eChyQij_b0EwHG6VE1wJj3gPnA4U4KduyOmdPsMIbHo64634Ooe4hMGXaR2XzIK0qHRCUzSE24gQfRQA_c_c&new=https%3A%2F%2Fwww.everydropwater.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop Everydropwater</a>.</p>
+        <h2>Read the asterisk on the 75-contaminant line</h2>
+        <p>The headline claim is a reduction of <strong>up to 75</strong> potentially harmful contaminants, including <strong>99% of microplastics</strong>, and the page lists lead, pharmaceuticals, VOCs, heavy metals and chlorine among them. Two footnotes do the real work. The first says contaminants reduced may vary by filter, with a pointer to the individual product page. The second says the filters are certified by an ANSI-accredited body to <strong>NSF/ANSI 42, 53, 401 and 372</strong> for the specified claims on the performance data sheet. If a specific contaminant is the reason you are buying, go to the data sheet for that filter number; the homepage number is a ceiling, not a promise for every cartridge.</p>
+        <h2>Six months is the interval, not a target</h2>
+        <p>The page is direct about replacement: change the refrigerator filter <strong>every six months</strong>. It is the single most useful sentence on the site, because the failure mode of a water filter is not a dramatic breakdown, it is a cartridge left in for two years while the flow slows and the taste quietly changes. Put the date in the calendar when the cartridge goes in, not when you notice the ice tasting odd. A reminder you set yourself is worth more than any indicator light.</p>
+        <h2>The subscription is a discount plus a schedule</h2>
+        <p>The subscribe-and-save offer is <strong>20% off</strong>, described as applying to the first order and every refill, which makes it the cheapest route if you are going to keep replacing the same cartridge. The mechanics are laid out in four lines: pick a delivery frequency, no charge until the order is on its way, a reminder before every delivery, and skip or cancel any time from the account. That last line is the one that decides whether a subscription is worth it, and it is unusually clear here. Two cartridges a year at 20% off is a real saving; a schedule you forget about is not.</p>
+        <h2>The checkout is US-only</h2>
+        <p>The site asks for a US ZIP code and states that it ships only within the United States, which is worth knowing before you spend time choosing. It also means the filter catalogue is built around US appliance models, so a fridge bought in another market may not appear in the Finder at all. If you are buying for a US address from abroad, the practical approach is to get the model number from the appliance first and search the cartridge number directly rather than working through the compatibility menus.</p>
+        <h2>What not to do</h2>
+        <ul>
+            <li>Do not buy by fridge brand alone; the number and colour identify the cartridge.</li>
+            <li>Do not assume every EveryDrop filter reduces the same contaminant list.</li>
+            <li>Do not subscribe before you have confirmed the number fits the appliance.</li>
+            <li>Do not leave a cartridge in past six months and expect the flow to recover.</li>
+            <li>Do not order from outside the US without a US delivery address.</li>
+        </ul>
+        <blockquote><p>The number on the box is the compatibility question and the certification sheet is the performance question. Neither one is answered by the brand on the fridge door.</p></blockquote>
+        <h2>The order to buy in</h2>
+        <p>Find the model number on the appliance, run it through the Filter Finder, open the performance data sheet for that specific cartridge, and only then decide whether the contaminant list answers your concern. If it does, the subscription at 20% is the sensible way to keep it current, with the frequency set to twice a year and a reminder on the calendar. If you are not sure of the number, buy one, fit it, and subscribe afterwards rather than committing to a schedule on a guess.</p>
+        <div class="cta">
+            <p><a class="btn" href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=2eeevYsMTDKm2pRfmlojnB4eChyQij_b0EwHG6VE1wJj3gPnA4U4KduyOmdPsMIbHo64634Ooe4hMGXaR2XzIK0qHRCUzSE24gQfRQA_c_c&new=https%3A%2F%2Fwww.everydropwater.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop EveryDrop</a></p>
+        </div>
+        <p>The range is small, the naming is clear and the only real risk is ordering the wrong number or forgetting the cartridge exists. Confirm the fit, read the data sheet for your contaminant, and let a twice-yearly reminder do the maintenance. Offers and subscription terms can change, so check the current discount at checkout.</p>
+        <p style="font-size:13px;color:#888;">Everydropwater 的內容與價格以官網即時顯示為準（<a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=2eeevYsMTDKm2pRfmlojnB4eChyQij_b0EwHG6VE1wJj3gPnA4U4KduyOmdPsMIbHo64634Ooe4hMGXaR2XzIK0qHRCUzSE24gQfRQA_c_c&new=https%3A%2F%2Fwww.everydropwater.com%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+</article>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="foot-grid">
+            <div class="foot-col">
+                <h4>Sundial Reviews</h4>
+                <p>Warm, honest reviews for home, kitchen, style and beauty, written for readers in Europe and North America.</p>
+            </div>
+            <div class="foot-col">
+                <h4>Categories</h4>
+                <a href="../index.html#cats-sec">Kitchen &amp; Table</a>
+                <a href="../index.html#cats-sec">Home &amp; Living</a>
+                <a href="../index.html#cats-sec">Style</a>
+                <a href="../index.html#cats-sec">Beauty &amp; Tools</a>
+            </div>
+            <div class="foot-col">
+                <h4>Pages</h4>
+                <a href="../index.html#home">Home</a>
+                <a href="../index.html#reads">All Reviews</a>
+                <a href="../index.html#about">About Us</a>
+            </div>
+            <div class="foot-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="copyright">&copy; 2026 Sundial Reviews. All Rights Reserved.</div>
+    </div>
+</footer>
+</body>
+</html>

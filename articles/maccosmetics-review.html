@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MAC holiday gifts by budget: $25, $60 and $175 | Sundial Reviews</title>
+    <meta name="description" content="A spend-tier plan for MAC’s holiday sets: what $25 buys, why $55 on brushes beats a third lip kit, and the per-item maths behind the $175 calendar.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bungee&family=Baloo+2:wght@500;600;700;800&family=Karla:ital,wght@0,400;0,500;0,700;1,400&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        :root {
+            --cream: #F7E9CB;
+            --paper: #FCF5E4;
+            --rust: #C1552E;
+            --mustard: #E2A61C;
+            --teal: #2E7B78;
+            --brown: #432F1F;
+            --brown-soft: #6E5439;
+            --t: all .25s ease;
+        }
+        body {
+            font-family: 'Karla', sans-serif;
+            background: var(--paper);
+            color: var(--brown);
+            line-height: 1.75;
+        }
+        h1, h2 {
+            font-family: 'Bungee', cursive;
+            font-weight: 400;
+            line-height: 1.08;
+            letter-spacing: .5px;
+        }
+        h3, h4 {
+            font-family: 'Baloo 2', sans-serif;
+            font-weight: 700;
+            line-height: 1.2;
+        }
+        .container {
+            max-width: 1060px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+        .stripe {
+            background: repeating-linear-gradient(90deg, var(--rust) 0 22px, var(--mustard) 22px 44px, var(--teal) 44px 66px, var(--brown) 66px 88px);
+            height: 8px;
+        }
+        header {
+            background: var(--cream);
+            border-bottom: 3px solid var(--brown);
+            position: sticky;
+            top: 0;
+            z-index: 99;
+        }
+        .nav-wrap {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            height: 78px;
+        }
+        .logo {
+            font-family: 'Bungee', cursive;
+            font-size: 24px;
+            color: var(--rust);
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        .logo .sun {
+            width: 24px;
+            height: 24px;
+            border-radius: 50%;
+            background: repeating-conic-gradient(var(--mustard) 0deg 20deg, var(--rust) 20deg 40deg);
+            box-shadow: 0 0 0 3px var(--brown);
+        }
+        .nav-links a {
+            font-family: 'Baloo 2', sans-serif;
+            font-weight: 700;
+            font-size: 15px;
+            text-decoration: none;
+            margin-left: 22px;
+            color: var(--brown);
+            padding: 6px 14px;
+            border-radius: 999px;
+            transition: var(--t);
+        }
+        .nav-links a:hover { background: var(--mustard); }
+        article {
+            max-width: 780px;
+            margin: 48px auto 0;
+        }
+        .chip {
+            display: inline-block;
+            background: var(--brown);
+            color: var(--cream);
+            font-family: 'Baloo 2', sans-serif;
+            font-weight: 700;
+            font-size: 12.5px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            padding: 7px 16px;
+            border-radius: 999px;
+            margin-bottom: 20px;
+        }
+        article h1 {
+            font-size: 42px;
+            margin-bottom: 16px;
+        }
+        .byline {
+            font-family: 'Baloo 2', sans-serif;
+            font-weight: 700;
+            font-size: 13px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            color: var(--rust);
+            margin-bottom: 24px;
+        }
+        article p {
+            font-size: 17px;
+            color: var(--brown-soft);
+            margin-bottom: 20px;
+        }
+        article h2 {
+            font-size: 28px;
+            margin: 40px 0 14px;
+            color: var(--brown);
+        }
+        article strong {
+            color: var(--brown);
+        }
+        article a {
+            color: var(--rust-deep);
+            text-decoration: underline;
+            text-decoration-thickness: 2px;
+            text-underline-offset: 3px;
+        }
+        article a:hover {
+            color: var(--rust);
+        }
+        article ul {
+            margin: 0 0 20px 22px;
+        }
+        article li {
+            margin-bottom: 9px;
+            font-size: 16px;
+        }
+        .note {
+            background: var(--cream);
+            border: 3px solid var(--brown);
+            border-radius: 20px;
+            padding: 22px 26px;
+            margin: 28px 0;
+            box-shadow: 5px 5px 0 var(--mustard);
+        }
+        .note h4 {
+            font-size: 17px;
+            margin-bottom: 8px;
+            color: var(--rust);
+        }
+        .note p {
+            margin: 0;
+            font-size: 15.5px;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 26px 0;
+            background: #fff;
+            border: 3px solid var(--brown);
+            border-radius: 16px;
+            overflow: hidden;
+            box-shadow: 6px 6px 0 var(--brown);
+        }
+        th, td {
+            padding: 13px 16px;
+            text-align: left;
+            font-size: 15px;
+        }
+        th {
+            background: var(--mustard);
+            font-family: 'Baloo 2', sans-serif;
+            font-weight: 700;
+            color: var(--brown);
+        }
+        td {
+            border-top: 2px solid var(--cream);
+        }
+        .verdict {
+            background: var(--teal);
+            border: 3px solid var(--brown);
+            border-radius: 26px;
+            padding: 34px;
+            margin: 36px 0;
+            text-align: center;
+            box-shadow: 7px 7px 0 var(--brown);
+        }
+        .verdict h4 {
+            font-family: 'Baloo 2', sans-serif;
+            font-size: 14px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            color: var(--mustard);
+            margin-bottom: 6px;
+        }
+        .verdict .n {
+            font-family: 'Bungee', cursive;
+            font-size: 40px;
+            color: var(--cream);
+        }
+        .verdict p {
+            color: #D7E9E7;
+            margin: 14px 0 0;
+            font-size: 16px;
+        }
+        .pros-cons {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 22px;
+            margin: 36px 0;
+        }
+        .pros, .cons {
+            border: 3px solid var(--brown);
+            border-radius: 22px;
+            padding: 26px;
+            box-shadow: 5px 5px 0 var(--brown);
+        }
+        .pros { background: #E7F0DD; }
+        .cons { background: #FBE6D3; }
+        .pros h3, .cons h3 {
+            font-size: 19px;
+            margin-bottom: 14px;
+        }
+        .pros h3 { color: #3f6b28; }
+        .cons h3 { color: #a04e22; }
+        .pros li, .cons li {
+            margin-left: 18px;
+            font-size: 15px;
+            margin-bottom: 8px;
+        }
+        .cta {
+            background: var(--cream);
+            border: 3px solid var(--brown);
+            border-radius: 26px;
+            padding: 42px 32px;
+            margin: 46px 0;
+            text-align: center;
+            box-shadow: 8px 8px 0 var(--rust);
+        }
+        .cta h3 {
+            font-size: 27px;
+            margin-bottom: 10px;
+        }
+        .cta p {
+            color: var(--brown-soft);
+            font-size: 15px;
+            margin-bottom: 24px;
+        }
+        .btn {
+            display: inline-block;
+            font-family: 'Baloo 2', sans-serif;
+            font-weight: 700;
+            font-size: 17px;
+            text-decoration: none;
+            padding: 16px 38px;
+            border-radius: 999px;
+            background: var(--rust);
+            color: var(--cream);
+            border: 3px solid var(--brown);
+            box-shadow: 5px 5px 0 var(--brown);
+            transition: var(--t);
+        }
+        .btn:hover {
+            transform: translate(-2px, -2px);
+            box-shadow: 8px 8px 0 var(--brown);
+        }
+        .related {
+            margin-top: 54px;
+        }
+        .related h2 {
+            font-size: 23px;
+            margin-bottom: 18px;
+        }
+        .related a {
+            display: block;
+            background: #fff;
+            border: 3px solid var(--brown);
+            border-radius: 16px;
+            padding: 16px 22px;
+            margin-bottom: 14px;
+            text-decoration: none;
+            font-family: 'Baloo 2', sans-serif;
+            font-weight: 700;
+            font-size: 16px;
+            color: var(--brown);
+            box-shadow: 5px 5px 0 var(--mustard);
+            transition: var(--t);
+        }
+        .related a:hover { transform: translate(-2px, -2px); box-shadow: 7px 7px 0 var(--rust); color: var(--rust); }
+        footer {
+            background: var(--brown);
+            color: var(--cream);
+            margin-top: 56px;
+            padding: 52px 0 28px;
+        }
+        .foot-grid {
+            display: grid;
+            grid-template-columns: 2fr 1fr 1fr 1fr;
+            gap: 34px;
+            margin-bottom: 34px;
+        }
+        .foot-col h4 {
+            font-family: 'Baloo 2', sans-serif;
+            font-size: 17px;
+            color: var(--mustard);
+            margin-bottom: 16px;
+        }
+        .foot-col p, .foot-col a {
+            color: #E4D3B4;
+            font-size: 14.5px;
+        }
+        .foot-col a {
+            display: block;
+            text-decoration: none;
+            margin-bottom: 9px;
+            transition: var(--t);
+        }
+        .foot-col a:hover { color: var(--mustard); }
+        .copyright {
+            text-align: center;
+            color: #C9B491;
+            font-size: 13px;
+            padding-top: 22px;
+            border-top: 1px solid rgba(247, 233, 203, .18);
+        }
+        @media(max-width:768px) {
+            article h1 {
+                font-size: 31px;
+            }
+            article h2 {
+                font-size: 24px;
+            }
+            .pros-cons {
+                grid-template-columns: 1fr;
+            }
+            .foot-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+            .nav-links {
+                display: none;
+            }
+        }
+        @media(max-width:560px) {
+            .foot-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+<div class="stripe"></div>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo"><span class="sun"></span>Sundial</a>
+        <nav class="nav-links">
+            <a href="../index.html#home">Home</a>
+            <a href="../index.html#reads">Reviews</a>
+            <a href="../index.html#about">About</a>
+            <a href="../index.html#privacy">Privacy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container">
+<article>
+    <span class="chip">Beauty</span>
+    <h1>MAC holiday gifts by budget: $25, $60 and $175</h1>
+    <p class="byline"><time datetime="2026-10-29">Published October 29, 2026</time></p>
+
+
+        <p>Set the number before you open the page. Gift shopping on a makeup site goes wrong in one predictable way: you start with a person in mind, the page shows you eleven sets, and you finish with three of them and no idea what you spent. MAC’s holiday range is easier to handle from the other direction. Decide a figure per person, then look only at the sets that sit under it.</p>
+        <h2>Under $25: the trios and the small combos</h2>
+        <p>This is where most gifts should land, and the range is deep enough that you do not have to repeat yourself. The lip trios sit at $22.75 and $22.40, the Teddy Love lip combo at $21.00, the Plumping Powerhouses combo at $24.50. At those prices a trio works out around $7.50 per shade, so the third shade is effectively the gift. The condition is the same for every set here: two of the three shades have to be wearable, or you have bought one lipstick and two ornaments.</p>
+        <h2>Around $30 to $40: where the choice gets interesting</h2>
+        <p>Three sets sit in the middle band, and they suit three different people. The eye duo at $30.80 is for someone with a routine already; two shades extend it. The crayon duo at $27.30 is for someone who does not like brushes. The eye shadow palette at $34.30 is the only set in this band that replaces something rather than adding to it, which makes it the safest gift for a person whose makeup bag you have never seen. If you are buying blind, buy the palette.</p>
+        <table>
+            <thead><tr><th>Budget</th><th>What to buy</th><th>Why this one</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Under $25</td><td>Lip trio at $22.75, Teddy Love combo at $21.00</td><td>Lowest risk per person, easy to buy for several people</td></tr>
+            <tr>
+            <td>Under $30</td><td>Plumping Powerhouses combos at $24.50, crayon duo at $27.30</td><td>Slightly more product without a jump in price</td></tr>
+            <tr>
+            <td>Under $40</td><td>Eye shadow palette at $34.30, eye duo at $30.80</td><td>A set that replaces something the person already uses</td></tr>
+            <tr>
+            <td>Around $55</td><td>Finishing Touch Brush Kit at $55.30</td><td>The only set here that outlasts the season</td></tr>
+            <tr>
+            <td>Around $55</td><td>MAC Celebrity Nudes Lip Vault at $52.50</td><td>For the person who already owns the trios</td></tr>
+            <tr>
+            <td>Around $175</td><td>24 Days Of MAC Icons Advent Calendar at $175.00</td><td>A fan’s gift, or a deliberate month-long trial</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=1189v0asD077WZh3TTwMbO9EuGdeVNWBhgSWL9CbHpqErU0J7_a8ND5JUVh59ZdXrZp4qTzMAjcMET_aU7D_aiw1QAnBp_bORkG_ahXFXgQ_c_c&new=https%3A%2F%2Fmaccosmetics.com" target="_blank" rel="sponsored nofollow noopener">Shop Maccosmetics</a>.</p>
+        <h2>Fifty-five dollars on brushes is the least exciting good idea</h2>
+        <p>The brush kit at $55.30 costs more than any lip set and looks like the least festive thing on the page. It is also the only item here that will still be in use in five years. Brushes do not expire, do not date and are the first thing a beginner leaves out. For someone assembling a kit from nothing, brushes plus one $21.00 lip combo cover more ground than a palette plus a calendar. For someone with a full set already, skip it: a second set lives in a drawer.</p>
+        <h2>The $175 calendar, divided by twenty-four</h2>
+        <p>The advent calendar is the largest number on the page, and the useful way to read it is per day: <strong>$175.00</strong> across twenty-four items is a little over $7 an item. Twenty-four small products is a month of decisions made for somebody else. Buy it for a person who enjoys the ritual of opening something daily. Do not buy it as an impressive gift for a person whose taste you cannot predict, because most of twenty-four products will not be their colour.</p>
+        <h2>The $52.50 vault belongs to a second-year buyer</h2>
+        <p>A nude lip vault is a specific pleasure: many variations on a theme, most of them close to each other. That is exactly wrong for a first purchase and exactly right for the person who has already found the finish they like and wants more of it. If you are guessing, a single trio at $22.75 does the same job of introduction at a quarter of the price, and the recipient gets to choose the shade.</p>
+        <h2>The discount is applied, not negotiated</h2>
+        <p>The holiday kits are reduced by 30 percent online and in store, and the struck-through regular prices sit next to the current ones: $44.00 to $30.80, $32.50 to $22.75, $49.00 to $34.30, $30.00 to $21.00. That is a genuine reduction rather than a lead-in price, and the honest reading is that the sets are cheaper than their usual price, not that the discount makes an unsuitable set suitable. A 30 percent saving on three shades you dislike is 30 percent off nothing.</p>
+        <h2>What to skip</h2>
+        <p>Skip the second lip trio for the same person, since the second set is where duplicates begin. Skip a palette for someone who owns one they like. Skip the calendar if last year’s is still half full, which is common with any set of twenty-four. And skip buying two mid-priced sets instead of one good one: at this price level, one brush kit and one trio is a better present than four small boxes.</p>
+        <h2>Six checks before you pay</h2>
+        <ul>
+            <li>Write the budget per person before you look at a single set.</li>
+            <li>Count the shades in a trio you would actually wear, not the shades you admire.</li>
+            <li>Check the struck-through price to confirm the 30 percent applies to that set.</li>
+            <li>Prefer the palette over the duo when you do not know the person’s routine.</li>
+            <li>Treat the calendar as a gift for a fan, priced per day rather than per box.</li>
+            <li>Buy one good item rather than two mid-priced ones at the same total.</li>
+        </ul>
+        <blockquote><p>A gift set is a good gift when the number of shades the person will use is higher than the number they will not.</p></blockquote>
+        <h2>The order to buy in</h2>
+        <p>Buy the trio or the combo for everyone on the list, because it is the set that fails least often. Add the palette for the one person whose routine you know. Spend the brush kit money on the person who is starting from nothing. Leave the vault and the calendar for the two people who have already told you they want them, or for yourself, and buy them after the small gifts are settled rather than before.</p>
+        <div class="cta">
+            <p><a class="btn" href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=1189v0asD077WZh3TTwMbO9EuGdeVNWBhgSWL9CbHpqErU0J7_a8ND5JUVh59ZdXrZp4qTzMAjcMET_aU7D_aiw1QAnBp_bORkG_ahXFXgQ_c_c&new=https%3A%2F%2Fmaccosmetics.com" target="_blank" rel="sponsored nofollow noopener">Shop MAC holiday sets</a></p>
+        </div>
+        <p>MAC’s holiday range is wide, discounted in a way you can verify, and arranged so that a sensible order costs less than an instinctive one. Work from a figure, count the shades, and let the calendar and the vault sit at the top of the range where they belong. The sets are the same product at a lower price, and the decision is still about who will use them.</p>
+        <p style="font-size:13px;color:#888;">Maccosmetics 的內容與價格以官網即時顯示為準（<a href="https://www.linkhaitao.com/index.php?mod=lhdeal&track=1189v0asD077WZh3TTwMbO9EuGdeVNWBhgSWL9CbHpqErU0J7_a8ND5JUVh59ZdXrZp4qTzMAjcMET_aU7D_aiw1QAnBp_bORkG_ahXFXgQ_c_c&new=https%3A%2F%2Fmaccosmetics.com" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+</article>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="foot-grid">
+            <div class="foot-col">
+                <h4>Sundial Reviews</h4>
+                <p>Warm, honest reviews for home, kitchen, style and beauty, written for readers in Europe and North America.</p>
+            </div>
+            <div class="foot-col">
+                <h4>Categories</h4>
+                <a href="../index.html#cats-sec">Kitchen &amp; Table</a>
+                <a href="../index.html#cats-sec">Home &amp; Living</a>
+                <a href="../index.html#cats-sec">Style</a>
+                <a href="../index.html#cats-sec">Beauty &amp; Tools</a>
+            </div>
+            <div class="foot-col">
+                <h4>Pages</h4>
+                <a href="../index.html#home">Home</a>
+                <a href="../index.html#reads">All Reviews</a>
+                <a href="../index.html#about">About Us</a>
+            </div>
+            <div class="foot-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="copyright">&copy; 2026 Sundial Reviews. All Rights Reserved.</div>
+    </div>
+</footer>
+</body>
+</html>
